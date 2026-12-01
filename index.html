@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Écran atelier Éolien</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;800&family=Barlow:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: affichage d'atelier, chaleureux le matin et le soir, net et professionnel pour la sécurité et la technique.
+   IDEA: un panneau de parc éolien vivant : paysages animés (terre, mer, atelier) qui alternent derrière l'information.
+   PICTURE: éoliennes, houle et engrenages en mouvement ; pictogrammes EPI type ISO 7010 ; animations techniques en SVG.
+   COLOUR and TYPE: chaque plage horaire a sa couleur (aube, bleu sécurité, pétrole technique, orange repas, crépuscule) ; Barlow Condensed + Barlow.
+   LAYOUT: bandeau (plage, date, heure), grand panneau vitré au centre, pastilles et barre de progression en bas. */
+:root{color-scheme:dark;--a:#1d4f91;--b:#0b2547;--acc:#ffb020;--ink:#fff;--glass:rgba(8,20,40,.42);--soft:rgba(255,255,255,.78)}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%;margin:0}
+body{background:var(--b);color:var(--ink);font:400 clamp(16px,1.55vw,32px)/1.35 Barlow,system-ui,sans-serif;overflow:hidden;display:grid;grid-template-rows:auto 1fr auto;transition:background 2s}
+h1,h2,h3,.cond{font-family:"Barlow Condensed",Barlow,sans-serif;font-weight:800;line-height:1.04;margin:0;text-wrap:balance}
+/* ---------- fond vivant ---------- */
+#bg{position:fixed;inset:0;z-index:-1;overflow:hidden;background:linear-gradient(160deg,var(--a),var(--b));transition:background 2s}
+.blob{position:absolute;border-radius:50%;filter:blur(60px);opacity:.55;mix-blend-mode:screen}
+.b1{width:45vw;height:45vw;background:var(--acc);left:-10vw;top:-15vw;animation:drift 26s ease-in-out infinite alternate}
+.b2{width:40vw;height:40vw;background:var(--a);right:-8vw;bottom:-12vw;animation:drift 32s ease-in-out infinite alternate-reverse}
+@keyframes drift{to{transform:translate(18vw,14vh) scale(1.25)}}
+.scene{position:absolute;inset:0;width:100%;height:100%;opacity:0;transition:opacity 3s}
+.scene.on{opacity:1}
+.spin{transform-box:fill-box;transform-origin:center;animation:spin linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.wave{animation:wave 9s linear infinite}
+@keyframes wave{to{transform:translateX(-400px)}}
+.streak{animation:streak linear infinite;opacity:.35}
+@keyframes streak{from{transform:translateX(-30vw)}to{transform:translateX(130vw)}}
+/* ---------- bandeau ---------- */
+header{display:flex;align-items:center;gap:2vw;padding:1.6vh 3vw}
+.slot{background:var(--acc);color:#14120c;font:800 clamp(18px,2vw,40px)/1 "Barlow Condensed",sans-serif;padding:.35em .7em;border-radius:.35em;white-space:nowrap}
+.hd{display:grid}.hd b{font:800 clamp(18px,2vw,40px)/1.05 "Barlow Condensed",sans-serif}.hd span{color:var(--soft);font-size:.8em}
+.clock{margin-inline-start:auto;font:800 clamp(30px,4.6vw,92px)/1 "Barlow Condensed",sans-serif;font-variant-numeric:tabular-nums;white-space:nowrap}
+/* ---------- panneau ---------- */
+main{position:relative;margin:0 3vw;border-radius:clamp(12px,1.4vw,28px);background:var(--glass);backdrop-filter:blur(7px);-webkit-backdrop-filter:blur(7px);border:1px solid rgba(255,255,255,.16);overflow:hidden}
+.page{position:absolute;inset:0;padding:4vh 4vw;display:grid;gap:2.4vh 3vw;align-content:center;opacity:0;transform:scale(.985);transition:opacity .8s,transform .8s}
+.page.on{opacity:1;transform:none}
+.two{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);align-items:center}
+.kick{display:inline-block;color:var(--acc);font:800 clamp(18px,1.9vw,38px)/1 "Barlow Condensed",sans-serif;margin-bottom:1.4vh}
+.huge{font-size:clamp(48px,7.4vw,150px)}
+h2{font-size:clamp(34px,4.4vw,90px)}
+h3{font-size:clamp(24px,2.4vw,50px)}
+.lead{color:var(--soft);font-size:1.1em;margin:1.6vh 0 0}
+.src{color:var(--soft);font-size:.62em;margin-top:1vh}
+.cards{display:grid;gap:2vh}
+.card{background:rgba(255,255,255,.1);border-radius:.6em;padding:2vh 1.6vw;border-inline-start:.3em solid var(--acc)}
+.card p{margin:.6vh 0 0;color:var(--soft)}
+.wx{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.4vw}
+.wx div{background:rgba(255,255,255,.1);border-radius:.6em;padding:1.8vh 1vw;text-align:center}
+.wx b{display:block;font:800 clamp(22px,2.5vw,54px)/1.05 "Barlow Condensed",sans-serif}
+.wx span{color:var(--soft);font-size:.75em}
+.wxi{width:clamp(80px,10vw,200px);height:auto}
+.epis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2.2vh 2vw}
+.epis.four{grid-template-columns:repeat(2,minmax(0,1fr))}
+.epi{display:grid;grid-template-columns:auto 1fr;gap:1vw;align-items:center}
+.epi svg{width:clamp(54px,6.4vw,130px);height:auto;flex:none;animation:pop .7s backwards}
+.epi b{display:block;font:800 1.15em/1.05 "Barlow Condensed",sans-serif}
+.epi span{color:var(--soft);font-size:.78em}
+@keyframes pop{from{transform:scale(.4);opacity:0}}
+ol.st{margin:0;padding:0;list-style:none;display:grid;gap:.9vh;font-size:.92em;counter-reset:s}
+ol.st li{counter-increment:s;display:grid;grid-template-columns:auto 1fr;gap:1vw;align-items:center;opacity:.55;transition:opacity .5s,transform .5s}
+ol.st li.on{opacity:1;transform:translateX(.6vw)}
+ol.st li::before{content:counter(s);font:800 1.3em/1 "Barlow Condensed",sans-serif;background:var(--acc);color:#14120c;width:1.8em;height:1.8em;border-radius:50%;display:grid;place-items:center}
+.anim{width:100%;max-height:56vh}
+.mt h2{font-size:clamp(30px,3.4vw,70px)}
+.tip{color:var(--soft);font-size:.85em;border-top:1px solid rgba(255,255,255,.2);padding-top:1.4vh}
+.menu{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:3vw}
+.menu ul{margin:1.4vh 0 0;padding:0;list-style:none;display:grid;gap:1vh}
+.menu li{font-size:1.1em;border-bottom:1px dashed rgba(255,255,255,.25);padding-bottom:.8vh}
+.rot{display:grid;margin-top:2vh}
+.rot span{grid-area:1/1;opacity:0;transition:opacity .8s;font:800 clamp(28px,3.4vw,70px)/1.1 "Barlow Condensed",sans-serif}
+.rot span.on{opacity:1}
+.steam path{animation:steam 3.2s ease-in-out infinite;opacity:0}
+.steam path:nth-child(2){animation-delay:1s}.steam path:nth-child(3){animation-delay:2s}
+@keyframes steam{20%{opacity:.8}100%{transform:translateY(-40px);opacity:0}}
+footer{display:flex;align-items:center;gap:1.5vw;padding:1.6vh 3vw}
+.bar{flex:1;height:6px;background:rgba(255,255,255,.22);border-radius:9px;overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:var(--acc)}
+.dots{display:flex;gap:.6vw}
+.dots i{width:clamp(10px,.9vw,18px);height:clamp(10px,.9vw,18px);border-radius:50%;background:rgba(255,255,255,.35)}
+.dots i.on{background:#fff}
+.maj{color:var(--soft);font-size:.6em;white-space:nowrap}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+@media (max-width:760px){body{overflow:auto}.two,.menu{grid-template-columns:1fr}.page{position:relative;display:none}.page.on{display:grid}.epis{grid-template-columns:1fr 1fr}}
+</style>
+</head>
+<body>
+<div id="bg"><div class="blob b1"></div><div class="blob b2"></div></div>
+<header><span class="slot" id="slot">Atelier</span><div class="hd"><b id="titre">Atelier BTS MS option Éolien</b><span id="date">Lycée Saint-François d'Assise</span></div><div class="clock" id="h">--:--</div></header>
+<main id="stage"><section class="page on"><h2>Chargement…</h2></section></main>
+<footer><div class="bar"><i id="prog"></i></div><div class="dots" id="dots"></div><span class="maj" id="maj"></span></footer>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+let C=null;
+
+/* ---------- PROGRAMME HORAIRE (lundi → samedi) ---------- */
+const PLAGES=[
+ {de:8, a:9, id:"accueil", nom:"8 h · Bienvenue", pal:["#f08a4b","#2a2350","#ffd166"]},
+ {de:9, a:10,id:"securite",nom:"Sécurité atelier", pal:["#0a5fb4","#06203f","#ffd400"]},
+ {de:10,a:11,id:"maint",   nom:"Technique de maintenance", pal:["#0f7c86","#082a33","#7ef0d4"]},
+ {de:11,a:12,id:"menu",    nom:"Menu du midi", pal:["#e2572b","#3b1410","#ffcf5a"]},
+ {de:12,a:13,id:"repas",   nom:"Bon appétit", pal:["#d9442e","#2d1640","#ffd36b"]},
+ {de:13,a:14,id:"securite",nom:"Sécurité atelier", pal:["#0a5fb4","#06203f","#ffd400"]},
+ {de:14,a:16,id:"maint",   nom:"Technique de maintenance", pal:["#0f7c86","#082a33","#7ef0d4"]},
+ {de:16,a:17,id:"fin",     nom:"Bonne fin de journée", pal:["#7b3fa0","#1b1035","#ff9e6b"]}
+];
+const FERME={id:"ferme",nom:"Atelier fermé",pal:["#24355a","#0b1224","#8fb3ff"]};
+function plage(){
+  const m=location.hash.match(/^#h(\d+)$/);
+  if(m){const h=+m[1];return PLAGES.find(p=>h>=p.de&&h<p.a)||FERME}
+  if(location.hash==="#ferme")return FERME;
+  const n=new Date(); if(n.getDay()===0)return FERME;
+  const h=n.getHours(); return PLAGES.find(p=>h>=p.de&&h<p.a)||FERME;
+}
+
+/* ---------- pictogrammes EPI (style signal d'obligation) ---------- */
+const P={
+ casque:'<path d="M24 62c0-16 12-28 26-28s26 12 26 28z"/><rect x="18" y="60" width="64" height="8" rx="4"/><rect x="46" y="30" width="8" height="18" rx="3"/>',
+ lunettes:'<circle cx="34" cy="52" r="12" fill="none" stroke="#fff" stroke-width="6"/><circle cx="66" cy="52" r="12" fill="none" stroke="#fff" stroke-width="6"/><path d="M46 50h8" stroke="#fff" stroke-width="6"/><path d="M22 48l-6-6M78 48l6-6" stroke="#fff" stroke-width="5"/>',
+ gants:'<rect x="34" y="44" width="34" height="34" rx="8"/><rect x="34" y="22" width="7" height="28" rx="3.5"/><rect x="43" y="18" width="7" height="30" rx="3.5"/><rect x="52" y="20" width="7" height="28" rx="3.5"/><rect x="61" y="26" width="7" height="24" rx="3.5"/><rect x="22" y="46" width="16" height="7" rx="3.5" transform="rotate(35 30 50)"/>',
+ chaussures:'<path d="M30 24h18v30l24 8c6 2 8 6 8 10v6H24V30z"/><rect x="24" y="76" width="56" height="6" rx="2"/>',
+ auditif:'<path d="M28 52c0-14 10-24 22-24s22 10 22 24" fill="none" stroke="#fff" stroke-width="6"/><rect x="20" y="48" width="16" height="24" rx="7"/><rect x="64" y="48" width="16" height="24" rx="7"/>',
+ tenue:'<path d="M36 24l-16 10 8 14 6-4v34h32V44l6 4 8-14-16-10c-2 6-7 9-14 9s-12-3-14-9z"/>',
+ harnais:'<circle cx="50" cy="22" r="8"/><path d="M38 34h24l4 28H34z"/><path d="M38 34l24 28M62 34L38 62" stroke="#005387" stroke-width="4"/><rect x="36" y="62" width="9" height="20" rx="3"/><rect x="55" y="62" width="9" height="20" rx="3"/><path d="M50 14V4" stroke="#fff" stroke-width="4"/>',
+ electrique:'<path d="M54 14L30 54h16l-6 32 26-44H50z"/>',
+ lampe:'<rect x="24" y="50" width="52" height="8" rx="4"/><rect x="40" y="40" width="20" height="16" rx="4"/><path d="M50 34V20M38 36l-8-10M62 36l8-10" stroke="#fff" stroke-width="5"/>',
+ gilet:'<path d="M36 22l-12 12v46h22V46l4-6 4 6v34h22V34L64 22c-2 8-7 12-14 12s-12-4-14-12z"/><rect x="30" y="56" width="40" height="5" fill="#005387"/>',
+ combinaison:'<circle cx="50" cy="20" r="9"/><path d="M34 32h32l6 26-8 2-4-14v38h-8V62h-4v22h-8V46l-4 14-8-2z"/>',
+ balise:'<rect x="40" y="36" width="20" height="40" rx="4"/><path d="M50 36V18" stroke="#fff" stroke-width="5"/><path d="M30 28a24 24 0 0 1 0-20M70 8a24 24 0 0 1 0 20" fill="none" stroke="#fff" stroke-width="4"/><circle cx="50" cy="48" r="5" fill="#005387"/>'
+};
+const ico=(k,i)=>`<svg viewBox="0 0 100 100" style="animation-delay:${i*0.12}s" aria-hidden="true"><circle cx="50" cy="50" r="48" fill="#005387" stroke="#fff" stroke-width="3"/><g fill="#fff">${P[k]||P.casque}</g></svg>`;
+
+/* ---------- scènes de fond ---------- */
+const turb=(x,y,h,d)=>`<g transform="translate(${x} ${y})" fill="rgba(255,255,255,.85)"><path d="M-2 0L-5 ${h}H5L2 0z"/><g class="spin" style="animation-duration:${d}s"><path d="M0 0L-3 -${h*.55}Q0 -${h*.6} 3 -${h*.55}z"/><path d="M0 0L-3 -${h*.55}Q0 -${h*.6} 3 -${h*.55}z" transform="rotate(120)"/><path d="M0 0L-3 -${h*.55}Q0 -${h*.6} 3 -${h*.55}z" transform="rotate(240)"/><circle r="4"/></g></g>`;
+const streaks=Array.from({length:7},(_,i)=>`<rect class="streak" x="0" y="${60+i*55}" width="${120+i*20}" height="2" rx="1" fill="#fff" style="animation-duration:${9+i*2.3}s;animation-delay:-${i*1.7}s"/>`).join("");
+const gear=(x,y,r,d,rev)=>{let t="";for(let i=0;i<12;i++)t+=`<rect x="-${r*.12}" y="-${r*1.18}" width="${r*.24}" height="${r*.3}" transform="rotate(${i*30})"/>`;return `<g transform="translate(${x} ${y})" fill="rgba(255,255,255,.14)"><g class="spin" style="animation-duration:${d}s;animation-direction:${rev?"reverse":"normal"}">${t}<circle r="${r}"/><circle r="${r*.35}" fill="rgba(0,0,0,.25)"/></g></g>`};
+const SC={
+ terre:`<svg class="scene" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMax slice">${streaks}<path d="M0 760Q300 640 620 720T1240 690T1600 720V900H0z" fill="rgba(0,0,0,.28)"/><path d="M0 820Q400 740 800 800T1600 780V900H0z" fill="rgba(0,0,0,.35)"/>${turb(260,560,190,7)}${turb(520,600,150,5.5)}${turb(1120,520,230,8)}${turb(1380,600,160,6.2)}${turb(860,640,110,4.8)}</svg>`,
+ mer:`<svg class="scene" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMax slice">${streaks}${turb(300,600,170,6.5)}${turb(700,580,190,7.4)}${turb(1100,610,150,5.6)}${turb(1450,590,180,6.9)}<g class="wave"><path d="M0 700${"q50-26 100 0t100 0".repeat(10)}V900H0z" fill="rgba(0,0,0,.3)"/></g><g class="wave" style="animation-duration:6s"><path d="M0 760${"q50-22 100 0t100 0".repeat(10)}V900H0z" fill="rgba(0,0,0,.35)"/></g></svg>`,
+ atelier:`<svg class="scene" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">${gear(1350,180,150,30)}${gear(1130,330,90,18,1)}${gear(200,760,170,34,1)}${gear(430,640,80,16)}${streaks}</svg>`
+};
+$("bg").insertAdjacentHTML("beforeend",Object.values(SC).join(""));
+const scenes=[...document.querySelectorAll(".scene")];let si=0;
+function sceneSuiv(){scenes.forEach((s,i)=>s.classList.toggle("on",i===si));si=(si+1)%scenes.length}
+
+/* ---------- animations techniques ---------- */
+const ANIM={
+ etoile(){let b="";const ord=[1,5,3,7,2,6,4,8];
+  for(let i=0;i<8;i++){const a=(i*45-90)*Math.PI/180,x=200+120*Math.cos(a),y=200+120*Math.sin(a),lx=200+168*Math.cos(a),ly=200+168*Math.sin(a);
+   b+=`<g data-b="${i+1}"><circle cx="${x}" cy="${y}" r="20" fill="#8aa0b4" stroke="#fff" stroke-width="3"/><polygon points="${Array.from({length:6},(_,k)=>{const t=k*Math.PI/3;return (x+12*Math.cos(t))+","+(y+12*Math.sin(t))}).join(" ")}" fill="#5d6f80"/><text x="${lx}" y="${ly+9}" text-anchor="middle" font-size="26" font-weight="800" fill="#fff">${i+1}</text></g>`}
+  return {html:`<svg class="anim" viewBox="0 0 400 440" id="etoile"><circle cx="200" cy="200" r="150" fill="rgba(255,255,255,.12)" stroke="#fff" stroke-width="3"/><path id="trace" fill="none" stroke="var(--acc)" stroke-width="5" stroke-linecap="round"/><circle cx="200" cy="200" r="78" fill="#0d2a33" stroke="#fff" stroke-width="2"/>${b}<text id="passe" x="200" y="210" text-anchor="middle" font-size="30" font-weight="800" fill="#fff"></text><text id="cpl" x="200" y="430" text-anchor="middle" font-size="24" fill="#fff"></text></svg>`,
+  run(){const sv=$("etoile");if(!sv)return;const pts=ord.map(n=>{const a=((n-1)*45-90)*Math.PI/180;return [200+120*Math.cos(a),200+120*Math.sin(a)]});let k=0;
+   return setInterval(()=>{const pas=Math.floor(k/8)%3,i=k%8,n=ord[i];
+    sv.querySelectorAll("[data-b] circle").forEach(c=>{if(i===0)c.setAttribute("fill","#8aa0b4")});
+    const c=sv.querySelector(`[data-b="${n}"] circle`);c.setAttribute("fill",["#ffd166","#ff9f1c","#2ec27e"][pas]);
+    $("trace").setAttribute("d",pts.slice(0,i+1).map((p,j)=>(j?"L":"M")+p[0]+" "+p[1]).join(""));
+    $("passe").textContent=["30 %","60 %","100 %"][pas];$("cpl").textContent=`Passe ${pas+1} · écrou n° ${n}`;k++},900)}}},
+ roulement(){let billes="";for(let i=0;i<10;i++){const a=i*36*Math.PI/180;billes+=`<circle cx="${200+95*Math.cos(a)}" cy="${170+95*Math.sin(a)}" r="18" fill="#cfd8e3" stroke="#fff" stroke-width="2"/>`}
+  const sig=Array.from({length:40},(_,i)=>`${i*20} ${i%10===5?300:360+Math.sin(i)*14}`).join(" L");
+  return {html:`<svg class="anim" viewBox="0 0 400 440"><circle cx="200" cy="170" r="140" fill="none" stroke="#fff" stroke-width="24" opacity=".7"/><g class="spin" style="animation-duration:12s;transform-origin:200px 170px;transform-box:view-box">${billes}</g><g class="spin" style="animation-duration:5s;transform-origin:200px 170px;transform-box:view-box"><circle cx="200" cy="170" r="66" fill="none" stroke="var(--acc)" stroke-width="18"/><rect x="196" y="96" width="8" height="18" fill="#fff"/></g><circle cx="200" cy="170" r="48" fill="rgba(0,0,0,.4)"/><g clip-path="inset(0)"><g class="wave" style="animation-duration:5s"><path d="M0 ${sig}" transform="translate(0 40)" fill="none" stroke="#7ef0d4" stroke-width="3"/></g></g><text x="200" y="430" text-anchor="middle" font-size="22" fill="#fff">Pic périodique = défaut sur une piste</text></svg>`,run(){}}},
+ cadenas(){return {html:`<svg class="anim" viewBox="0 0 400 440"><style>.lv{transform-origin:200px 230px;animation:lv 12s infinite}@keyframes lv{0%,8%{transform:rotate(0)}16%,100%{transform:rotate(-55deg)}}.ld{animation:ld 12s infinite}@keyframes ld{0%,22%{transform:translateY(-200px);opacity:0}30%,100%{transform:none;opacity:1}}.tg{animation:tg 12s infinite}@keyframes tg{0%,38%{opacity:0}44%,100%{opacity:1}}.vat{animation:tg2 12s infinite}@keyframes tg2{0%,56%{opacity:0}62%,100%{opacity:1}}.mt{animation:tg3 12s infinite}@keyframes tg3{0%,74%{opacity:0}80%,100%{opacity:1}}</style><rect x="110" y="60" width="180" height="300" rx="16" fill="rgba(255,255,255,.15)" stroke="#fff" stroke-width="3"/><g class="lv"><rect x="190" y="130" width="20" height="100" rx="8" fill="#e63946"/></g><circle cx="200" cy="230" r="16" fill="#fff"/><text x="300" y="140" font-size="22" fill="#fff">I</text><text x="300" y="320" font-size="22" fill="#fff">O</text><g class="ld"><path d="M222 262v-14a16 16 0 0 1 32 0v14" fill="none" stroke="#fff" stroke-width="7"/><rect x="214" y="260" width="48" height="40" rx="6" fill="#ffb020"/></g><g class="tg"><rect x="128" y="300" width="70" height="44" rx="5" fill="#e63946"/><text x="163" y="328" text-anchor="middle" font-size="16" font-weight="800" fill="#fff">DANGER</text></g><g class="vat"><rect x="300" y="200" width="60" height="96" rx="10" fill="#222" stroke="#fff" stroke-width="2"/><text x="330" y="244" text-anchor="middle" font-size="22" font-weight="800" fill="#2ec27e">0 V</text><circle cx="330" cy="270" r="8" fill="#2ec27e"/></g><g class="mt" stroke="#7ef0d4" stroke-width="5" fill="none"><path d="M60 300v60M40 360h40M46 372h28M52 384h16M60 300h60"/></g><text x="200" y="430" text-anchor="middle" font-size="22" fill="#fff">Séparer · condamner · identifier · VAT · MALT-CCT</text></svg>`,run(){}}}
+};
+
+/* ---------- pages par plage ---------- */
+const zones=["Vendée","Pays de la Loire","France"];
+function pagesActus(){return zones.map(z=>{const l=(C.actus||[]).filter(a=>a.zone===z).slice(0,3);if(!l.length)return "";
+  return `<section class="page"><div><span class="kick">L'actualité du jour</span><h2>${esc(z)}</h2></div><div class="cards">${l.map(a=>`<div class="card"><h3>${esc(a.titre)}</h3><p>${esc(a.texte)}</p><div class="src">${esc(a.source)}</div></div>`).join("")}</div></section>`}).filter(Boolean)}
+function pageMeteo(titre,sous){const m=C.meteo||{};
+  return `<section class="page two"><div><span class="kick">${esc(sous)}</span><h1 class="huge">${titre}</h1><p class="lead">${esc(m.resume)}</p></div><div><div style="display:flex;align-items:center;gap:2vw;margin-bottom:2vh"><svg class="wxi" viewBox="0 0 120 90" aria-hidden="true"><g class="wave" style="animation:none"><circle cx="40" cy="38" r="20" fill="#ffd166"/><path d="M30 78a18 18 0 0 1 4-36 26 26 0 0 1 50 6 16 16 0 0 1 6 30z" fill="#e9eef5"/></g></svg><div><h3>Météo en Vendée</h3><span class="lead" style="margin:0">${esc(m.ciel)} · ${esc(m.vigilance)}</span></div></div><div class="wx"><div><b>${esc(m.matin)}</b><span>Le matin</span></div><div><b>${esc(m.apres)}</b><span>L'après-midi</span></div><div><b>${esc(m.vent)}</b><span>Vent</span></div><div><b>${esc(m.rafales)}</b><span>Rafales</span></div></div><div class="src">${esc(m.source)}</div></div></section>`}
+function grille(t,l,k){return `<section class="page"><div><span class="kick">${esc(k)}</span><h2>${esc(t)}</h2></div><div class="epis ${l.length<=4?"four":""}">${l.map((e,i)=>`<div class="epi">${ico(e.epi,i)}<div><b>${esc(e.nom)}</b><span>${esc(e.quand)}</span></div></div>`).join("")}</div></section>`}
+const R={
+ accueil:()=>[pageMeteo("Bienvenue à l'atelier","Bonjour à toutes et à tous"),...pagesActus()],
+ fin:()=>[pageMeteo("Bonne fin de journée","Merci pour votre travail"),...pagesActus()],
+ securite(){const s=C.securite||{};return [
+  grille("Les EPI en atelier de maintenance",s.atelier||[],s.theme||"Sécurité"),
+  grille("Éolien terrestre",s.onshore||[],"Technicien de maintenance éolienne"),
+  grille("Éolien en mer",s.offshore||[],"Technicien offshore").replace("</section>",`<p class="tip">${esc(s.gwo)}</p></section>`),
+  `<section class="page"><span class="kick">La règle du jour</span><h1 class="huge">${esc(s.regle)}</h1><div class="src">${esc(s.reperes)}</div></section>`]},
+ maint(){const m=C.maintenance||{},a=(ANIM[m.animation]||ANIM.etoile)();R._run=a.run;return [
+  `<section class="page two mt"><div><span class="kick">Une technique à apprendre</span><h2>${esc(m.titre)}</h2><p class="lead">${esc(m.intro)}</p><ol class="st" id="st" style="margin-top:2.4vh">${(m.etapes||[]).map(e=>`<li>${esc(e)}</li>`).join("")}</ol></div><div>${a.html}<p class="tip">${esc(m.astuce)}</p></div></section>`]},
+ menu(){const m=C.menu||{};const col=(t,l)=>`<div><h2>${t}</h2><ul>${l.map(x=>`<li>${esc(x)}</li>`).join("")}</ul></div>`;
+  return [`<section class="page"><div><span class="kick">Ce midi au lycée</span><h1 class="huge">Le menu du jour</h1></div>${m.disponible?`<div class="menu">${col("KFet",m.kfet||[])}${col("Self",m.self||[])}</div>`:`<p class="lead">${esc(m.note)} Rendez-vous au self et à la KFet à partir de 11 h 30.</p>`}<div class="src">${esc(m.source)}</div></section>`]},
+ repas(){const r=C.repas||{};return [`<section class="page two"><div><span class="kick">Pause déjeuner</span><h1 class="huge">Bon appétit !</h1><div class="rot" id="rot">${(r.conseils||[]).map(c=>`<span>${esc(c)}</span>`).join("")}</div><div class="src">${esc(r.source)}</div></div><svg class="anim" viewBox="0 0 400 360" aria-hidden="true"><g class="steam" stroke="#fff" stroke-width="6" fill="none" stroke-linecap="round"><path d="M150 150q-15-25 0-50t0-50"/><path d="M200 150q-15-25 0-50t0-50"/><path d="M250 150q-15-25 0-50t0-50"/></g><ellipse cx="200" cy="250" rx="170" ry="60" fill="#fff" opacity=".9"/><ellipse cx="200" cy="240" rx="120" ry="38" fill="#f1f3f6"/><circle cx="160" cy="232" r="22" fill="#2ec27e"/><circle cx="205" cy="228" r="24" fill="#ff9f1c"/><circle cx="246" cy="236" r="18" fill="#e63946"/><rect x="10" y="190" width="10" height="120" rx="5" fill="#fff"/><rect x="380" y="190" width="10" height="120" rx="5" fill="#fff"/></svg></section>`]},
+ ferme:()=>[`<section class="page"><span class="kick">À bientôt</span><h1 class="huge">L'atelier est fermé</h1><p class="lead">Ouverture du lundi au samedi, de 8 h à 17 h.</p></section>`]
+};
+
+/* ---------- moteur ---------- */
+const DUREE=14000;let pages=[],idx=0,t0=0,cur="",timers=[];
+function rendre(){
+  const p=plage();cur=p.id+p.nom;
+  const r=document.documentElement.style;r.setProperty("--a",p.pal[0]);r.setProperty("--b",p.pal[1]);r.setProperty("--acc",p.pal[2]);
+  $("slot").textContent=p.nom;
+  timers.forEach(clearInterval);timers=[];R._run=null;
+  const html=C?R[p.id]():[`<section class="page"><h2>Contenu indisponible</h2><p class="lead">Le fichier du jour n'a pas pu être lu.</p></section>`];
+  $("stage").innerHTML=html.join("");pages=[...$("stage").children];
+  $("dots").innerHTML=pages.length>1?pages.map(()=>"<i></i>").join(""):"";
+  aller(0);
+  if(R._run){const t=R._run();if(t)timers.push(t)}
+  const st=$("st");if(st){let k=0;const f=()=>{[...st.children].forEach((li,i)=>li.classList.toggle("on",i===k%st.children.length));k++};f();timers.push(setInterval(f,4000))}
+  const ro=$("rot");if(ro){let k=0;const f=()=>{[...ro.children].forEach((s,i)=>s.classList.toggle("on",i===k%ro.children.length));k++};f();timers.push(setInterval(f,6000))}
+}
+function aller(i){idx=(i+pages.length)%pages.length;t0=performance.now();pages.forEach((s,n)=>s.classList.toggle("on",n===idx));[...$("dots").children].forEach((d,n)=>d.classList.toggle("on",n===idx))}
+function boucle(now){if(pages.length>1){const q=(now-t0)/DUREE;$("prog").style.width=Math.min(100,q*100)+"%";if(q>=1)aller(idx+1)}else $("prog").style.width="100%";requestAnimationFrame(boucle)}
+function horloge(){const n=new Date();$("h").textContent=n.toLocaleTimeString("fr-FR",{hour:"2-digit",minute:"2-digit"});
+  const d=n.toLocaleDateString("fr-FR",{weekday:"long",day:"numeric",month:"long",year:"numeric"});$("date").textContent=d.charAt(0).toUpperCase()+d.slice(1);
+  const p=plage();if(p.id+p.nom!==cur)rendre()}
+document.addEventListener("keydown",e=>{if(e.key==="ArrowRight")aller(idx+1);if(e.key==="ArrowLeft")aller(idx-1)});
+addEventListener("hashchange",rendre);
+fetch("contenu.json",{cache:"no-store"}).then(r=>r.json()).then(j=>{C=j;$("maj").textContent=j.maj||""}).catch(()=>{}).finally(()=>{rendre();horloge()});
+sceneSuiv();setInterval(sceneSuiv,240000);setInterval(horloge,10000);setInterval(()=>location.reload(),3600000*3);requestAnimationFrame(boucle);
+}
+</script>
+</body>
+</html>

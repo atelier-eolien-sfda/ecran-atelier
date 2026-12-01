@@ -1,0 +1,83 @@
+{
+  "date": "2026-12-01",
+  "maj": "Mis à jour le mardi 1er décembre 2026",
+  "meteo": {
+    "ciel": "Couvert",
+    "icone": "nuage",
+    "resume": "Ciel gris toute la journée sur la Vendée, avant le retour de l'anticyclone.",
+    "matin": "5 à 11 °C",
+    "apres": "7 à 13 °C",
+    "vent": "SSE 15 à 20 km/h",
+    "rafales": "25 à 30 km/h",
+    "vigilance": "Pas de vigilance particulière",
+    "source": "TV Vendée, Ouest-France, Météo-France"
+  },
+  "actus": [
+    {"zone": "Vendée", "titre": "Mines de métaux rares : consultation publique", "texte": "Du 4 décembre 2026 au 18 janvier 2027, le public peut donner son avis sur un permis de recherches d'antimoine, de tungstène et d'or dans le bocage vendéen.", "source": "Ouest-France"},
+    {"zone": "Vendée", "titre": "Journée de mobilisation à La Roche-sur-Yon", "texte": "Un cortège pour les salaires est parti ce matin à La Roche-sur-Yon ; un second rassemblement est prévu à Fontenay-le-Comte en fin de journée.", "source": "Ouest-France"},
+    {"zone": "Vendée", "titre": "Théâtre au Grand R", "texte": "Jeanne Balibar joue seule en scène au Grand R de La Roche-sur-Yon les 1er et 2 décembre.", "source": "Ouest-France"},
+    {"zone": "Pays de la Loire", "titre": "Université de Nantes : reprise des cours", "texte": "Après une consultation en ligne où 57 % des étudiants ont voté pour la reprise, les cours reprennent progressivement au Tertre et à la Lombarderie.", "source": "France 3 Pays de la Loire"},
+    {"zone": "Pays de la Loire", "titre": "Tramway perturbé à Nantes", "texte": "La manifestation part à 14 h du Miroir d'eau : plusieurs lignes de tram et de bus sont coupées dans le centre-ville.", "source": "Ouest-France, Nantes.evous"},
+    {"zone": "France", "titre": "Le Smic augmente de 1,6 %", "texte": "La revalorisation est avancée au 1er décembre : le Smic mensuel dépasse pour la première fois 1 500 € nets.", "source": "franceinfo, Yahoo Actualités"},
+    {"zone": "France", "titre": "Le prix repère du gaz augmente de 5,8 %", "texte": "La hausse s'applique dès ce 1er décembre pour la majorité des ménages, liée aux marchés du gaz.", "source": "franceinfo"},
+    {"zone": "France", "titre": "Grève interprofessionnelle", "texte": "Fonctionnaires et salariés du privé manifestent pour les salaires dans plus de 150 villes à l'appel des syndicats.", "source": "franceinfo"}
+  ],
+  "securite": {
+    "theme": "Les EPI : la dernière barrière, pas la première",
+    "atelier": [
+      {"epi": "chaussures", "nom": "Chaussures de sécurité", "quand": "En permanence dans l'atelier"},
+      {"epi": "lunettes", "nom": "Lunettes de protection", "quand": "Perçage, meulage, soufflage, produits"},
+      {"epi": "gants", "nom": "Gants adaptés au risque", "quand": "Manutention, coupure, produits ; jamais près d'une machine tournante"},
+      {"epi": "auditif", "nom": "Protection auditive", "quand": "Au-delà de 80 dB(A) : compresseur, meuleuse"},
+      {"epi": "casque", "nom": "Casque", "quand": "Levage, travail sous charge, risque de chute d'objets"},
+      {"epi": "tenue", "nom": "Tenue ajustée", "quand": "Pas de bijoux, cheveux attachés, manches fermées"}
+    ],
+    "onshore": [
+      {"epi": "harnais", "nom": "Harnais + double longe", "quand": "Ascension du mât et travail en nacelle, toujours attaché"},
+      {"epi": "casque", "nom": "Casque à jugulaire", "quand": "Dans le mât, la nacelle et sous la machine"},
+      {"epi": "electrique", "nom": "Gants isolants + écran facial", "quand": "Manœuvres et consignation électriques (NF C18-510)"},
+      {"epi": "lampe", "nom": "Lampe frontale", "quand": "Mât et zones peu éclairées"}
+    ],
+    "offshore": [
+      {"epi": "gilet", "nom": "Gilet de sauvetage", "quand": "Sur le navire de transfert et pendant le transfert"},
+      {"epi": "combinaison", "nom": "Combinaison d'immersion", "quand": "Eau froide : protège de l'hypothermie"},
+      {"epi": "balise", "nom": "Balise de localisation personnelle", "quand": "Portée en permanence en mer"},
+      {"epi": "harnais", "nom": "Harnais + double longe", "quand": "Montée sur la fondation puis dans le mât"}
+    ],
+    "gwo": "Formation GWO BST obligatoire : premiers secours, manutention, incendie, travail en hauteur, survie en mer (offshore).",
+    "regle": "Avant toute intervention : j'analyse le risque, je vérifie mes EPI, je préviens mon binôme.",
+    "reperes": "Repères : INRS, référentiel GWO, NF C18-510"
+  },
+  "maintenance": {
+    "titre": "Le serrage en étoile d'une bride",
+    "intro": "Brides de mât, de pales ou de couronne : on serre en croisant pour plaquer les pièces de façon uniforme.",
+    "animation": "etoile",
+    "etapes": [
+      "Nettoyer, contrôler et lubrifier vis et écrous selon la notice",
+      "Approcher à la main tous les écrous",
+      "Serrer en étoile : 1-5-3-7-2-6-4-8",
+      "Monter en paliers : 30 %, 60 %, puis 100 % du couple",
+      "Contrôler en tour complet et marquer les écrous"
+    ],
+    "astuce": "Le couple et la méthode (clé dynamométrique, tendeur hydraulique) sont toujours ceux du constructeur."
+  },
+  "menu": {
+    "disponible": false,
+    "kfet": [],
+    "self": [],
+    "note": "Le menu de décembre n'est pas encore publié sur le site du lycée.",
+    "source": "stfrancoislaroche.fr › Restauration"
+  },
+  "repas": {
+    "conseils": [
+      "Au moins 5 fruits et légumes par jour",
+      "L'eau est la seule boisson indispensable",
+      "Des légumineuses au moins 2 fois par semaine : lentilles, pois chiches, haricots",
+      "Des féculents complets plutôt que raffinés",
+      "Moins de produits sucrés, salés et gras",
+      "Manger assis, prendre son temps, à heures régulières",
+      "Bouger au moins 30 minutes par jour"
+    ],
+    "source": "Repères mangerbouger.fr (Santé publique France)"
+  }
+}
