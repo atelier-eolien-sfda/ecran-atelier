@@ -40,6 +40,11 @@ h1,h2,h3,.cond{font-family:"Barlow Condensed",Barlow,sans-serif;font-weight:800;
 @keyframes spin{to{transform:rotate(360deg)}}
 .wave{animation:wave 9s linear infinite}
 @keyframes wave{to{transform:translateX(-400px)}}
+@keyframes flow{to{stroke-dashoffset:-80}}
+@keyframes conv{from{transform:translateX(-80px)}to{transform:translateX(640px)}}
+@keyframes arm{from{transform:rotate(-25deg)}to{transform:rotate(20deg)}}
+@keyframes arm2{from{transform:rotate(40deg)}to{transform:rotate(-30deg)}}
+@keyframes gauge{from{transform:rotate(-70deg)}to{transform:rotate(55deg)}}
 .streak{animation:streak linear infinite;opacity:.35}
 @keyframes streak{from{transform:translateX(-30vw)}to{transform:translateX(130vw)}}
 /* ---------- bandeau ---------- */
@@ -102,7 +107,7 @@ footer{display:flex;align-items:center;gap:1.5vw;padding:1.6vh 3vw}
 </head>
 <body>
 <div id="bg"><div class="blob b1"></div><div class="blob b2"></div></div>
-<header><span class="slot" id="slot">Atelier</span><div class="hd"><b id="titre">Atelier BTS MS option Éolien</b><span id="date">Lycée Saint-François d'Assise</span></div><div class="clock" id="h">--:--</div></header>
+<header><span class="slot" id="slot">Atelier</span><div class="hd"><b id="titre">Atelier maintenance industrielle et éolienne</b><span id="date">Lycée Saint-François d'Assise</span></div><div class="clock" id="h">--:--</div></header>
 <main id="stage"><section class="page on"><h2>Chargement…</h2></section></main>
 <div class="credit" id="credit"></div>
 <footer><div class="bar"><i id="prog"></i></div><div class="dots" id="dots"></div><span class="maj" id="maj"></span></footer>
@@ -162,9 +167,14 @@ const PH={
  serrage:{f:"Narrow_clearance_tools.jpg",c:"Smigler"},
  roulement:{f:"Ball_Bearing_with_Semi_Transparent_Cover.JPG",c:"Mr. PIM"},
  fruits:{f:"Fresh_cut_fruits_and_vegetables.jpg",c:"Peggy Greb / USDA"},
+ pompe:{f:"Warman_centrifugal_pump.jpg",c:"Bernard S. Janse"},
+ robots:{f:"Staeubli_Robots_line.jpg",c:"Clemenspool"},
+ kuka:{f:"Factory_Automation_Robotics_Palettizing_Bread.jpg",c:"KUKA Roboter GmbH"},
+ accouplement:{f:"Kops2-Maschine3-Pumpe_u_Kupplung-5.UG-01.JPG",c:"Asurnipal"},
+ armoire:{f:"Wiring_inside_pressure_switch_cabinet.jpg",c:"Sebastiansmartguy101"},
  panier:{f:"Fruit_and_vegetables_basket.jpg",c:"National Cancer Institute"}
 };
-const PH_PLAGE={accueil:["offshore1","nacelleFr","offshore3"],fin:["offshore2","offshore1","nacelleFr"],securite:["epi","nacelle","offshore3"],maint:["nacelle","serrage","roulement"],menu:["panier","fruits"],repas:["fruits","panier"],ferme:["offshore2"]};
+const PH_PLAGE={accueil:["offshore1","robots","nacelleFr","pompe","offshore3"],fin:["offshore2","kuka","offshore1","accouplement"],securite:["epi","armoire","nacelle","pompe","offshore3"],maint:["nacelle","accouplement","serrage","robots","roulement","armoire"],menu:["panier","fruits"],repas:["fruits","panier"],ferme:["offshore2","robots"]};
 
 /* ---------- scènes de fond ---------- */
 const turb=(x,y,h,d)=>`<g transform="translate(${x} ${y})" fill="rgba(255,255,255,.85)"><path d="M-2 0L-5 ${h}H5L2 0z"/><g class="spin" style="animation-duration:${d}s"><path d="M0 0L-3 -${h*.55}Q0 -${h*.6} 3 -${h*.55}z"/><path d="M0 0L-3 -${h*.55}Q0 -${h*.6} 3 -${h*.55}z" transform="rotate(120)"/><path d="M0 0L-3 -${h*.55}Q0 -${h*.6} 3 -${h*.55}z" transform="rotate(240)"/><circle r="4"/></g></g>`;
@@ -175,6 +185,15 @@ const SC={
  mer:`<svg class="scene" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMax slice">${streaks}${turb(300,600,170,6.5)}${turb(700,580,190,7.4)}${turb(1100,610,150,5.6)}${turb(1450,590,180,6.9)}<g class="wave"><path d="M0 700${"q50-26 100 0t100 0".repeat(10)}V900H0z" fill="rgba(0,0,0,.3)"/></g><g class="wave" style="animation-duration:6s"><path d="M0 760${"q50-22 100 0t100 0".repeat(10)}V900H0z" fill="rgba(0,0,0,.35)"/></g></svg>`,
  atelier:`<svg class="scene" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">${gear(1350,180,150,30)}${gear(1130,330,90,18,1)}${gear(200,760,170,34,1)}${gear(430,640,80,16)}${streaks}</svg>`
 };
+SC.usine=`<svg class="scene" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMax slice">${streaks}
+ <g fill="rgba(255,255,255,.12)"><rect x="0" y="250" width="1600" height="18"/><rect x="120" y="268" width="14" height="380"/><rect x="1460" y="268" width="14" height="380"/></g>
+ <g stroke="rgba(255,255,255,.35)" stroke-width="10" fill="none"><path d="M0 180H700V250"/><path d="M1600 140H1050V250"/></g>
+ <path d="M0 180H700V250M1600 140H1050V250" stroke="var(--acc)" stroke-width="4" fill="none" stroke-dasharray="18 22" style="animation:flow 2s linear infinite"/>
+ <g transform="translate(1250 520)"><rect x="-70" y="-50" width="140" height="100" rx="12" fill="rgba(255,255,255,.22)"/><g fill="rgba(255,255,255,.3)">${[0,1,2,3,4].map(i=>`<rect x="${-60+i*26}" y="-62" width="16" height="12"/>`).join("")}</g><circle cx="-110" cy="0" r="34" fill="none" stroke="rgba(255,255,255,.4)" stroke-width="8"/><g class="spin" style="animation-duration:1.6s"><path d="M-110 -30V30M-140 0H-80" stroke="rgba(255,255,255,.5)" stroke-width="6"/></g></g>
+ <g transform="translate(330 470)"><rect x="-40" y="120" width="80" height="40" rx="6" fill="rgba(255,255,255,.25)"/><g style="transform-origin:0 120px;animation:arm 5s ease-in-out infinite alternate"><rect x="-12" y="0" width="24" height="125" rx="10" fill="rgba(255,255,255,.3)"/><g style="transform-origin:0 0;animation:arm2 4s ease-in-out infinite alternate"><rect x="-10" y="-110" width="20" height="115" rx="9" fill="rgba(255,255,255,.3)"/><path d="M-16 -118h32M-16 -118v-16M16 -118v-16" stroke="var(--acc)" stroke-width="6" fill="none"/></g><circle r="16" fill="var(--acc)"/></g></g>
+ <g transform="translate(560 650)"><rect x="0" y="0" width="620" height="22" rx="11" fill="rgba(255,255,255,.3)"/>${[0,1,2,3,4,5,6,7].map(i=>`<circle class="spin" cx="${20+i*82}" cy="11" r="9" fill="none" stroke="rgba(0,0,0,.35)" stroke-width="3" stroke-dasharray="6 6" style="animation-duration:1s"/>`).join("")}<g style="animation:conv 8s linear infinite">${[0,1,2].map(i=>`<rect x="${i*220}" y="-56" width="70" height="56" rx="4" fill="rgba(255,190,90,.55)"/>`).join("")}</g></g>
+ <g transform="translate(900 380)"><circle r="46" fill="rgba(255,255,255,.18)" stroke="rgba(255,255,255,.5)" stroke-width="4"/><path d="M-30 18A36 36 0 1 1 30 18" fill="none" stroke="rgba(255,255,255,.35)" stroke-width="6"/><g style="animation:gauge 3s ease-in-out infinite alternate"><path d="M0 0L0 -34" stroke="var(--acc)" stroke-width="5" stroke-linecap="round"/></g><circle r="6" fill="#fff"/></g>
+ <path d="M0 800Q400 760 800 790T1600 780V900H0z" fill="rgba(0,0,0,.35)"/></svg>`;
 $("bg").insertAdjacentHTML("beforeend",Object.values(SC).join(""));
 const svgs=[...document.querySelectorAll(".scene")];let seq=svgs,si=0;
 function photos(id){
@@ -203,6 +222,15 @@ const ANIM={
  roulement(){let billes="";for(let i=0;i<10;i++){const a=i*36*Math.PI/180;billes+=`<circle cx="${200+95*Math.cos(a)}" cy="${170+95*Math.sin(a)}" r="18" fill="#cfd8e3" stroke="#fff" stroke-width="2"/>`}
   const sig=Array.from({length:40},(_,i)=>`${i*20} ${i%10===5?300:360+Math.sin(i)*14}`).join(" L");
   return {html:`<svg class="anim" viewBox="0 0 400 440"><circle cx="200" cy="170" r="140" fill="none" stroke="#fff" stroke-width="24" opacity=".7"/><g class="spin" style="animation-duration:12s;transform-origin:200px 170px;transform-box:view-box">${billes}</g><g class="spin" style="animation-duration:5s;transform-origin:200px 170px;transform-box:view-box"><circle cx="200" cy="170" r="66" fill="none" stroke="var(--acc)" stroke-width="18"/><rect x="196" y="96" width="8" height="18" fill="#fff"/></g><circle cx="200" cy="170" r="48" fill="rgba(0,0,0,.4)"/><g clip-path="inset(0)"><g class="wave" style="animation-duration:5s"><path d="M0 ${sig}" transform="translate(0 40)" fill="none" stroke="#7ef0d4" stroke-width="3"/></g></g><text x="200" y="430" text-anchor="middle" font-size="22" fill="#fff">Pic périodique = défaut sur une piste</text></svg>`,run(){}}},
+ alignement(){return {html:`<svg class="anim" viewBox="0 0 400 440"><style>.pp{animation:pp 10s ease-in-out infinite}@keyframes pp{0%,15%{transform:translate(0,14px) rotate(2.5deg)}55%,100%{transform:none}}.ok{animation:ok 10s infinite}@keyframes ok{0%,55%{opacity:0}62%,100%{opacity:1}}.bad{animation:bad 10s infinite}@keyframes bad{0%,50%{opacity:1}56%,100%{opacity:0}}.beam{animation:beam 1s ease-in-out infinite alternate}@keyframes beam{to{opacity:.35}}</style>
+ <rect x="20" y="300" width="360" height="20" rx="4" fill="rgba(255,255,255,.25)"/>
+ <g><rect x="30" y="170" width="140" height="120" rx="14" fill="#5b7fa6" stroke="#fff" stroke-width="3"/>${[0,1,2,3,4,5].map(i=>`<rect x="${40+i*21}" y="160" width="12" height="12" fill="#5b7fa6"/>`).join("")}<rect x="170" y="222" width="34" height="16" fill="#cfd8e3"/><text x="100" y="236" text-anchor="middle" font-size="22" font-weight="800" fill="#fff">MOTEUR</text><rect x="60" y="290" width="80" height="12" fill="#3d5a7a"/></g>
+ <g class="pp" style="transform-origin:300px 300px"><rect x="230" y="190" width="130" height="100" rx="40" fill="#2ec27e" stroke="#fff" stroke-width="3"/><rect x="196" y="222" width="34" height="16" fill="#cfd8e3"/><text x="295" y="246" text-anchor="middle" font-size="22" font-weight="800" fill="#fff">POMPE</text><rect x="255" y="290" width="80" height="12" fill="#1f8a57"/><rect x="212" y="214" width="10" height="32" rx="3" fill="var(--acc)"/></g>
+ <rect x="188" y="210" width="10" height="36" rx="3" fill="var(--acc)"/>
+ <path class="beam" d="M193 120V206" stroke="#ff3b3b" stroke-width="3"/><rect x="178" y="96" width="30" height="24" rx="4" fill="#222" stroke="#fff"/><text x="193" y="88" text-anchor="middle" font-size="16" fill="#fff">laser</text>
+ <text class="bad" x="200" y="370" text-anchor="middle" font-size="26" font-weight="800" fill="#ffb020">Désalignement : on cale et on déplace</text>
+ <text class="ok" x="200" y="370" text-anchor="middle" font-size="26" font-weight="800" fill="#2ec27e">Arbres alignés ✓</text>
+ <text x="200" y="420" text-anchor="middle" font-size="20" fill="#fff">Tolérances : celles du constructeur</text></svg>`,run(){}}},
  cadenas(){return {html:`<svg class="anim" viewBox="0 0 400 440"><style>.lv{transform-origin:200px 230px;animation:lv 12s infinite}@keyframes lv{0%,8%{transform:rotate(0)}16%,100%{transform:rotate(-55deg)}}.ld{animation:ld 12s infinite}@keyframes ld{0%,22%{transform:translateY(-200px);opacity:0}30%,100%{transform:none;opacity:1}}.tg{animation:tg 12s infinite}@keyframes tg{0%,38%{opacity:0}44%,100%{opacity:1}}.vat{animation:tg2 12s infinite}@keyframes tg2{0%,56%{opacity:0}62%,100%{opacity:1}}.mt{animation:tg3 12s infinite}@keyframes tg3{0%,74%{opacity:0}80%,100%{opacity:1}}</style><rect x="110" y="60" width="180" height="300" rx="16" fill="rgba(255,255,255,.15)" stroke="#fff" stroke-width="3"/><g class="lv"><rect x="190" y="130" width="20" height="100" rx="8" fill="#e63946"/></g><circle cx="200" cy="230" r="16" fill="#fff"/><text x="300" y="140" font-size="22" fill="#fff">I</text><text x="300" y="320" font-size="22" fill="#fff">O</text><g class="ld"><path d="M222 262v-14a16 16 0 0 1 32 0v14" fill="none" stroke="#fff" stroke-width="7"/><rect x="214" y="260" width="48" height="40" rx="6" fill="#ffb020"/></g><g class="tg"><rect x="128" y="300" width="70" height="44" rx="5" fill="#e63946"/><text x="163" y="328" text-anchor="middle" font-size="16" font-weight="800" fill="#fff">DANGER</text></g><g class="vat"><rect x="300" y="200" width="60" height="96" rx="10" fill="#222" stroke="#fff" stroke-width="2"/><text x="330" y="244" text-anchor="middle" font-size="22" font-weight="800" fill="#2ec27e">0 V</text><circle cx="330" cy="270" r="8" fill="#2ec27e"/></g><g class="mt" stroke="#7ef0d4" stroke-width="5" fill="none"><path d="M60 300v60M40 360h40M46 372h28M52 384h16M60 300h60"/></g><text x="200" y="430" text-anchor="middle" font-size="22" fill="#fff">Séparer · condamner · identifier · VAT · MALT-CCT</text></svg>`,run(){}}}
 };
 
@@ -246,12 +274,12 @@ const R={
  accueil:()=>[pageMeteo("Bienvenue à l'atelier","Bonjour à toutes et à tous"),...pagesActus()],
  fin:()=>[pageMeteo("Bonne fin de journée","Merci pour votre travail"),...pagesActus()],
  securite(){const s=C.securite||{};return [
-  grille("Les EPI en atelier de maintenance",s.atelier||[],s.theme||"Sécurité"),
+  grille("Maintenance industrielle : les EPI en atelier",s.atelier||[],s.theme||"Sécurité"),
   grille("Éolien terrestre",s.onshore||[],"Technicien de maintenance éolienne"),
   grille("Éolien en mer",s.offshore||[],"Technicien offshore").replace("</section>",`<p class="tip">${esc(s.gwo)}</p></section>`),
   `<section class="page"><span class="kick">La règle du jour</span><h1 class="huge">${esc(s.regle)}</h1><div class="src">${esc(s.reperes)}</div></section>`]},
  maint(){const m=C.maintenance||{},a=(ANIM[m.animation]||ANIM.etoile)();R._run=a.run;return [
-  `<section class="page two mt"><div><span class="kick">Une technique à apprendre</span><h2>${esc(m.titre)}</h2><p class="lead">${esc(m.intro)}</p><ol class="st" id="st" style="margin-top:2.4vh">${(m.etapes||[]).map(e=>`<li>${esc(e)}</li>`).join("")}</ol></div><div>${a.html}<p class="tip">${esc(m.astuce)}</p></div></section>`]},
+  `<section class="page two mt"><div><span class="kick">${esc(m.domaine||"Maintenance industrielle et éolienne")}</span><h2>${esc(m.titre)}</h2><p class="lead">${esc(m.intro)}</p><ol class="st" id="st" style="margin-top:2.4vh">${(m.etapes||[]).map(e=>`<li>${esc(e)}</li>`).join("")}</ol></div><div>${a.html}<p class="tip">${esc(m.astuce)}</p></div></section>`]},
  menu(){const m=C.menu||{};const col=(t,l)=>`<div><h2>${t}</h2><ul>${l.map(x=>`<li>${esc(x)}</li>`).join("")}</ul></div>`;
   return [`<section class="page"><div><span class="kick">Ce midi au lycée</span><h1 class="huge">Le menu du jour</h1></div>${m.disponible?`<div class="menu">${col("KFet",m.kfet||[])}${col("Self",m.self||[])}</div>`:`<p class="lead">${esc(m.note)} Rendez-vous au self et à la KFet à partir de 11 h 30.</p>`}<div class="src">${esc(m.source)}</div></section>`]},
  repas(){const r=C.repas||{};return [`<section class="page two"><div><span class="kick">Pause déjeuner</span><h1 class="huge">Bon appétit !</h1><div class="rot" id="rot">${(r.conseils||[]).map(c=>`<span>${esc(c)}</span>`).join("")}</div><div class="src">${esc(r.source)}</div></div><svg class="anim" viewBox="0 0 400 360" aria-hidden="true"><g class="steam" stroke="#fff" stroke-width="6" fill="none" stroke-linecap="round"><path d="M150 150q-15-25 0-50t0-50"/><path d="M200 150q-15-25 0-50t0-50"/><path d="M250 150q-15-25 0-50t0-50"/></g><ellipse cx="200" cy="250" rx="170" ry="60" fill="#fff" opacity=".9"/><ellipse cx="200" cy="240" rx="120" ry="38" fill="#f1f3f6"/><circle cx="160" cy="232" r="22" fill="#2ec27e"/><circle cx="205" cy="228" r="24" fill="#ff9f1c"/><circle cx="246" cy="236" r="18" fill="#e63946"/><rect x="10" y="190" width="10" height="120" rx="5" fill="#fff"/><rect x="380" y="190" width="10" height="120" rx="5" fill="#fff"/></svg></section>`]},
