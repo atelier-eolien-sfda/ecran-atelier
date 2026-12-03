@@ -309,7 +309,7 @@ function horloge(){const n=new Date();$("h").textContent=n.toLocaleTimeString("f
 document.addEventListener("keydown",e=>{if(e.key==="ArrowRight")aller(idx+1);if(e.key==="ArrowLeft")aller(idx-1)});
 addEventListener("hashchange",rendre);
 fetch("contenu.json",{cache:"no-store"}).then(r=>r.json()).then(j=>{C=j;$("maj").textContent=j.maj||""}).catch(()=>{}).finally(()=>{rendre();horloge()});
-setInterval(sceneSuiv,75000);setInterval(horloge,10000);meteoLive();setInterval(meteoLive,900000);setInterval(()=>location.reload(),3600000*3);requestAnimationFrame(boucle);
+setInterval(sceneSuiv,30000);setInterval(horloge,10000);meteoLive();setInterval(meteoLive,900000);setInterval(()=>location.reload(),3600000*3);requestAnimationFrame(boucle);
 }
 </script>
 </body>
