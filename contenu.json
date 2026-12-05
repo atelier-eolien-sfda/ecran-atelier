@@ -1,180 +1,180 @@
 {
-  "date": "2026-12-04",
-  "maj": "Mis à jour le vendredi 4 décembre 2026",
+  "date": "2026-12-05",
+  "maj": "Mis à jour le samedi 5 décembre 2026",
   "meteo": {
-    "ciel": "Partiellement nuageux",
+    "ciel": "Brumes puis éclaircies",
     "icone": "nuage",
-    "resume": "Journée calme et sèche, grisailles possibles au lever du jour puis ciel partiellement nuageux, plus dégagé en soirée. Petit vent d'est.",
-    "matin": "5 à 8 °C",
-    "apres": "9 à 11 °C",
-    "vent": "E à ENE 7 à 10 km/h",
-    "rafales": "Jusqu'à 15 km/h",
+    "resume": "Temps sec et frais : brumes ou brouillards au lever du jour, puis éclaircies et ciel variable l'après-midi. Pas de pluie attendue, petit vent de nord-est.",
+    "matin": "3 à 5 °C",
+    "apres": "7 à 10 °C",
+    "vent": "NE à E 10 à 20 km/h",
+    "rafales": "Jusqu'à 25 km/h",
     "vigilance": "Vigilance : voir vigilance.meteofrance.fr",
-    "source": "Météo-France, Meteohorizon, Meteoblue"
+    "source": "Meteored (tameteo), Météominute, Météo Voyage"
   },
   "actus": [
     {
       "zone": "Vendée",
-      "titre": "Beaulieu-sous-la-Roche : le plus grand marché de Noël vendéen",
-      "texte": "34e édition du 4 au 6 décembre, entrée libre : une centaine d'artisans et producteurs sur cinq sites du bourg, une expo Playmobil et près de 40 000 visiteurs attendus.",
-      "source": "TV Vendée"
+      "titre": "Pirates et corsaires à l'Historial de la Vendée",
+      "texte": "Aux Lucs-sur-Boulogne, l'exposition « À l'abordage ! » retrace plusieurs siècles d'histoire de la piraterie. Elle est visible jusqu'au 29 août 2027.",
+      "source": "vendee.fr"
     },
     {
       "zone": "Vendée",
-      "titre": "Puy du Fou ouvert à Noël : le bocage fait le plein",
-      "texte": "Le parc ouvrira du 19 décembre au 3 janvier. Hôtels et gîtes des Epesses et des Herbiers voient les réservations s'envoler pour les vacances.",
-      "source": "ICI Vendée, Angers Info"
+      "titre": "Tronico : 25 M€ pour les implants médicaux",
+      "texte": "L'entreprise vendéenne de Saint-Philbert-de-Bouaine reçoit 25 millions d'euros, avec le soutien de France 2030, pour développer ses technologies d'implants médicaux.",
+      "source": "Infos Média Nantes"
     },
     {
       "zone": "Vendée",
-      "titre": "Ligne TER Les Sables-Saumur : des travaux urgents demandés",
-      "texte": "À Chantonnay, des élus se mobilisent : sans un chantier d'environ 4 M€ en 2027, le tronçon Thouars-Chantonnay, aux voies usées, risque de fermer.",
-      "source": "TV Vendée"
+      "titre": "Fêtes : pêcheurs et ostréiculteurs mobilisés",
+      "texte": "Huîtres, coquillages et crustacés vendéens seront en bonne place sur les tables de Noël. Le Département propose une carte des producteurs locaux pour consommer local.",
+      "source": "vendee.fr"
     },
     {
       "zone": "Pays de la Loire",
-      "titre": "Airbus Atlantic recrute à Nantes le 16 décembre",
-      "texte": "Matinée recrutement à France Travail Nantes-Chantenay : postes d'ajusteur-monteur, chaudronnier, peintre ou opérateur sur commande numérique. Inscription requise.",
+      "titre": "Saint-Nazaire lance ses Féeries de Noël ce soir",
+      "texte": "Feu d'artifice ce samedi à 19 h 15 depuis le toit de la base sous-marine. Patinoire et pistes de luge ouvriront le 12 décembre ; animations jusqu'au 3 janvier.",
       "source": "Infos Média Nantes"
     },
     {
       "zone": "Pays de la Loire",
-      "titre": "Une entreprise angevine primée avec le Futuroscope",
-      "texte": "DigitaLandmarks (Angers) et le Futuroscope ont reçu l'or au Grand Prix de la Créativité DOOH 2026 pour un écran numérique interactif, « La Fenêtre Immersive ».",
-      "source": "Angers Info"
+      "titre": "Le Zénith de Nantes Métropole a 20 ans",
+      "texte": "Ouverte en décembre 2006 à Saint-Herblain, la salle accueille jusqu'à 9 000 spectateurs et soutient les groupes régionaux avec ses soirées gratuites « OZ, Ouest au Zénith ».",
+      "source": "Infos Média Nantes"
     },
     {
       "zone": "Pays de la Loire",
-      "titre": "« Le Chant du Monde » de Lurçat revient à Angers",
-      "texte": "Prêtée depuis avril à Aubusson, la tapisserie monumentale de Jean Lurçat a retrouvé le 3 décembre le musée angevin où elle est exposée depuis 1968.",
+      "titre": "Angers : commerces ouverts ce dimanche 6 décembre",
+      "texte": "La préfecture a accordé une dérogation au repos dominical pour le centre-ville et le secteur de la gare. L'ouverture reste facultative ; les 13 et 20 décembre sont aussi prévus.",
       "source": "Angers Info"
     },
     {
       "zone": "France",
-      "titre": "Nucléaire : trois petits réacteurs soutenus par France 2030",
-      "texte": "Les projets de petits réacteurs modulaires (SMR) Otrera, Blue Capsule et NUWARD passent en phase 2 du plan d'investissement France 2030.",
-      "source": "Connaissance des Énergies (AFP)"
+      "titre": "Orléans accueille la Coupe du monde de sabre",
+      "texte": "Du 3 au 5 décembre, l'élite mondiale du sabre, chez les hommes et les femmes, s'affronte à Orléans pour une étape de la Coupe du monde d'escrime.",
+      "source": "Rekto Verso"
     },
     {
       "zone": "France",
-      "titre": "Air France-KLM change de nom : place à Aravel Group",
-      "texte": "Le groupe adopte un nouveau nom inspiré de la Caravelle. Les marques Air France, KLM et Transavia restent ; le changement sera voté en avril 2027.",
-      "source": "AeroTime"
+      "titre": "Safran veut racheter Theon International",
+      "texte": "Le motoriste et équipementier français négocie l'achat de 70,1 % de Theon International, spécialiste européen des équipements de vision nocturne.",
+      "source": "Rekto News"
     },
     {
       "zone": "France",
-      "titre": "Téléthon : 40e édition ce week-end",
-      "texte": "Les 4 et 5 décembre, 30 heures d'antenne sur France 2 et France 3 et des animations partout en France. Les dons au 3637 sont possibles jusqu'au 11 décembre.",
-      "source": "France Télévisions"
+      "titre": "Le ticket de métro parisien tire sa révérence",
+      "texte": "Après 126 ans d'existence, le célèbre petit ticket du métro de Paris disparaît, remplacé par des supports de transport dématérialisés.",
+      "source": "Rekto News"
     }
   ],
   "securite": {
-    "theme": "Levage et manutention : la charge ne passe jamais au-dessus de quelqu'un",
+    "theme": "Machines tournantes : arrêt complet et consignation avant toute intervention",
     "atelier": [
       {
-        "epi": "casque",
-        "nom": "Casque de sécurité",
-        "quand": "Sous un pont roulant, un palan ou une potence en service"
+        "epi": "lunettes",
+        "nom": "Lunettes de protection",
+        "quand": "Près d'une machine en rotation : projection de copeaux, de graisse ou de particules"
+      },
+      {
+        "epi": "auditif",
+        "nom": "Protection auditive",
+        "quand": "Essais de moteurs, pompes et compresseurs en fonctionnement"
+      },
+      {
+        "epi": "tenue",
+        "nom": "Tenue ajustée",
+        "quand": "Toujours : pas de vêtements amples, bijoux ni cheveux libres près d'un arbre en rotation"
       },
       {
         "epi": "chaussures",
         "nom": "Chaussures de sécurité",
-        "quand": "En permanence : écrasement des pieds par une charge ou une pièce lourde"
+        "quand": "Démontage d'accouplements, de poulies et de pièces lourdes"
       },
       {
         "epi": "gants",
         "nom": "Gants de manutention",
-        "quand": "Élingage, manipulation de pièces à arêtes vives, câbles et chaînes"
-      },
-      {
-        "epi": "gilet",
-        "nom": "Gilet haute visibilité",
-        "quand": "Zone de circulation de chariots et de levage"
-      },
-      {
-        "epi": "lunettes",
-        "nom": "Lunettes de protection",
-        "quand": "Démontage de pièces lourdes, chasse-goupilles, frappe"
+        "quand": "Uniquement machine arrêtée et consignée : jamais de gants près d'une pièce en rotation"
       }
     ],
     "onshore": [
       {
-        "epi": "harnais",
-        "nom": "Harnais + double longe",
-        "quand": "Échelle du mât et zones à risque de chute, toujours relié"
-      },
-      {
         "epi": "casque",
         "nom": "Casque à jugulaire",
-        "quand": "Levage par le palan de nacelle, risque de chute d'objets"
+        "quand": "Intervention dans la nacelle, près du multiplicateur et de la génératrice"
       },
       {
-        "epi": "gants",
-        "nom": "Gants de manutention",
-        "quand": "Accrochage des charges au palan de nacelle"
+        "epi": "auditif",
+        "nom": "Protection auditive",
+        "quand": "Nacelle en fonctionnement, groupe hydraulique en marche"
+      },
+      {
+        "epi": "harnais",
+        "nom": "Harnais + double longe",
+        "quand": "Accès au moyeu et aux zones à risque de chute"
       },
       {
         "epi": "lampe",
         "nom": "Lampe frontale",
-        "quand": "Mât et pied de tour peu éclairés"
+        "quand": "Contrôles dans le moyeu et sous la génératrice"
       }
     ],
     "offshore": [
       {
         "epi": "combinaison",
         "nom": "Combinaison d'immersion",
-        "quand": "Transfert en mer en eau froide"
+        "quand": "Transfert en mer vers l'éolienne"
       },
       {
         "epi": "gilet",
         "nom": "Gilet de sauvetage",
-        "quand": "Sur le navire et pendant le transfert vers la fondation"
-      },
-      {
-        "epi": "casque",
-        "nom": "Casque à jugulaire",
-        "quand": "Pont du navire et plateforme lors des levages de matériel"
+        "quand": "Sur le navire et pendant l'accès à la fondation"
       },
       {
         "epi": "balise",
         "nom": "Balise de localisation personnelle",
         "quand": "Portée en permanence en mer"
+      },
+      {
+        "epi": "harnais",
+        "nom": "Harnais + double longe",
+        "quand": "Montée par l'échelle de la fondation"
       }
     ],
-    "gwo": "Le module Manutention manuelle (Manual Handling) de la formation GWO BST apprend à évaluer une charge et à adopter les bons gestes avant de la soulever.",
-    "regle": "Je ne passe jamais sous une charge suspendue et je vérifie l'élingue avant chaque levage.",
-    "reperes": "Repères : INRS (appareils de levage, manutention), CACES R484, référentiel GWO"
+    "gwo": "Avant d'entrer dans le moyeu, le rotor est immobilisé par le verrouillage prévu par le constructeur. La formation GWO BST compte les modules Premiers secours, Manutention, Incendie, Travail en hauteur et, en mer, Survie en mer.",
+    "regle": "Je n'interviens jamais sur une machine en mouvement : arrêt complet, consignation, vérification de l'absence de rotation.",
+    "reperes": "Repères : INRS (machines, consignations), NF C18-510, référentiel GWO"
   },
   "maintenance": {
-    "domaine": "Maintenance éolienne",
-    "titre": "Le contrôle du serrage des brides du mât",
-    "intro": "Le mât d'une éolienne est fait de sections assemblées par des brides boulonnées. Vent et vibrations sollicitent ces boulons : leur serrage est contrôlé lors des visites.",
-    "animation": "etoile",
+    "domaine": "Maintenance industrielle",
+    "titre": "L'analyse vibratoire d'un moteur électrique",
+    "intro": "Un défaut de roulement, un balourd ou un désalignement fait vibrer la machine. Mesurer ces vibrations permet de détecter une panne avant qu'elle n'arrête la production.",
+    "animation": "roulement",
     "etapes": [
-      "Mettre l'éolienne à l'arrêt et appliquer la procédure de sécurité",
-      "Repérer les boulons à contrôler selon le plan du constructeur",
-      "Régler la clé ou le tendeur hydraulique à la valeur prescrite",
-      "Contrôler les boulons dans l'ordre défini, en croisé autour de la bride",
-      "Marquer les boulons vérifiés et consigner le résultat dans la GMAO"
+      "Repérer les points de mesure sur les paliers du moteur et de la machine entraînée",
+      "Fixer l'accéléromètre au même endroit à chaque mesure, dans les trois directions",
+      "Relever le niveau global et le spectre, machine à son régime habituel",
+      "Comparer aux mesures précédentes et aux seuils de référence",
+      "Interpréter les fréquences (balourd, désalignement, roulement) et planifier l'intervention dans la GMAO"
     ],
-    "astuce": "Un boulon qui tourne lors du contrôle est un signal d'alerte : le constructeur prévoit alors d'élargir la vérification à toute la bride."
+    "astuce": "C'est l'évolution qui compte : une mesure isolée dit peu de choses, une hausse régulière d'une mesure à l'autre annonce un défaut qui s'installe."
   },
   "menu": {
     "disponible": false,
     "kfet": [],
     "self": [],
-    "note": "Le menu de ce vendredi n'a pas pu être consulté ce matin.",
+    "note": "Samedi : pas de menu affiché. Le site du lycée n'a pas pu être consulté ce matin.",
     "source": "stfrancoislaroche.fr › Restauration"
   },
   "repas": {
     "conseils": [
-      "Des légumineuses au moins 2 fois par semaine : lentilles, pois chiches, haricots",
-      "L'eau est la seule boisson indispensable",
-      "Moins de produits sucrés, salés et gras",
       "Manger assis, prendre son temps, à heures régulières",
       "Bouger au moins 30 minutes par jour",
       "Des féculents complets plutôt que raffinés",
-      "Au moins 5 fruits et légumes par jour"
+      "Au moins 5 fruits et légumes par jour",
+      "Des légumineuses au moins 2 fois par semaine : lentilles, pois chiches, haricots",
+      "L'eau est la seule boisson indispensable",
+      "Moins de produits sucrés, salés et gras"
     ],
     "source": "Repères mangerbouger.fr (Santé publique France)"
   }
