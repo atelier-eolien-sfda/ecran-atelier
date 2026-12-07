@@ -1,16 +1,16 @@
 {
-  "date": "2026-12-05",
-  "maj": "Mis à jour le samedi 5 décembre 2026",
+  "date": "2026-12-07",
+  "maj": "Mis à jour le lundi 7 décembre 2026",
   "meteo": {
-    "ciel": "Brumes puis éclaircies",
-    "icone": "nuage",
-    "resume": "Temps sec et frais : brumes ou brouillards au lever du jour, puis éclaircies et ciel variable l'après-midi. Pas de pluie attendue, petit vent de nord-est.",
-    "matin": "3 à 5 °C",
-    "apres": "7 à 10 °C",
-    "vent": "NE à E 10 à 20 km/h",
-    "rafales": "Jusqu'à 25 km/h",
+    "ciel": "Soleil généreux",
+    "icone": "sol",
+    "resume": "Journée sèche et bien ensoleillée, avec une matinée très fraîche (gelée possible) et un après-midi doux pour la saison. Vent faible.",
+    "matin": "Autour de 0 °C",
+    "apres": "Autour de 6 °C",
+    "vent": "Faible, direction variable",
+    "rafales": "Non communiquées",
     "vigilance": "Vigilance : voir vigilance.meteofrance.fr",
-    "source": "Meteored (tameteo), Météominute, Météo Voyage"
+    "source": "Météo-France (prévision à 3 jours)"
   },
   "actus": [
     {
@@ -33,8 +33,8 @@
     },
     {
       "zone": "Pays de la Loire",
-      "titre": "Saint-Nazaire lance ses Féeries de Noël ce soir",
-      "texte": "Feu d'artifice ce samedi à 19 h 15 depuis le toit de la base sous-marine. Patinoire et pistes de luge ouvriront le 12 décembre ; animations jusqu'au 3 janvier.",
+      "titre": "Les Féeries de Noël de Saint-Nazaire",
+      "texte": "Patinoire et pistes de luge ouvrent le 12 décembre, avec des animations proposées jusqu'au 3 janvier autour de la base sous-marine.",
       "source": "Infos Média Nantes"
     },
     {
@@ -42,18 +42,6 @@
       "titre": "Le Zénith de Nantes Métropole a 20 ans",
       "texte": "Ouverte en décembre 2006 à Saint-Herblain, la salle accueille jusqu'à 9 000 spectateurs et soutient les groupes régionaux avec ses soirées gratuites « OZ, Ouest au Zénith ».",
       "source": "Infos Média Nantes"
-    },
-    {
-      "zone": "Pays de la Loire",
-      "titre": "Angers : commerces ouverts ce dimanche 6 décembre",
-      "texte": "La préfecture a accordé une dérogation au repos dominical pour le centre-ville et le secteur de la gare. L'ouverture reste facultative ; les 13 et 20 décembre sont aussi prévus.",
-      "source": "Angers Info"
-    },
-    {
-      "zone": "France",
-      "titre": "Orléans accueille la Coupe du monde de sabre",
-      "texte": "Du 3 au 5 décembre, l'élite mondiale du sabre, chez les hommes et les femmes, s'affronte à Orléans pour une étape de la Coupe du monde d'escrime.",
-      "source": "Rekto Verso"
     },
     {
       "zone": "France",
@@ -69,101 +57,101 @@
     }
   ],
   "securite": {
-    "theme": "Machines tournantes : arrêt complet et consignation avant toute intervention",
+    "theme": "Travail en hauteur : antichute et double longe, toujours connecté",
     "atelier": [
       {
         "epi": "lunettes",
         "nom": "Lunettes de protection",
-        "quand": "Près d'une machine en rotation : projection de copeaux, de graisse ou de particules"
+        "quand": "Meulage, perçage et nettoyage à l'air comprimé : projections de particules"
       },
       {
-        "epi": "auditif",
-        "nom": "Protection auditive",
-        "quand": "Essais de moteurs, pompes et compresseurs en fonctionnement"
-      },
-      {
-        "epi": "tenue",
-        "nom": "Tenue ajustée",
-        "quand": "Toujours : pas de vêtements amples, bijoux ni cheveux libres près d'un arbre en rotation"
+        "epi": "gants",
+        "nom": "Gants adaptés au risque",
+        "quand": "Manipulation de pièces coupantes ou de produits : gants choisis selon la fiche de données de sécurité"
       },
       {
         "epi": "chaussures",
         "nom": "Chaussures de sécurité",
-        "quand": "Démontage d'accouplements, de poulies et de pièces lourdes"
-      },
-      {
-        "epi": "gants",
-        "nom": "Gants de manutention",
-        "quand": "Uniquement machine arrêtée et consignée : jamais de gants près d'une pièce en rotation"
-      }
-    ],
-    "onshore": [
-      {
-        "epi": "casque",
-        "nom": "Casque à jugulaire",
-        "quand": "Intervention dans la nacelle, près du multiplicateur et de la génératrice"
+        "quand": "Manutention et levage de charges : risque d'écrasement des pieds"
       },
       {
         "epi": "auditif",
         "nom": "Protection auditive",
-        "quand": "Nacelle en fonctionnement, groupe hydraulique en marche"
+        "quand": "Meulage, air comprimé et machines bruyantes en fonctionnement"
       },
+      {
+        "epi": "tenue",
+        "nom": "Tenue de travail ajustée",
+        "quand": "Toujours : vêtements non flottants, manches ajustées, cheveux attachés"
+      }
+    ],
+    "onshore": [
       {
         "epi": "harnais",
         "nom": "Harnais + double longe",
-        "quand": "Accès au moyeu et aux zones à risque de chute"
+        "quand": "Montée dans la tour et sortie sur le toit de nacelle : toujours relié à un point d'ancrage"
+      },
+      {
+        "epi": "casque",
+        "nom": "Casque à jugulaire",
+        "quand": "Dans la tour et la nacelle : risque de chute d'objets et de chocs"
+      },
+      {
+        "epi": "gants",
+        "nom": "Gants de protection",
+        "quand": "Échelles et manipulation d'outils en hauteur"
       },
       {
         "epi": "lampe",
         "nom": "Lampe frontale",
-        "quand": "Contrôles dans le moyeu et sous la génératrice"
+        "quand": "Tour et nacelle faiblement éclairées"
       }
     ],
     "offshore": [
-      {
-        "epi": "combinaison",
-        "nom": "Combinaison d'immersion",
-        "quand": "Transfert en mer vers l'éolienne"
-      },
       {
         "epi": "gilet",
         "nom": "Gilet de sauvetage",
         "quand": "Sur le navire et pendant l'accès à la fondation"
       },
       {
+        "epi": "harnais",
+        "nom": "Harnais + double longe",
+        "quand": "Montée par l'échelle de la fondation et dans la tour"
+      },
+      {
+        "epi": "combinaison",
+        "nom": "Combinaison d'immersion",
+        "quand": "Transfert en mer vers l'éolienne"
+      },
+      {
         "epi": "balise",
         "nom": "Balise de localisation personnelle",
         "quand": "Portée en permanence en mer"
-      },
-      {
-        "epi": "harnais",
-        "nom": "Harnais + double longe",
-        "quand": "Montée par l'échelle de la fondation"
       }
     ],
-    "gwo": "Avant d'entrer dans le moyeu, le rotor est immobilisé par le verrouillage prévu par le constructeur. La formation GWO BST compte les modules Premiers secours, Manutention, Incendie, Travail en hauteur et, en mer, Survie en mer.",
-    "regle": "Je n'interviens jamais sur une machine en mouvement : arrêt complet, consignation, vérification de l'absence de rotation.",
-    "reperes": "Repères : INRS (machines, consignations), NF C18-510, référentiel GWO"
+    "gwo": "La formation GWO Travail en hauteur apprend à s'équiper, à se longer et à se secourir. Le harnais et les longes sont vérifiés avant chaque utilisation, et on reste relié en permanence.",
+    "regle": "En hauteur, je suis toujours relié : je vérifie mon harnais et mes longes avant de monter, et je ne me détache qu'une fois en sécurité.",
+    "reperes": "Repères : INRS (travail en hauteur), référentiel GWO"
   },
   "maintenance": {
-    "domaine": "Maintenance industrielle",
-    "titre": "L'analyse vibratoire d'un moteur électrique",
-    "intro": "Un défaut de roulement, un balourd ou un désalignement fait vibrer la machine. Mesurer ces vibrations permet de détecter une panne avant qu'elle n'arrête la production.",
-    "animation": "roulement",
+    "domaine": "Maintenance éolienne",
+    "titre": "Le contrôle du serrage des boulons de bride d'une éolienne",
+    "intro": "La tour d'une éolienne est assemblée par des brides boulonnées. Les vibrations et les efforts du vent peuvent desserrer des vis : un contrôle régulier du serrage garantit la tenue de la structure.",
+    "animation": "etoile",
     "etapes": [
-      "Repérer les points de mesure sur les paliers du moteur et de la machine entraînée",
-      "Fixer l'accéléromètre au même endroit à chaque mesure, dans les trois directions",
-      "Relever le niveau global et le spectre, machine à son régime habituel",
-      "Comparer aux mesures précédentes et aux seuils de référence",
-      "Interpréter les fréquences (balourd, désalignement, roulement) et planifier l'intervention dans la GMAO"
+      "Consulter la procédure et le couple de serrage prescrit par le constructeur",
+      "Vérifier l'état des vis, écrous et rondelles : corrosion, fissures, marquage",
+      "Contrôler le serrage à la clé dynamométrique, étalonnée, boulon par boulon",
+      "Serrer en étoile (en croix), par passes successives, jusqu'au couple prescrit",
+      "Repérer les boulons contrôlés au marqueur et consigner l'intervention dans la GMAO"
     ],
-    "astuce": "C'est l'évolution qui compte : une mesure isolée dit peu de choses, une hausse régulière d'une mesure à l'autre annonce un défaut qui s'installe."
+    "astuce": "Ne jamais « finir à la force » : un couple trop faible laisse jouer l'assemblage, un couple trop fort abîme la vis. On applique la valeur du constructeur."
   },
   "menu": {
     "disponible": false,
     "kfet": [],
     "self": [],
-    "note": "Samedi : pas de menu affiché. Le site du lycée n'a pas pu être consulté ce matin.",
+    "note": "Menu de la semaine non consulté aujourd'hui : voir le site du lycée.",
     "source": "stfrancoislaroche.fr › Restauration"
   },
   "repas": {
