@@ -135,17 +135,17 @@
   },
   "maintenance": {
     "domaine": "Maintenance éolienne",
-    "titre": "Le contrôle du serrage des boulons de bride d'une éolienne",
-    "intro": "La tour d'une éolienne est assemblée par des brides boulonnées. Les vibrations et les efforts du vent peuvent desserrer des vis : un contrôle régulier du serrage garantit la tenue de la structure.",
-    "animation": "etoile",
+    "titre": "Le vérin hydraulique de calage des pales",
+    "intro": "Sur de nombreuses éoliennes, un vérin hydraulique oriente les pales (calage ou « pitch ») pour régler la puissance et mettre la machine en sécurité. Son bon état conditionne la sécurité de l'éolienne.",
+    "animation": "verin",
     "etapes": [
-      "Consulter la procédure et le couple de serrage prescrit par le constructeur",
-      "Vérifier l'état des vis, écrous et rondelles : corrosion, fissures, marquage",
-      "Contrôler le serrage à la clé dynamométrique, étalonnée, boulon par boulon",
-      "Serrer en étoile (en croix), par passes successives, jusqu'au couple prescrit",
-      "Repérer les boulons contrôlés au marqueur et consigner l'intervention dans la GMAO"
+      "Arrêter l'éolienne, la consigner et dépressuriser le circuit avant toute intervention",
+      "Contrôler l'absence de fuite d'huile au niveau de la tige et des raccords",
+      "Examiner la tige : rayures, corrosion ou chocs qui abîment les joints",
+      "Vérifier le niveau, l'état et la propreté de l'huile (filtre, analyse)",
+      "Remettre en service, tester la course complète et consigner les relevés dans la GMAO"
     ],
-    "astuce": "Ne jamais « finir à la force » : un couple trop faible laisse jouer l'assemblage, un couple trop fort abîme la vis. On applique la valeur du constructeur."
+    "astuce": "Une huile propre est la meilleure protection d'un circuit hydraulique : la plupart des pannes viennent de particules ou d'une huile dégradée."
   },
   "menu": {
     "disponible": false,
