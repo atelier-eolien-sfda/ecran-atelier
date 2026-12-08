@@ -1,23 +1,23 @@
 {
-  "date": "2026-12-07",
-  "maj": "Mis à jour le lundi 7 décembre 2026",
+  "date": "2026-12-08",
+  "maj": "Mis à jour le mardi 8 décembre 2026",
   "meteo": {
-    "ciel": "Soleil généreux",
-    "icone": "sol",
-    "resume": "Journée sèche et bien ensoleillée, avec une matinée très fraîche (gelée possible) et un après-midi doux pour la saison. Vent faible.",
-    "matin": "Autour de 0 °C",
-    "apres": "Autour de 6 °C",
-    "vent": "Faible, direction variable",
+    "ciel": "Éclaircies et nuages",
+    "icone": "nuage",
+    "resume": "Temps hivernal et frais : éclaircies et passages nuageux, nuages plus nombreux l'après-midi.",
+    "matin": "Autour de 2 °C dans les terres",
+    "apres": "8 à 9 °C",
+    "vent": "Faible, Nord-Est puis Nord (5 à 10 km/h)",
     "rafales": "Non communiquées",
-    "vigilance": "Vigilance : voir vigilance.meteofrance.fr",
-    "source": "Météo-France (prévision à 3 jours)"
+    "vigilance": "Vigilance : à vérifier sur vigilance.meteofrance.fr",
+    "source": "TV Vendée, vendee.fr (vent)"
   },
   "actus": [
     {
       "zone": "Vendée",
-      "titre": "Pirates et corsaires à l'Historial de la Vendée",
-      "texte": "Aux Lucs-sur-Boulogne, l'exposition « À l'abordage ! » retrace plusieurs siècles d'histoire de la piraterie. Elle est visible jusqu'au 29 août 2027.",
-      "source": "vendee.fr"
+      "titre": "La Roche-sur-Yon : le village de Noël ouvre demain",
+      "texte": "Du 9 au 23 décembre, place Napoléon. Le marché de Noël s'ajoute à la fête du jeudi 10 au dimanche 13 décembre.",
+      "source": "Ville de La Roche-sur-Yon"
     },
     {
       "zone": "Vendée",
@@ -27,125 +27,131 @@
     },
     {
       "zone": "Vendée",
-      "titre": "Fêtes : pêcheurs et ostréiculteurs mobilisés",
-      "texte": "Huîtres, coquillages et crustacés vendéens seront en bonne place sur les tables de Noël. Le Département propose une carte des producteurs locaux pour consommer local.",
+      "titre": "Pirates et corsaires à l'Historial de la Vendée",
+      "texte": "Aux Lucs-sur-Boulogne, l'exposition « À l'abordage ! » retrace plusieurs siècles d'histoire de la piraterie. Elle est visible jusqu'au 29 août 2027.",
       "source": "vendee.fr"
     },
     {
       "zone": "Pays de la Loire",
-      "titre": "Les Féeries de Noël de Saint-Nazaire",
-      "texte": "Patinoire et pistes de luge ouvrent le 12 décembre, avec des animations proposées jusqu'au 3 janvier autour de la base sous-marine.",
-      "source": "Infos Média Nantes"
+      "titre": "Emploi : job dating à l'aéroport de Nantes ce matin",
+      "texte": "De 10 h à 12 h 30, 25 entreprises et organismes de formation proposent plusieurs centaines d'offres, notamment dans l'aéronautique. Inscription obligatoire.",
+      "source": "Saint-Nazaire News"
     },
     {
       "zone": "Pays de la Loire",
-      "titre": "Le Zénith de Nantes Métropole a 20 ans",
-      "texte": "Ouverte en décembre 2006 à Saint-Herblain, la salle accueille jusqu'à 9 000 spectateurs et soutient les groupes régionaux avec ses soirées gratuites « OZ, Ouest au Zénith ».",
+      "titre": "Cars Aléop gratuits jusqu'au 3 janvier",
+      "texte": "La plupart des cars régionaux sont gratuits (sauf sept lignes et les lignes scolaires). Une nouvelle grille de tarifs arrive le 4 janvier.",
+      "source": "stephanelarue.com"
+    },
+    {
+      "zone": "Pays de la Loire",
+      "titre": "Saint-Nazaire : patinoire et luge dès samedi",
+      "texte": "Les Féeries de Noël ouvrent la patinoire et les pistes de luge le 12 décembre, avec des animations jusqu'au 3 janvier autour de la base sous-marine.",
       "source": "Infos Média Nantes"
     },
     {
       "zone": "France",
-      "titre": "Safran veut racheter Theon International",
-      "texte": "Le motoriste et équipementier français négocie l'achat de 70,1 % de Theon International, spécialiste européen des équipements de vision nocturne.",
-      "source": "Rekto News"
+      "titre": "Téléthon : plus de 83,8 millions d'euros promis",
+      "texte": "La 40e édition dépasse légèrement le total de 2025. Il reste possible de donner au 3637 jusqu'au vendredi 11 décembre, et sur telethon.fr.",
+      "source": "France Télévisions"
     },
     {
       "zone": "France",
-      "titre": "Le ticket de métro parisien tire sa révérence",
-      "texte": "Après 126 ans d'existence, le célèbre petit ticket du métro de Paris disparaît, remplacé par des supports de transport dématérialisés.",
-      "source": "Rekto News"
+      "titre": "TGV et Intercités : nouvelles règles pour les vélos",
+      "texte": "À partir du 13 décembre, les fatbikes, les vélos de plus de deux roues ou trop grands, gyropodes et hoverboards sont refusés. Les vélos classiques restent admis.",
+      "source": "maCommune.info"
     }
   ],
   "securite": {
-    "theme": "Travail en hauteur : antichute et double longe, toujours connecté",
+    "theme": "Bruit : protéger son audition, une perte auditive est irréversible",
     "atelier": [
+      {
+        "epi": "auditif",
+        "nom": "Bouchons ou casque antibruit",
+        "quand": "Meulage, martelage, soufflette et compresseur : à mettre avant l'exposition et à garder tout le temps du bruit"
+      },
       {
         "epi": "lunettes",
         "nom": "Lunettes de protection",
-        "quand": "Meulage, perçage et nettoyage à l'air comprimé : projections de particules"
-      },
-      {
-        "epi": "gants",
-        "nom": "Gants adaptés au risque",
-        "quand": "Manipulation de pièces coupantes ou de produits : gants choisis selon la fiche de données de sécurité"
+        "quand": "Meulage, perçage et soufflage : projections de particules"
       },
       {
         "epi": "chaussures",
         "nom": "Chaussures de sécurité",
-        "quand": "Manutention et levage de charges : risque d'écrasement des pieds"
+        "quand": "En permanence dans l'atelier : chute de pièces et d'outils"
       },
       {
-        "epi": "auditif",
-        "nom": "Protection auditive",
-        "quand": "Meulage, air comprimé et machines bruyantes en fonctionnement"
+        "epi": "gants",
+        "nom": "Gants adaptés au risque",
+        "quand": "Manutention de pièces coupantes ; jamais près d'un organe en rotation"
       },
       {
         "epi": "tenue",
         "nom": "Tenue de travail ajustée",
-        "quand": "Toujours : vêtements non flottants, manches ajustées, cheveux attachés"
+        "quand": "Toujours : vêtements non flottants, pas de bijoux, cheveux attachés"
       }
     ],
     "onshore": [
       {
-        "epi": "harnais",
-        "nom": "Harnais + double longe",
-        "quand": "Montée dans la tour et sortie sur le toit de nacelle : toujours relié à un point d'ancrage"
+        "epi": "auditif",
+        "nom": "Protection auditive",
+        "quand": "Nacelle avec équipements en marche et outils de serrage bruyants"
       },
       {
         "epi": "casque",
         "nom": "Casque à jugulaire",
-        "quand": "Dans la tour et la nacelle : risque de chute d'objets et de chocs"
+        "quand": "Au pied de la tour, dans la tour et en nacelle"
       },
       {
-        "epi": "gants",
-        "nom": "Gants de protection",
-        "quand": "Échelles et manipulation d'outils en hauteur"
+        "epi": "harnais",
+        "nom": "Harnais + double longe",
+        "quand": "Montée et travail en hauteur : toujours relié"
       },
       {
-        "epi": "lampe",
-        "nom": "Lampe frontale",
-        "quand": "Tour et nacelle faiblement éclairées"
+        "epi": "chaussures",
+        "nom": "Chaussures de sécurité montantes",
+        "quand": "Échelles et plateformes : bon maintien de la cheville"
       }
     ],
     "offshore": [
       {
         "epi": "gilet",
         "nom": "Gilet de sauvetage",
-        "quand": "Sur le navire et pendant l'accès à la fondation"
-      },
-      {
-        "epi": "harnais",
-        "nom": "Harnais + double longe",
-        "quand": "Montée par l'échelle de la fondation et dans la tour"
+        "quand": "Sur le navire et pendant le transfert"
       },
       {
         "epi": "combinaison",
         "nom": "Combinaison d'immersion",
-        "quand": "Transfert en mer vers l'éolienne"
+        "quand": "Transfert en mer, selon les consignes du site"
       },
       {
         "epi": "balise",
         "nom": "Balise de localisation personnelle",
         "quand": "Portée en permanence en mer"
+      },
+      {
+        "epi": "auditif",
+        "nom": "Protection auditive",
+        "quand": "Zones bruyantes du navire et de l'éolienne"
       }
     ],
-    "gwo": "La formation GWO Travail en hauteur apprend à s'équiper, à se longer et à se secourir. Le harnais et les longes sont vérifiés avant chaque utilisation, et on reste relié en permanence.",
-    "regle": "En hauteur, je suis toujours relié : je vérifie mon harnais et mes longes avant de monter, et je ne me détache qu'une fois en sécurité.",
-    "reperes": "Repères : INRS (travail en hauteur), référentiel GWO"
+    "gwo": "La formation de base GWO réunit les modules premiers secours, manutention manuelle, sensibilisation au feu, travail en hauteur et, pour l'offshore, survie en mer.",
+    "regle": "Je réduis d'abord le bruit à la source, puis je me protège : à partir de 85 dB(A), le port de la protection auditive est obligatoire.",
+    "reperes": "Repères : INRS (bruit au travail), Code du travail art. R4431-2 et R4434-7, référentiel GWO"
   },
   "maintenance": {
-    "domaine": "Maintenance éolienne",
-    "titre": "Le vérin hydraulique de calage des pales",
-    "intro": "Sur de nombreuses éoliennes, un vérin hydraulique oriente les pales (calage ou « pitch ») pour régler la puissance et mettre la machine en sécurité. Son bon état conditionne la sécurité de l'éolienne.",
-    "animation": "verin",
+    "domaine": "Maintenance industrielle",
+    "titre": "Contrôler et tendre une courroie trapézoïdale",
+    "intro": "La courroie transmet la puissance du moteur à la machine. Trop lâche, elle patine et chauffe ; trop tendue, elle fatigue les roulements et les arbres.",
+    "animation": "courroie",
     "etapes": [
-      "Arrêter l'éolienne, la consigner et dépressuriser le circuit avant toute intervention",
-      "Contrôler l'absence de fuite d'huile au niveau de la tige et des raccords",
-      "Examiner la tige : rayures, corrosion ou chocs qui abîment les joints",
-      "Vérifier le niveau, l'état et la propreté de l'huile (filtre, analyse)",
-      "Remettre en service, tester la course complète et consigner les relevés dans la GMAO"
+      "Arrêter la machine, la consigner et vérifier l'absence d'énergie avant d'ouvrir le carter",
+      "Examiner la courroie (fissures, glaçage, usure) et les gorges des poulies",
+      "Contrôler l'alignement des poulies à la règle ou au laser",
+      "Régler la tension selon la notice du constructeur, avec un tensiomètre",
+      "Remonter le carter, déconsigner, faire un essai et noter l'intervention dans la GMAO"
     ],
-    "astuce": "Une huile propre est la meilleure protection d'un circuit hydraulique : la plupart des pannes viennent de particules ou d'une huile dégradée."
+    "astuce": "Sur une transmission à plusieurs courroies, remplacer tout le jeu en même temps pour répartir l'effort également."
   },
   "menu": {
     "disponible": false,
@@ -156,13 +162,13 @@
   },
   "repas": {
     "conseils": [
-      "Manger assis, prendre son temps, à heures régulières",
-      "Bouger au moins 30 minutes par jour",
       "Des féculents complets plutôt que raffinés",
       "Au moins 5 fruits et légumes par jour",
       "Des légumineuses au moins 2 fois par semaine : lentilles, pois chiches, haricots",
       "L'eau est la seule boisson indispensable",
-      "Moins de produits sucrés, salés et gras"
+      "Moins de produits sucrés, salés et gras",
+      "Manger assis, prendre son temps, à heures régulières",
+      "Bouger au moins 30 minutes par jour"
     ],
     "source": "Repères mangerbouger.fr (Santé publique France)"
   }
