@@ -1,21 +1,21 @@
 {
-  "date": "2026-12-08",
-  "maj": "Mis à jour le mardi 8 décembre 2026",
+  "date": "2026-12-09",
+  "maj": "Mis à jour le mercredi 9 décembre 2026",
   "meteo": {
-    "ciel": "Éclaircies et nuages",
+    "ciel": "Prévisions du jour non consultées",
     "icone": "nuage",
-    "resume": "Temps hivernal et frais : éclaircies et passages nuageux, nuages plus nombreux l'après-midi.",
-    "matin": "Autour de 2 °C dans les terres",
-    "apres": "8 à 9 °C",
-    "vent": "Faible, Nord-Est puis Nord (5 à 10 km/h)",
+    "resume": "Prévisions détaillées indisponibles ce matin : se référer à la météo en direct affichée à l'écran.",
+    "matin": "Voir la météo en direct",
+    "apres": "Voir la météo en direct",
+    "vent": "Voir la météo en direct",
     "rafales": "Non communiquées",
     "vigilance": "Vigilance : à vérifier sur vigilance.meteofrance.fr",
-    "source": "TV Vendée, vendee.fr (vent)"
+    "source": "Météo-France (vigilance)"
   },
   "actus": [
     {
       "zone": "Vendée",
-      "titre": "La Roche-sur-Yon : le village de Noël ouvre demain",
+      "titre": "La Roche-sur-Yon : le village de Noël ouvre",
       "texte": "Du 9 au 23 décembre, place Napoléon. Le marché de Noël s'ajoute à la fête du jeudi 10 au dimanche 13 décembre.",
       "source": "Ville de La Roche-sur-Yon"
     },
@@ -33,26 +33,20 @@
     },
     {
       "zone": "Pays de la Loire",
-      "titre": "Emploi : job dating à l'aéroport de Nantes ce matin",
-      "texte": "De 10 h à 12 h 30, 25 entreprises et organismes de formation proposent plusieurs centaines d'offres, notamment dans l'aéronautique. Inscription obligatoire.",
-      "source": "Saint-Nazaire News"
-    },
-    {
-      "zone": "Pays de la Loire",
       "titre": "Cars Aléop gratuits jusqu'au 3 janvier",
       "texte": "La plupart des cars régionaux sont gratuits (sauf sept lignes et les lignes scolaires). Une nouvelle grille de tarifs arrive le 4 janvier.",
       "source": "stephanelarue.com"
     },
     {
       "zone": "Pays de la Loire",
-      "titre": "Saint-Nazaire : patinoire et luge dès samedi",
+      "titre": "Saint-Nazaire : patinoire et luge samedi",
       "texte": "Les Féeries de Noël ouvrent la patinoire et les pistes de luge le 12 décembre, avec des animations jusqu'au 3 janvier autour de la base sous-marine.",
       "source": "Infos Média Nantes"
     },
     {
       "zone": "France",
-      "titre": "Téléthon : plus de 83,8 millions d'euros promis",
-      "texte": "La 40e édition dépasse légèrement le total de 2025. Il reste possible de donner au 3637 jusqu'au vendredi 11 décembre, et sur telethon.fr.",
+      "titre": "Téléthon : dons possibles jusqu'au 11 décembre",
+      "texte": "La 40e édition a dépassé 83,8 millions d'euros de promesses de dons. On peut encore donner au 3637 et sur telethon.fr jusqu'au vendredi 11.",
       "source": "France Télévisions"
     },
     {
@@ -63,40 +57,35 @@
     }
   ],
   "securite": {
-    "theme": "Bruit : protéger son audition, une perte auditive est irréversible",
+    "theme": "Consignation électrique : séparer, condamner, vérifier avant d'intervenir",
     "atelier": [
       {
-        "epi": "auditif",
-        "nom": "Bouchons ou casque antibruit",
-        "quand": "Meulage, martelage, soufflette et compresseur : à mettre avant l'exposition et à garder tout le temps du bruit"
+        "epi": "electrique",
+        "nom": "Gants isolants et écran facial",
+        "quand": "Travail électrique habilité, selon l'évaluation du risque et la norme NF C18-510"
       },
       {
         "epi": "lunettes",
         "nom": "Lunettes de protection",
-        "quand": "Meulage, perçage et soufflage : projections de particules"
+        "quand": "Ouverture d'armoire, câblage, perçage : projections et arc"
       },
       {
         "epi": "chaussures",
         "nom": "Chaussures de sécurité",
-        "quand": "En permanence dans l'atelier : chute de pièces et d'outils"
-      },
-      {
-        "epi": "gants",
-        "nom": "Gants adaptés au risque",
-        "quand": "Manutention de pièces coupantes ; jamais près d'un organe en rotation"
+        "quand": "En permanence dans l'atelier"
       },
       {
         "epi": "tenue",
         "nom": "Tenue de travail ajustée",
         "quand": "Toujours : vêtements non flottants, pas de bijoux, cheveux attachés"
+      },
+      {
+        "epi": "lampe",
+        "nom": "Lampe frontale",
+        "quand": "Armoire ou local mal éclairé : bien voir avant de toucher"
       }
     ],
     "onshore": [
-      {
-        "epi": "auditif",
-        "nom": "Protection auditive",
-        "quand": "Nacelle avec équipements en marche et outils de serrage bruyants"
-      },
       {
         "epi": "casque",
         "nom": "Casque à jugulaire",
@@ -108,9 +97,14 @@
         "quand": "Montée et travail en hauteur : toujours relié"
       },
       {
-        "epi": "chaussures",
-        "nom": "Chaussures de sécurité montantes",
-        "quand": "Échelles et plateformes : bon maintien de la cheville"
+        "epi": "electrique",
+        "nom": "Gants isolants, vérificateur d'absence de tension",
+        "quand": "Intervention sur armoire ou convertisseur, après consignation"
+      },
+      {
+        "epi": "lampe",
+        "nom": "Lampe frontale",
+        "quand": "Nacelle et tour : éclairage de secours et zones sombres"
       }
     ],
     "offshore": [
@@ -130,45 +124,45 @@
         "quand": "Portée en permanence en mer"
       },
       {
-        "epi": "auditif",
-        "nom": "Protection auditive",
-        "quand": "Zones bruyantes du navire et de l'éolienne"
+        "epi": "lampe",
+        "nom": "Lampe frontale",
+        "quand": "Travail de nuit ou zones peu éclairées"
       }
     ],
     "gwo": "La formation de base GWO réunit les modules premiers secours, manutention manuelle, sensibilisation au feu, travail en hauteur et, pour l'offshore, survie en mer.",
-    "regle": "Je réduis d'abord le bruit à la source, puis je me protège : à partir de 85 dB(A), le port de la protection auditive est obligatoire.",
-    "reperes": "Repères : INRS (bruit au travail), Code du travail art. R4431-2 et R4434-7, référentiel GWO"
+    "regle": "Avant toute intervention électrique : je sépare, je condamne, je vérifie l'absence de tension, et je ne travaille que si je suis habilité.",
+    "reperes": "Repères : norme NF C18-510, INRS (risque électrique), référentiel GWO"
   },
   "maintenance": {
-    "domaine": "Maintenance industrielle",
-    "titre": "Contrôler et tendre une courroie trapézoïdale",
-    "intro": "La courroie transmet la puissance du moteur à la machine. Trop lâche, elle patine et chauffe ; trop tendue, elle fatigue les roulements et les arbres.",
-    "animation": "courroie",
+    "domaine": "Maintenance éolienne",
+    "titre": "Contrôler le serrage des boulons de bride de tour",
+    "intro": "Les brides de tour sont assemblées par de nombreux boulons. Un serrage insuffisant ou inégal fragilise l'assemblage : le contrôle se fait au couple prescrit par le constructeur.",
+    "animation": "etoile",
     "etapes": [
-      "Arrêter la machine, la consigner et vérifier l'absence d'énergie avant d'ouvrir le carter",
-      "Examiner la courroie (fissures, glaçage, usure) et les gorges des poulies",
-      "Contrôler l'alignement des poulies à la règle ou au laser",
-      "Régler la tension selon la notice du constructeur, avec un tensiomètre",
-      "Remonter le carter, déconsigner, faire un essai et noter l'intervention dans la GMAO"
+      "Consigner l'éolienne, la mettre en sécurité et s'assurer que le rotor est bloqué",
+      "Vérifier le matériel : clé dynamométrique contrôlée et étalonnée, tenue du harnais",
+      "Repérer les boulons déjà contrôlés avec un marquage témoin",
+      "Serrer en étoile (en croix) au couple de la notice, par passes successives",
+      "Consigner le résultat dans la GMAO et signaler tout boulon défaillant"
     ],
-    "astuce": "Sur une transmission à plusieurs courroies, remplacer tout le jeu en même temps pour répartir l'effort également."
+    "astuce": "Un boulon ne se resserre jamais « au jugé » : toujours la clé dynamométrique, et l'ordre en étoile pour répartir l'effort."
   },
   "menu": {
     "disponible": false,
     "kfet": [],
     "self": [],
-    "note": "Menu de la semaine non consulté aujourd'hui : voir le site du lycée.",
+    "note": "Menu de la semaine non consulté aujourd'hui (site du lycée inaccessible) : voir le site du lycée.",
     "source": "stfrancoislaroche.fr › Restauration"
   },
   "repas": {
     "conseils": [
-      "Des féculents complets plutôt que raffinés",
       "Au moins 5 fruits et légumes par jour",
       "Des légumineuses au moins 2 fois par semaine : lentilles, pois chiches, haricots",
       "L'eau est la seule boisson indispensable",
       "Moins de produits sucrés, salés et gras",
       "Manger assis, prendre son temps, à heures régulières",
-      "Bouger au moins 30 minutes par jour"
+      "Bouger au moins 30 minutes par jour",
+      "Des féculents complets plutôt que raffinés"
     ],
     "source": "Repères mangerbouger.fr (Santé publique France)"
   }
