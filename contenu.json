@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-10",
-  "maj": "Mis à jour le jeudi 10 décembre 2026",
+  "date": "2026-12-11",
+  "maj": "Mis à jour le vendredi 11 décembre 2026",
   "meteo": {
-    "ciel": "Ciel couvert, bruines possibles en soirée",
+    "ciel": "Grisaille, faible risque de bruines",
     "icone": "nuage",
-    "resume": "Journée grise et douce sur toute la Vendée, avec quelques bruines possibles en soirée.",
-    "matin": "8 à 10 °C dans les terres",
-    "apres": "13 à 14 °C",
+    "resume": "Les nuages dominent sur la Vendée, avec de rares éclaircies le matin et un temps surtout couvert l'après-midi.",
+    "matin": "Dès 6 °C dans le bocage",
+    "apres": "11 à 13 °C",
     "vent": "Voir la météo en direct",
     "rafales": "Non communiquées",
     "vigilance": "Vigilance : à vérifier sur vigilance.meteofrance.fr",
@@ -15,102 +15,97 @@
   "actus": [
     {
       "zone": "Vendée",
-      "titre": "La Roche-sur-Yon : la fête de Noël commence ce jeudi",
-      "texte": "Du 10 au 13 décembre, la fête s'ajoute au marché de Noël. Le village de la place Napoléon reste ouvert jusqu'au 23 décembre.",
-      "source": "Ville de La Roche-sur-Yon"
+      "titre": "Vendéspace : la musique de Disney en concert ce soir",
+      "texte": "Ce vendredi 11 décembre, le Vendéspace accueille un concert consacré aux musiques des films Disney, avec des personnages comme Simba, Elsa ou Vaiana.",
+      "source": "Département de la Vendée"
     },
     {
       "zone": "Vendée",
-      "titre": "Challans : des lycéens au secours d'œuvres d'art",
-      "texte": "Des lycéens challandais s'engagent pour mettre en valeur et restaurer des œuvres d'art en péril.",
+      "titre": "Football : Les Herbiers s'imposent 8-2 face à Granville",
+      "texte": "En National 1, le 4 décembre, les Herbretais ont signé leur plus large victoire en championnat depuis au moins 20 ans.",
       "source": "TV Vendée"
     },
     {
       "zone": "Vendée",
-      "titre": "Basket : Challans s'arrête en Coupe de France",
-      "texte": "Le parcours des Challandais prend fin en 16es de finale, avec une défaite face à Nancy.",
+      "titre": "L'Amicale laïque moutierroise fête ses 100 ans",
+      "texte": "L'association célèbre un siècle d'histoire ce samedi 12 décembre.",
       "source": "TV Vendée"
     },
     {
       "zone": "Pays de la Loire",
-      "titre": "Cars Aléop gratuits jusqu'au 3 janvier",
-      "texte": "La plupart des cars régionaux sont gratuits (sauf sept lignes et les lignes scolaires). Une nouvelle grille de tarifs arrive le 4 janvier.",
-      "source": "stephanelarue.com"
+      "titre": "Airbus Atlantic recrute à Nantes le 16 décembre",
+      "texte": "Ajusteurs-monteurs, chaudronniers, peintres… Matinée de 9 h à 12 h à France Travail Nantes-Chantenay, sur inscription auprès de l'Atdec.",
+      "source": "Infos Média Nantes"
     },
     {
       "zone": "Pays de la Loire",
-      "titre": "Saint-Nazaire : patinoire et luge dès samedi",
-      "texte": "Les Féeries de Noël ouvrent la patinoire et les pistes de luge le 12 décembre, avec des animations jusqu'au 3 janvier autour de la base sous-marine.",
+      "titre": "Nantes : le marché de Noël bat son plein",
+      "texte": "Les chalets des places Royale et du Commerce sont ouverts jusqu'au 27 décembre. Samedi, ils ferment à 21 h 30.",
       "source": "Infos Média Nantes"
     },
     {
       "zone": "France",
-      "titre": "Éolien en mer : 62 machines posées au Tréport",
-      "texte": "Le parc de Dieppe-Le Tréport (500 MW) a reçu sa dernière éolienne le 26 novembre. Environ 70 emplois sont prévus à Dieppe pour son exploitation.",
+      "titre": "Nucléaire : Newcleo déplace son projet de réacteur dans l'Aube",
+      "texte": "Le petit réacteur de 30 MW envisagé à Chinon serait installé près de Nogent-sur-Seine. Ce changement de site ne vaut pas encore autorisation de construire.",
+      "source": "Lenergeek"
+    },
+    {
+      "zone": "France",
+      "titre": "Éolien en mer : la vie marine colonise les fondations",
+      "texte": "À Saint-Brieuc, un suivi montre qu'en 2025 les fondations métalliques du parc étaient couvertes d'organismes marins à plus de 90 %.",
       "source": "Journal de l'Éolien"
     },
     {
       "zone": "France",
-      "titre": "TGV et Intercités : des vélos refusés dès dimanche",
-      "texte": "Dès le 13 décembre : plus de fatbikes, de vélos de plus de 185 cm ou à pneus de plus de 6 cm, ni de gyropodes et hoverboards.",
+      "titre": "Trains : un Ouigo Strasbourg-Marseille dès dimanche",
+      "texte": "À partir du 13 décembre, un aller-retour quotidien relie les deux villes, avec des billets annoncés à partir de 19 €.",
       "source": "iTransports"
-    },
-    {
-      "zone": "France",
-      "titre": "Téléthon : il reste deux jours pour donner",
-      "texte": "La 40e édition approche les 84 millions d'euros de promesses. Les dons restent ouverts au 3637 et sur telethon.fr jusqu'au vendredi 11.",
-      "source": "France Télévisions"
     }
   ],
   "securite": {
-    "theme": "Air comprimé : une énergie à ne jamais diriger vers quelqu'un",
+    "theme": "Produits chimiques : lire l'étiquette avant d'ouvrir",
     "atelier": [
       {
         "epi": "lunettes",
-        "nom": "Lunettes de protection",
-        "quand": "Soufflage, purge, branchement de flexibles : risque de projections"
-      },
-      {
-        "epi": "auditif",
-        "nom": "Protections auditives",
-        "quand": "Soufflettes, échappements pneumatiques et outils à air comprimé"
+        "nom": "Lunettes ou écran contre les projections",
+        "quand": "Dégraissage, vidange, remplissage et transvasement"
       },
       {
         "epi": "gants",
-        "nom": "Gants de manutention adaptés",
-        "quand": "Pièces coupantes et flexibles ; jamais près d'une pièce en rotation"
+        "nom": "Gants de protection chimique",
+        "quand": "Matière choisie d'après la fiche de données de sécurité du produit"
+      },
+      {
+        "epi": "tenue",
+        "nom": "Tenue de travail couvrante",
+        "quand": "Toujours ; changer un vêtement imprégné d'huile ou de solvant"
       },
       {
         "epi": "chaussures",
         "nom": "Chaussures de sécurité",
-        "quand": "En permanence dans l'atelier"
-      },
-      {
-        "epi": "tenue",
-        "nom": "Tenue de travail ajustée",
-        "quand": "Toujours. Ne jamais se dépoussiérer à la soufflette"
+        "quand": "En permanence ; nettoyer aussitôt toute flaque (glissade)"
       }
     ],
     "onshore": [
       {
+        "epi": "gants",
+        "nom": "Gants adaptés au produit",
+        "quand": "Huiles, graisses et liquide de refroidissement"
+      },
+      {
+        "epi": "lunettes",
+        "nom": "Lunettes de protection",
+        "quand": "Prélèvement d'huile et circuit hydraulique"
+      },
+      {
         "epi": "harnais",
         "nom": "Harnais + système antichute",
-        "quand": "Montée à l'échelle et travail en hauteur : toujours relié"
+        "quand": "Montée et travail en hauteur : toujours relié"
       },
       {
         "epi": "casque",
         "nom": "Casque à jugulaire",
         "quand": "Au pied de la tour, dans la tour et en nacelle"
-      },
-      {
-        "epi": "gants",
-        "nom": "Gants adaptés à la tâche",
-        "quand": "Échelle, manutention et intervention sur circuit hydraulique"
-      },
-      {
-        "epi": "lunettes",
-        "nom": "Lunettes de protection",
-        "quand": "Intervention sur circuit hydraulique : projections d'huile"
       }
     ],
     "offshore": [
@@ -125,33 +120,33 @@
         "quand": "Sur le navire et pendant le transfert"
       },
       {
-        "epi": "balise",
-        "nom": "Balise de localisation personnelle",
-        "quand": "En mer, pour être repéré en cas de chute à l'eau"
+        "epi": "harnais",
+        "nom": "Harnais + système antichute",
+        "quand": "Échelle d'accès et travail en hauteur"
       },
       {
-        "epi": "casque",
-        "nom": "Casque à jugulaire",
-        "quand": "Pendant le transfert et sur la structure"
+        "epi": "gants",
+        "nom": "Gants adaptés au produit",
+        "quand": "Intervention sur huiles et graisses en nacelle"
       }
     ],
-    "gwo": "Le module GWO de survie en mer prépare au transfert entre le navire et l'éolienne et à la réaction en cas de chute à l'eau.",
-    "regle": "Avant de débrancher un flexible ou d'intervenir : je coupe l'arrivée d'air, je condamne, je purge et je vérifie que la pression est tombée.",
-    "reperes": "Repères : INRS (air comprimé, bruit), référentiel GWO"
+    "gwo": "Le module GWO de premiers secours prépare à porter assistance sur un site éolien, où l'accès des secours peut prendre du temps.",
+    "regle": "Avant d'utiliser un produit, je lis l'étiquette et la fiche de données de sécurité. Je ne transvase jamais dans un récipient sans étiquette.",
+    "reperes": "Repères : INRS (risque chimique), règlement CLP, référentiel GWO"
   },
   "maintenance": {
-    "domaine": "Maintenance industrielle",
-    "titre": "Aligner un moteur et une pompe au laser",
-    "intro": "Un défaut d'alignement entre deux arbres accouplés provoque vibrations, échauffement et usure des roulements, des joints et de l'accouplement. Le laser permet de le mesurer et de le corriger.",
-    "animation": "alignement",
+    "domaine": "Maintenance éolienne",
+    "titre": "Surveiller l'huile du multiplicateur",
+    "intro": "Le multiplicateur augmente la vitesse de rotation entre le rotor et la génératrice. Son huile lubrifie et refroidit les engrenages et les roulements : l'analyser aide à détecter une usure avant la panne.",
+    "animation": "roulement",
     "etapes": [
-      "Consigner le moteur et la pompe, puis vérifier l'absence d'énergie",
-      "Nettoyer les appuis et corriger le pied boiteux avec des cales",
-      "Fixer l'émetteur et le récepteur, saisir les distances et mesurer",
-      "Corriger la position du moteur : cales en vertical, déplacement latéral",
-      "Serrer les fixations, refaire une mesure et enregistrer dans la GMAO"
+      "Arrêter l'éolienne, bloquer le rotor et consigner selon la procédure",
+      "Contrôler le niveau, l'absence de fuites et l'état du filtre",
+      "Prélever l'échantillon au point prévu, avec un matériel et un flacon propres",
+      "Identifier le flacon : éolienne, date, heures de fonctionnement",
+      "Suivre l'évolution des résultats (particules, eau, viscosité) dans la GMAO"
     ],
-    "astuce": "Toujours remesurer après le serrage : serrer les pieds peut déplacer la machine."
+    "astuce": "Prélever toujours au même point et dans les mêmes conditions, sinon les résultats ne se comparent pas."
   },
   "menu": {
     "disponible": false,
@@ -162,13 +157,13 @@
   },
   "repas": {
     "conseils": [
-      "L'eau est la seule boisson indispensable",
       "Moins de produits sucrés, salés et gras",
       "Manger assis, prendre son temps, à heures régulières",
       "Bouger au moins 30 minutes par jour",
       "Des féculents complets plutôt que raffinés",
       "Au moins 5 fruits et légumes par jour",
-      "Des légumineuses au moins 2 fois par semaine : lentilles, pois chiches, haricots"
+      "Des légumineuses au moins 2 fois par semaine : lentilles, pois chiches, haricots",
+      "L'eau est la seule boisson indispensable"
     ],
     "source": "Repères mangerbouger.fr (Santé publique France)"
   }
