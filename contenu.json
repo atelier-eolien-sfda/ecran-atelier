@@ -1,101 +1,89 @@
 {
-  "date": "2026-12-11",
-  "maj": "Mis à jour le vendredi 11 décembre 2026",
+  "date": "2026-12-12",
+  "maj": "Mis à jour le samedi 12 décembre 2026",
   "meteo": {
-    "ciel": "Grisaille, faible risque de bruines",
+    "ciel": "Brumes puis éclaircies, nuages l'après-midi",
     "icone": "nuage",
-    "resume": "Les nuages dominent sur la Vendée, avec de rares éclaircies le matin et un temps surtout couvert l'après-midi.",
-    "matin": "Dès 6 °C dans le bocage",
-    "apres": "11 à 13 °C",
-    "vent": "Voir la météo en direct",
+    "resume": "Après la brume du matin, éclaircies et passages nuageux, puis ciel plus couvert l'après-midi. Quelques bruines ou pluies faibles possibles.",
+    "matin": "Environ 6 °C à La Roche-sur-Yon",
+    "apres": "9 à 13 °C",
+    "vent": "Faible, secteur sud (5 à 10 km/h)",
     "rafales": "Non communiquées",
     "vigilance": "Vigilance : à vérifier sur vigilance.meteofrance.fr",
-    "source": "TV Vendée"
+    "source": "TV Vendée, Vendée.fr"
   },
   "actus": [
     {
       "zone": "Vendée",
-      "titre": "Vendéspace : la musique de Disney en concert ce soir",
-      "texte": "Ce vendredi 11 décembre, le Vendéspace accueille un concert consacré aux musiques des films Disney, avec des personnages comme Simba, Elsa ou Vaiana.",
+      "titre": "Cyclo-cross : la finale de la Coupe de France à Saint-Prouant",
+      "texte": "Ce samedi et dimanche, plus de 500 coureurs sont attendus au parc de la Bourroche. La course Élite hommes part à 15 h 25.",
       "source": "Département de la Vendée"
     },
     {
       "zone": "Vendée",
-      "titre": "Football : Les Herbiers s'imposent 8-2 face à Granville",
-      "texte": "En National 1, le 4 décembre, les Herbretais ont signé leur plus large victoire en championnat depuis au moins 20 ans.",
-      "source": "TV Vendée"
-    },
-    {
-      "zone": "Vendée",
-      "titre": "L'Amicale laïque moutierroise fête ses 100 ans",
-      "texte": "L'association célèbre un siècle d'histoire ce samedi 12 décembre.",
-      "source": "TV Vendée"
+      "titre": "Football : le tirage du Mondial de Montaigu 2027 est connu",
+      "texte": "Le Brésil et le Japon viendront défendre leur titre lors de la prochaine édition du tournoi, et l'OM sera aussi de la partie.",
+      "source": "Ouest-France"
     },
     {
       "zone": "Pays de la Loire",
-      "titre": "Airbus Atlantic recrute à Nantes le 16 décembre",
-      "texte": "Ajusteurs-monteurs, chaudronniers, peintres… Matinée de 9 h à 12 h à France Travail Nantes-Chantenay, sur inscription auprès de l'Atdec.",
-      "source": "Infos Média Nantes"
+      "titre": "Nantes : le Voyage en hiver illumine la ville",
+      "texte": "Illuminations, œuvres monumentales, spectacles et animations sont à découvrir dans la ville jusqu'au 3 janvier.",
+      "source": "Nantes Métropole"
     },
     {
       "zone": "Pays de la Loire",
-      "titre": "Nantes : le marché de Noël bat son plein",
-      "texte": "Les chalets des places Royale et du Commerce sont ouverts jusqu'au 27 décembre. Samedi, ils ferment à 21 h 30.",
-      "source": "Infos Média Nantes"
+      "titre": "Nantes : une heure de parking offerte en centre-ville",
+      "texte": "Jusqu'au 31 décembre, plusieurs parkings offrent une heure de stationnement entre 8 h et 19 h, pour soutenir les commerçants.",
+      "source": "Nantes Métropole"
     },
     {
       "zone": "France",
-      "titre": "Nucléaire : Newcleo déplace son projet de réacteur dans l'Aube",
-      "texte": "Le petit réacteur de 30 MW envisagé à Chinon serait installé près de Nogent-sur-Seine. Ce changement de site ne vaut pas encore autorisation de construire.",
-      "source": "Lenergeek"
+      "titre": "Nucléaire : EDF valide ses six premiers réacteurs EPR2",
+      "texte": "Prévus à Penly, Gravelines et au Bugey, ils seraient mis en service de 2038 à 2043. Deux conditions restent à remplir, dont le feu vert européen.",
+      "source": "Connaissance des Énergies (AFP)"
     },
     {
       "zone": "France",
-      "titre": "Éolien en mer : la vie marine colonise les fondations",
-      "texte": "À Saint-Brieuc, un suivi montre qu'en 2025 les fondations métalliques du parc étaient couvertes d'organismes marins à plus de 90 %.",
-      "source": "Journal de l'Éolien"
-    },
-    {
-      "zone": "France",
-      "titre": "Trains : un Ouigo Strasbourg-Marseille dès dimanche",
-      "texte": "À partir du 13 décembre, un aller-retour quotidien relie les deux villes, avec des billets annoncés à partir de 19 €.",
-      "source": "iTransports"
+      "titre": "SNCF : de nouveaux horaires dès ce dimanche",
+      "texte": "Parmi les nouveautés du 13 décembre : un Ouigo direct Strasbourg-Marseille et un troisième aller-retour Ouigo entre Paris et Strasbourg.",
+      "source": "JumpDeals"
     }
   ],
   "securite": {
-    "theme": "Produits chimiques : lire l'étiquette avant d'ouvrir",
+    "theme": "Hydraulique : la pression reste même à l'arrêt",
     "atelier": [
       {
         "epi": "lunettes",
         "nom": "Lunettes ou écran contre les projections",
-        "quand": "Dégraissage, vidange, remplissage et transvasement"
+        "quand": "Ouverture d'un circuit, purge, essais sous pression"
       },
       {
         "epi": "gants",
-        "nom": "Gants de protection chimique",
-        "quand": "Matière choisie d'après la fiche de données de sécurité du produit"
+        "nom": "Gants résistant aux huiles",
+        "quand": "Flexibles et raccords ; un gant n'arrête pas un jet sous pression"
+      },
+      {
+        "epi": "chaussures",
+        "nom": "Chaussures de sécurité antidérapantes",
+        "quand": "En permanence ; absorber aussitôt l'huile répandue"
       },
       {
         "epi": "tenue",
         "nom": "Tenue de travail couvrante",
-        "quand": "Toujours ; changer un vêtement imprégné d'huile ou de solvant"
-      },
-      {
-        "epi": "chaussures",
-        "nom": "Chaussures de sécurité",
-        "quand": "En permanence ; nettoyer aussitôt toute flaque (glissade)"
+        "quand": "Toujours ; changer un vêtement imprégné d'huile"
       }
     ],
     "onshore": [
       {
-        "epi": "gants",
-        "nom": "Gants adaptés au produit",
-        "quand": "Huiles, graisses et liquide de refroidissement"
-      },
-      {
         "epi": "lunettes",
         "nom": "Lunettes de protection",
-        "quand": "Prélèvement d'huile et circuit hydraulique"
+        "quand": "Groupe hydraulique, frein et calage des pales"
+      },
+      {
+        "epi": "gants",
+        "nom": "Gants adaptés à l'huile",
+        "quand": "Prélèvement, remplacement de filtre ou de flexible"
       },
       {
         "epi": "harnais",
@@ -125,45 +113,45 @@
         "quand": "Échelle d'accès et travail en hauteur"
       },
       {
-        "epi": "gants",
-        "nom": "Gants adaptés au produit",
-        "quand": "Intervention sur huiles et graisses en nacelle"
+        "epi": "lunettes",
+        "nom": "Lunettes de protection",
+        "quand": "Intervention sur le circuit hydraulique en nacelle"
       }
     ],
-    "gwo": "Le module GWO de premiers secours prépare à porter assistance sur un site éolien, où l'accès des secours peut prendre du temps.",
-    "regle": "Avant d'utiliser un produit, je lis l'étiquette et la fiche de données de sécurité. Je ne transvase jamais dans un récipient sans étiquette.",
-    "reperes": "Repères : INRS (risque chimique), règlement CLP, référentiel GWO"
+    "gwo": "Le module GWO de manutention manuelle (Manual Handling) apprend à préparer ses gestes et ses postures, y compris dans l'espace réduit d'une nacelle.",
+    "regle": "Je ne cherche jamais une fuite avec la main : l'huile sous pression peut traverser la peau (urgence médicale). Avant d'ouvrir, je consigne et je décharge les accumulateurs.",
+    "reperes": "Repères : INRS (risques liés à l'hydraulique), référentiel GWO, notice du constructeur"
   },
   "maintenance": {
-    "domaine": "Maintenance éolienne",
-    "titre": "Surveiller l'huile du multiplicateur",
-    "intro": "Le multiplicateur augmente la vitesse de rotation entre le rotor et la génératrice. Son huile lubrifie et refroidit les engrenages et les roulements : l'analyser aide à détecter une usure avant la panne.",
-    "animation": "roulement",
+    "domaine": "Maintenance industrielle",
+    "titre": "Diagnostiquer un moteur asynchrone triphasé",
+    "intro": "Un moteur qui disjoncte, chauffe ou ne démarre plus se diagnostique avec méthode. Des contrôles hors tension permettent de distinguer un défaut électrique d'un problème mécanique.",
+    "animation": "cadenas",
     "etapes": [
-      "Arrêter l'éolienne, bloquer le rotor et consigner selon la procédure",
-      "Contrôler le niveau, l'absence de fuites et l'état du filtre",
-      "Prélever l'échantillon au point prévu, avec un matériel et un flacon propres",
-      "Identifier le flacon : éolienne, date, heures de fonctionnement",
-      "Suivre l'évolution des résultats (particules, eau, viscosité) dans la GMAO"
+      "Consigner le moteur et vérifier l'absence de tension (personne habilitée)",
+      "Relever la plaque signalétique : tension, intensité, couplage",
+      "Inspecter bornier, câbles, ventilateur et traces d'échauffement",
+      "Tourner l'arbre à la main : point dur, bruit ou jeu au roulement",
+      "Mesurer la résistance des enroulements et l'isolement par rapport à la masse"
     ],
-    "astuce": "Prélever toujours au même point et dans les mêmes conditions, sinon les résultats ne se comparent pas."
+    "astuce": "Des résistances très différentes d'un enroulement à l'autre sont un signe de défaut. Débrancher le variateur avant toute mesure d'isolement."
   },
   "menu": {
     "disponible": false,
     "kfet": [],
     "self": [],
-    "note": "Menu de la semaine non consulté aujourd'hui : voir le site du lycée.",
+    "note": "Menu non consulté aujourd'hui : voir le site du lycée.",
     "source": "stfrancoislaroche.fr › Restauration"
   },
   "repas": {
     "conseils": [
+      "Au moins 5 fruits et légumes par jour",
+      "Des légumineuses au moins 2 fois par semaine : lentilles, pois chiches, haricots",
+      "L'eau est la seule boisson indispensable",
       "Moins de produits sucrés, salés et gras",
       "Manger assis, prendre son temps, à heures régulières",
       "Bouger au moins 30 minutes par jour",
-      "Des féculents complets plutôt que raffinés",
-      "Au moins 5 fruits et légumes par jour",
-      "Des légumineuses au moins 2 fois par semaine : lentilles, pois chiches, haricots",
-      "L'eau est la seule boisson indispensable"
+      "Des féculents complets plutôt que raffinés"
     ],
     "source": "Repères mangerbouger.fr (Santé publique France)"
   }
