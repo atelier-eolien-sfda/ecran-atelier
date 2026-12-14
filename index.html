@@ -118,7 +118,17 @@ const $=id=>document.getElementById(id);
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 let C=null;
 
-/* ---------- PROGRAMME HORAIRE (lundi → samedi) ---------- */
+/* ---------- PROGRAMME HORAIRE (lundi → vendredi, hors vacances scolaires) ---------- */
+/* Vacances zone B (académie de Nantes) : premier et dernier jour de fermeture, inclus. À compléter après l'été 2028. */
+const VACANCES=[
+ ["2026-10-17","2026-11-01"],["2026-12-19","2027-01-03"],["2027-02-20","2027-03-07"],["2027-04-17","2027-05-02"],
+ ["2027-05-07","2027-05-07"],["2027-07-03","2027-09-01"],["2027-10-23","2027-11-07"],["2027-12-18","2028-01-02"],
+ ["2028-02-05","2028-02-20"],["2028-04-08","2028-04-23"],["2028-05-26","2028-05-27"],["2028-07-04","2028-08-31"]
+];
+function jourFerme(n){
+  const d=n.getFullYear()+"-"+String(n.getMonth()+1).padStart(2,"0")+"-"+String(n.getDate()).padStart(2,"0");
+  return n.getDay()===0||n.getDay()===6||VACANCES.some(([de,a])=>d>=de&&d<=a);
+}
 const PLAGES=[
  {de:8, a:9, id:"accueil", nom:"8 h · Bienvenue", pal:["#f08a4b","#2a2350","#ffd166"]},
  {de:9, a:10,id:"securite",nom:"Sécurité atelier", pal:["#0a5fb4","#06203f","#ffd400"]},
@@ -134,7 +144,7 @@ function plage(){
   const m=location.hash.match(/^#h(\d+)$/);
   if(m){const h=+m[1];return PLAGES.find(p=>h>=p.de&&h<p.a)||FERME}
   if(location.hash==="#ferme")return FERME;
-  const n=new Date(); if(n.getDay()===0)return FERME;
+  const n=new Date(); if(jourFerme(n))return FERME;
   const h=n.getHours(); return PLAGES.find(p=>h>=p.de&&h<p.a)||FERME;
 }
 
@@ -304,7 +314,7 @@ const R={
  menu(){const m=C.menu||{};const col=(t,l)=>`<div><h2>${t}</h2><ul>${l.map(x=>`<li>${esc(x)}</li>`).join("")}</ul></div>`;
   return [`<section class="page"><div><span class="kick">Ce midi au lycée</span><h1 class="huge">Le menu du jour</h1></div>${m.disponible?`<div class="menu">${col("KFet",m.kfet||[])}${col("Self",m.self||[])}</div>`:`<p class="lead">${esc(m.note)} Rendez-vous au self et à la KFet à partir de 11 h 30.</p>`}<div class="src">${esc(m.source)}</div></section>`]},
  repas(){const r=C.repas||{};return [`<section class="page two"><div><span class="kick">Pause déjeuner</span><h1 class="huge">Bon appétit !</h1><div class="rot" id="rot">${(r.conseils||[]).map(c=>`<span>${esc(c)}</span>`).join("")}</div><div class="src">${esc(r.source)}</div></div><svg class="anim" viewBox="0 0 400 360" aria-hidden="true"><g class="steam" stroke="#fff" stroke-width="6" fill="none" stroke-linecap="round"><path d="M150 150q-15-25 0-50t0-50"/><path d="M200 150q-15-25 0-50t0-50"/><path d="M250 150q-15-25 0-50t0-50"/></g><ellipse cx="200" cy="250" rx="170" ry="60" fill="#fff" opacity=".9"/><ellipse cx="200" cy="240" rx="120" ry="38" fill="#f1f3f6"/><circle cx="160" cy="232" r="22" fill="#2ec27e"/><circle cx="205" cy="228" r="24" fill="#ff9f1c"/><circle cx="246" cy="236" r="18" fill="#e63946"/><rect x="10" y="190" width="10" height="120" rx="5" fill="#fff"/><rect x="380" y="190" width="10" height="120" rx="5" fill="#fff"/></svg></section>`]},
- ferme:()=>[`<section class="page"><span class="kick">À bientôt</span><h1 class="huge">L'atelier est fermé</h1><p class="lead">Ouverture du lundi au samedi, de 8 h à 17 h.</p></section>`]
+ ferme:()=>[`<section class="page"><span class="kick">À bientôt</span><h1 class="huge">L'atelier est fermé</h1><p class="lead">Ouverture du lundi au vendredi, de 8 h à 17 h, hors vacances scolaires.</p></section>`]
 };
 
 /* ---------- moteur ---------- */
