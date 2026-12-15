@@ -1,152 +1,104 @@
 {
-  "date": "2026-12-14",
-  "maj": "Mis à jour le lundi 14 décembre 2026",
+  "date": "2026-12-15",
+  "maj": "Mis à jour le mardi 15 décembre 2026",
   "meteo": {
-    "ciel": "Très nuageux, un peu de pluie le matin",
+    "ciel": "Très nuageux à couvert, brouillards possibles",
     "icone": "nuage",
-    "resume": "Journée grise et douce pour la saison : pluie faible possible le matin, puis ciel très nuageux l'après-midi et en soirée.",
-    "matin": "Environ 11 °C, pluie faible possible",
-    "apres": "Environ 13 °C, très nuageux",
-    "vent": "Faible, secteur ouest (environ 10 km/h)",
-    "rafales": "Jusqu'à 25 km/h sur le littoral",
+    "resume": "Journée grise et douce pour la saison, sans pluie annoncée, avec un vent de sud faible.",
+    "matin": "Environ 10 à 11 °C, très nuageux",
+    "apres": "Environ 12 à 13 °C, ciel couvert",
+    "vent": "Faible, secteur sud (environ 10 à 15 km/h)",
+    "rafales": "Jusqu'à 30 km/h environ",
     "vigilance": "Vigilance : à vérifier sur vigilance.meteofrance.fr",
-    "source": "Vendée.fr, Météo Saint-Gilles (meteo-npdc.fr)"
+    "source": "TV Vendée, Météo60, La Météo Agricole"
   },
   "actus": [
     {
       "zone": "Vendée",
-      "titre": "Montaigu-Vendée teste des navettes gratuites",
-      "texte": "Cinq navettes gratuites seront expérimentées à partir du 19 décembre sur le territoire de Montaigu-Vendée.",
+      "titre": "Cyclisme : l'équipe vendéenne change de nom en 2027",
+      "texte": "L'équipe professionnelle basée aux Essarts-en-Bocage s'appellera XEFI de 2027 à 2029. Ce nouveau partenaire succède à TotalEnergies.",
       "source": "La Gazette vendéenne"
     },
     {
       "zone": "Vendée",
-      "titre": "Tennis de table : les championnats de France au Vendespace",
-      "texte": "Ils se joueront du 12 au 14 février 2027 à Mouilleron-le-Captif. Les frères Lebrun sont annoncés.",
+      "titre": "Baie de l'Aiguillon : de la place pour les oiseaux",
+      "texte": "Un chantier mené sur quatre hivers broie des huîtres sauvages pour rendre plus de 180 hectares de vasières aux oiseaux.",
+      "source": "La Gazette vendéenne"
+    },
+    {
+      "zone": "Vendée",
+      "titre": "Textiles usagés : la collecte reprend en déchèterie",
+      "texte": "Depuis le 16 novembre, vêtements et tissus peuvent de nouveau être déposés sans frais : 250 bornes sont prévues dans 65 déchèteries.",
       "source": "Département de la Vendée"
     },
     {
-      "zone": "Vendée",
-      "titre": "La Roche-sur-Yon : Anne Percin reçoit le prix Terre de France",
-      "texte": "La romancière a été distinguée vendredi pour « Eugénie sous les bombes ». Le prix faisait son retour en Vendée.",
-      "source": "La Gazette vendéenne"
+      "zone": "Pays de la Loire",
+      "titre": "Le Zénith de Nantes fête ses 20 ans",
+      "texte": "La salle de Saint-Herblain compte 9 000 places et accueille environ 600 000 spectateurs par an. Feu! Chatterton y joue ce soir.",
+      "source": "Nantes Métropole"
     },
     {
       "zone": "Pays de la Loire",
-      "titre": "Cars Aléop gratuits jusqu'au 3 janvier",
-      "texte": "Pas besoin de billet sur les cars régionaux concernés. Attention : les lignes scolaires et quelques lignes ne sont pas comprises.",
-      "source": "Aléop"
+      "titre": "Nantes : un concert contre un jouet neuf",
+      "texte": "Les Rockeurs ont du cœur reviennent samedi à Stereolux. L'entrée : un jouet neuf d'au moins 10 €, redistribué par les Restos du Cœur.",
+      "source": "Nantes Métropole"
     },
     {
       "zone": "Pays de la Loire",
-      "titre": "Chantiers de l'Atlantique : des postes à pourvoir",
-      "texte": "Plus de 150 offres d'emploi sont affichées pour le constructeur naval, la plupart à Saint-Nazaire.",
-      "source": "QuiRecrute"
+      "titre": "Nantes : un jardin va pousser en bord de Loire",
+      "texte": "Quai de la Fosse, 1,5 hectare et 345 nouveaux arbres sont prévus. Début des travaux à l'été 2027, livraison complète fin 2030.",
+      "source": "Nantes Métropole"
     },
     {
       "zone": "France",
-      "titre": "Biathlon : Lou Jeanmonnot s'impose au Grand-Bornand",
-      "texte": "La Française a remporté dimanche la mass start avec un sans-faute au tir (20 sur 20). C'est sa première victoire de la saison.",
+      "titre": "Handball : les Bleues affrontent la Suède ce soir",
+      "texte": "À l'Euro féminin, après une défaite d'un but contre l'Allemagne (23-22), la France joue la Suède ce mardi à 18 h.",
       "source": "Équipe de France"
     },
     {
       "zone": "France",
-      "titre": "Électricité : RTE voit des besoins en hausse d'ici 2050",
-      "texte": "Le gestionnaire du réseau estime la consommation entre 650 et 920 TWh en 2050, avec 2030 comme étape décisive.",
-      "source": "Journal des Énergies Renouvelables"
-    },
-    {
-      "zone": "France",
-      "titre": "Éolien en mer : 62 éoliennes posées à Dieppe-Le Tréport",
-      "texte": "La dernière a été installée fin novembre. Le parc atteint 500 MW et son exploitation doit mobiliser 70 emplois pendant 25 ans.",
-      "source": "Le Journal de l'Éolien"
+      "titre": "Nucléaire : huit réacteurs EPR2 supplémentaires confirmés",
+      "texte": "Annoncés le 8 décembre, ils sont prévus par paires sur quatre sites, ce qui porte le programme à quatorze réacteurs.",
+      "source": "WattValue"
     }
   ],
   "securite": {
-    "theme": "Levage : jamais personne sous la charge",
+    "theme": "Machines tournantes : attention au happement",
     "atelier": [
-      {
-        "epi": "casque",
-        "nom": "Casque de protection",
-        "quand": "Levage au pont roulant ou au palan, travail sous une charge interdit"
-      },
-      {
-        "epi": "chaussures",
-        "nom": "Chaussures de sécurité à embout",
-        "quand": "En permanence : une pièce qui tombe ou bascule écrase le pied"
-      },
-      {
-        "epi": "gants",
-        "nom": "Gants de manutention",
-        "quand": "Élingues, chaînes, manilles et pièces à arêtes vives"
-      },
-      {
-        "epi": "gilet",
-        "nom": "Gilet haute visibilité",
-        "quand": "Zone de circulation des engins de levage"
-      }
+      { "epi": "tenue", "nom": "Tenue de travail ajustée", "quand": "Près d'un arbre ou d'une courroie : rien qui flotte, cheveux longs attachés, pas de bijoux" },
+      { "epi": "lunettes", "nom": "Lunettes de protection", "quand": "Meulage, perçage et risque de projection" },
+      { "epi": "auditif", "nom": "Protection auditive", "quand": "Essais et mesures à proximité de machines bruyantes" },
+      { "epi": "gants", "nom": "Gants de manutention", "quand": "Démontage machine consignée, jamais près d'une pièce en rotation" }
     ],
     "onshore": [
-      {
-        "epi": "casque",
-        "nom": "Casque à jugulaire",
-        "quand": "Au pied de la tour pendant l'utilisation du palan de nacelle"
-      },
-      {
-        "epi": "harnais",
-        "nom": "Harnais + système antichute",
-        "quand": "Ouverture de la trappe de levage : toujours relié"
-      },
-      {
-        "epi": "gants",
-        "nom": "Gants de manutention",
-        "quand": "Préparation des sacs et guidage de la charge"
-      },
-      {
-        "epi": "balise",
-        "nom": "Détecteur / balise de secours",
-        "quand": "Travail isolé selon l'évaluation des risques du site"
-      }
+      { "epi": "casque", "nom": "Casque à jugulaire", "quand": "Dans la tour et la nacelle" },
+      { "epi": "tenue", "nom": "Tenue ajustée", "quand": "Travail près de la transmission : aucune sangle ni longe qui pend près des pièces mobiles" },
+      { "epi": "harnais", "nom": "Harnais + système antichute", "quand": "Montée et travail en hauteur" },
+      { "epi": "lampe", "nom": "Lampe frontale", "quand": "Inspection dans les zones mal éclairées de la nacelle" }
     ],
     "offshore": [
-      {
-        "epi": "gilet",
-        "nom": "Gilet de sauvetage",
-        "quand": "Plateforme d'accès et transfert de matériel en mer"
-      },
-      {
-        "epi": "combinaison",
-        "nom": "Combinaison d'immersion",
-        "quand": "Navire et transfert, selon les consignes du site"
-      },
-      {
-        "epi": "casque",
-        "nom": "Casque à jugulaire",
-        "quand": "Levage à la grue de la plateforme"
-      },
-      {
-        "epi": "harnais",
-        "nom": "Harnais + système antichute",
-        "quand": "Accès à la tour et travail près du vide"
-      }
+      { "epi": "combinaison", "nom": "Combinaison d'immersion", "quand": "Transfert en mer, selon les consignes du site" },
+      { "epi": "gilet", "nom": "Gilet de sauvetage", "quand": "Navire et accès à la plateforme" },
+      { "epi": "harnais", "nom": "Harnais + système antichute", "quand": "Accès à la tour et travail en hauteur" },
+      { "epi": "casque", "nom": "Casque à jugulaire", "quand": "Plateforme, tour et nacelle" }
     ],
-    "gwo": "La formation GWO au travail en hauteur (Working at Height) apprend à utiliser le harnais et les antichutes, et à évacuer d'urgence avec un dispositif de descente.",
-    "regle": "Avant de lever : je vérifie l'élingue et la charge maximale d'utilisation, je balise la zone, et personne ne passe ni ne reste sous la charge.",
-    "reperes": "Repères : INRS (levage et élingage), référentiel GWO, notice du fabricant"
+    "gwo": "La formation technique de base GWO (Basic Technical Training) comprend un module mécanique. Sur éolienne, le rotor est bloqué selon la procédure du constructeur avant d'intervenir sur la transmission.",
+    "regle": "Avant d'ouvrir un protecteur : j'arrête la machine, je consigne, j'attends l'arrêt complet et je vérifie que rien ne peut se remettre en mouvement.",
+    "reperes": "Repères : INRS (consignation, sécurité des machines), référentiel GWO, notice du fabricant"
   },
   "maintenance": {
-    "domaine": "Maintenance éolienne",
-    "titre": "Entretenir l'orientation de la nacelle (yaw)",
-    "intro": "Le système d'orientation tourne la nacelle face au vent. Sa grande couronne dentée, ses motoréducteurs et ses freins doivent être contrôlés et lubrifiés régulièrement.",
+    "domaine": "Maintenance industrielle",
+    "titre": "Surveiller un roulement par analyse vibratoire",
+    "intro": "Un roulement qui se dégrade modifie les vibrations de la machine. Des mesures régulières permettent de repérer le défaut et de programmer le remplacement avant la casse.",
     "animation": "roulement",
     "etapes": [
-      "Arrêter l'éolienne et consigner l'orientation (personne habilitée)",
-      "Inspecter les dents de la couronne et des pignons : usure, corrosion, débris",
-      "Graisser roulement et denture avec la graisse préconisée par le constructeur",
-      "Contrôler les motoréducteurs : niveau d'huile, fuites, fixations",
-      "Vérifier les freins d'orientation : usure et absence de graisse sur la piste"
+      "Repérer les points de mesure sur les paliers et garder les mêmes à chaque relevé",
+      "Faire tourner la machine dans des conditions habituelles, protecteurs en place",
+      "Fixer le capteur sur une surface propre et mesurer en radial et en axial",
+      "Comparer aux valeurs de référence et suivre leur évolution dans le temps",
+      "Noter le résultat dans la GMAO et planifier l'intervention si la tendance monte"
     ],
-    "astuce": "Un grincement ou des à-coups pendant l'orientation doivent être signalés : ils peuvent venir d'un manque de graisse, d'un frein ou d'une dent abîmée."
+    "astuce": "Une seule mesure dit peu de choses : c'est l'évolution d'un relevé à l'autre qui alerte."
   },
   "menu": {
     "disponible": false,
@@ -157,13 +109,13 @@
   },
   "repas": {
     "conseils": [
-      "Des légumineuses au moins 2 fois par semaine : lentilles, pois chiches, haricots",
+      "Au moins 5 fruits et légumes par jour",
       "L'eau est la seule boisson indispensable",
-      "Moins de produits sucrés, salés et gras",
-      "Manger assis, prendre son temps, à heures régulières",
-      "Bouger au moins 30 minutes par jour",
       "Des féculents complets plutôt que raffinés",
-      "Au moins 5 fruits et légumes par jour"
+      "Des légumineuses au moins 2 fois par semaine : lentilles, pois chiches, haricots",
+      "Moins de produits sucrés, salés et gras",
+      "Bouger au moins 30 minutes par jour",
+      "Manger assis, prendre son temps, à heures régulières"
     ],
     "source": "Repères mangerbouger.fr (Santé publique France)"
   }
