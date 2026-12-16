@@ -1,104 +1,146 @@
 {
-  "date": "2026-12-15",
-  "maj": "Mis à jour le mardi 15 décembre 2026",
+  "date": "2026-12-16",
+  "maj": "Mis à jour le mercredi 16 décembre 2026",
   "meteo": {
-    "ciel": "Très nuageux à couvert, brouillards possibles",
+    "ciel": "Éclaircies possibles le matin, puis nuageux",
     "icone": "nuage",
-    "resume": "Journée grise et douce pour la saison, sans pluie annoncée, avec un vent de sud faible.",
-    "matin": "Environ 10 à 11 °C, très nuageux",
-    "apres": "Environ 12 à 13 °C, ciel couvert",
-    "vent": "Faible, secteur sud (environ 10 à 15 km/h)",
-    "rafales": "Jusqu'à 30 km/h environ",
+    "resume": "Temps sec en journée, puis vent en hausse et bruine attendue en soirée.",
+    "matin": "Environ 5 à 7 °C, éclaircies et nuages",
+    "apres": "Environ 9 à 11 °C, ciel de plus en plus couvert",
+    "vent": "Sud-sud-est, environ 15 km/h",
+    "rafales": "Environ 30 km/h en journée, près de 40 km/h en soirée",
     "vigilance": "Vigilance : à vérifier sur vigilance.meteofrance.fr",
-    "source": "TV Vendée, Météo60, La Météo Agricole"
+    "source": "TV Vendée, Ouest-France"
   },
   "actus": [
     {
       "zone": "Vendée",
-      "titre": "Cyclisme : l'équipe vendéenne change de nom en 2027",
-      "texte": "L'équipe professionnelle basée aux Essarts-en-Bocage s'appellera XEFI de 2027 à 2029. Ce nouveau partenaire succède à TotalEnergies.",
-      "source": "La Gazette vendéenne"
+      "titre": "Flying Ohm veut électrifier l'aviation légère",
+      "texte": "La jeune société développe un kit de motorisation électrique pour ULM. Elle vise une production multipliée par cinq d'ici 2031, si les financements suivent.",
+      "source": "L'Informateur Judiciaire"
     },
     {
       "zone": "Vendée",
-      "titre": "Baie de l'Aiguillon : de la place pour les oiseaux",
-      "texte": "Un chantier mené sur quatre hivers broie des huîtres sauvages pour rendre plus de 180 hectares de vasières aux oiseaux.",
+      "titre": "Noirmoutier : l'éolien en mer aide le port de pêche",
+      "texte": "À L'Herbaudière, la taxe sur l'éolien en mer finance 4,3 M€ pour reconstruire les chais du port de pêche. Travaux prévus en 2027.",
       "source": "La Gazette vendéenne"
     },
     {
-      "zone": "Vendée",
-      "titre": "Textiles usagés : la collecte reprend en déchèterie",
-      "texte": "Depuis le 16 novembre, vêtements et tissus peuvent de nouveau être déposés sans frais : 250 bornes sont prévues dans 65 déchèteries.",
-      "source": "Département de la Vendée"
+      "zone": "Pays de la Loire",
+      "titre": "La Turballe : trois pontons pour l'éolien en mer",
+      "texte": "Inaugurés fin novembre, ils doublent la capacité d'accueil des navires de maintenance. La base dessert notamment les 80 éoliennes de Saint-Nazaire.",
+      "source": "L'Informateur Judiciaire"
     },
     {
       "zone": "Pays de la Loire",
-      "titre": "Le Zénith de Nantes fête ses 20 ans",
-      "texte": "La salle de Saint-Herblain compte 9 000 places et accueille environ 600 000 spectateurs par an. Feu! Chatterton y joue ce soir.",
-      "source": "Nantes Métropole"
-    },
-    {
-      "zone": "Pays de la Loire",
-      "titre": "Nantes : un concert contre un jouet neuf",
-      "texte": "Les Rockeurs ont du cœur reviennent samedi à Stereolux. L'entrée : un jouet neuf d'au moins 10 €, redistribué par les Restos du Cœur.",
-      "source": "Nantes Métropole"
-    },
-    {
-      "zone": "Pays de la Loire",
-      "titre": "Nantes : un jardin va pousser en bord de Loire",
-      "texte": "Quai de la Fosse, 1,5 hectare et 345 nouveaux arbres sont prévus. Début des travaux à l'été 2027, livraison complète fin 2030.",
+      "titre": "Nantes : un pont rouvre aux piétons et aux vélos",
+      "texte": "Le pont des Trois-Continents est ouvert aux piétons et aux cyclistes depuis le 11 décembre.",
       "source": "Nantes Métropole"
     },
     {
       "zone": "France",
-      "titre": "Handball : les Bleues affrontent la Suède ce soir",
-      "texte": "À l'Euro féminin, après une défaite d'un but contre l'Allemagne (23-22), la France joue la Suède ce mardi à 18 h.",
-      "source": "Équipe de France"
+      "titre": "Handball : France - Croatie cet après-midi",
+      "texte": "À l'Euro féminin, les Bleues retrouvent le terrain ce mercredi à 15 h 30 face à la Croatie.",
+      "source": "Ouest-France"
     },
     {
       "zone": "France",
-      "titre": "Nucléaire : huit réacteurs EPR2 supplémentaires confirmés",
-      "texte": "Annoncés le 8 décembre, ils sont prévus par paires sur quatre sites, ce qui porte le programme à quatorze réacteurs.",
-      "source": "WattValue"
+      "titre": "Éolien en mer : 62 mâts au Tréport",
+      "texte": "La dernière éolienne du parc de Dieppe - Le Tréport est installée. Le parc totalise 496 MW et produit de l'électricité depuis juillet.",
+      "source": "Révolution Énergétique"
+    },
+    {
+      "zone": "France",
+      "titre": "Parcoursup : les formations en ligne dès demain",
+      "texte": "La plateforme ouvre le 17 décembre pour découvrir les formations. Les vœux se saisiront à partir du 18 janvier 2027.",
+      "source": "Démarches en France"
     }
   ],
   "securite": {
-    "theme": "Machines tournantes : attention au happement",
+    "theme": "Manutention : protéger son dos et ses mains",
     "atelier": [
-      { "epi": "tenue", "nom": "Tenue de travail ajustée", "quand": "Près d'un arbre ou d'une courroie : rien qui flotte, cheveux longs attachés, pas de bijoux" },
-      { "epi": "lunettes", "nom": "Lunettes de protection", "quand": "Meulage, perçage et risque de projection" },
-      { "epi": "auditif", "nom": "Protection auditive", "quand": "Essais et mesures à proximité de machines bruyantes" },
-      { "epi": "gants", "nom": "Gants de manutention", "quand": "Démontage machine consignée, jamais près d'une pièce en rotation" }
+      {
+        "epi": "chaussures",
+        "nom": "Chaussures de sécurité",
+        "quand": "Déplacement de pièces, d'outillage ou de palettes"
+      },
+      {
+        "epi": "gants",
+        "nom": "Gants de manutention",
+        "quand": "Pièces à arêtes vives, lourdes ou grasses"
+      },
+      {
+        "epi": "tenue",
+        "nom": "Tenue de travail ajustée",
+        "quand": "Rien qui s'accroche pendant le port d'une charge"
+      },
+      {
+        "epi": "casque",
+        "nom": "Casque",
+        "quand": "Manutention avec un moyen de levage"
+      }
     ],
     "onshore": [
-      { "epi": "casque", "nom": "Casque à jugulaire", "quand": "Dans la tour et la nacelle" },
-      { "epi": "tenue", "nom": "Tenue ajustée", "quand": "Travail près de la transmission : aucune sangle ni longe qui pend près des pièces mobiles" },
-      { "epi": "harnais", "nom": "Harnais + système antichute", "quand": "Montée et travail en hauteur" },
-      { "epi": "lampe", "nom": "Lampe frontale", "quand": "Inspection dans les zones mal éclairées de la nacelle" }
+      {
+        "epi": "casque",
+        "nom": "Casque à jugulaire",
+        "quand": "Au pied de la tour, dans la tour et la nacelle"
+      },
+      {
+        "epi": "gants",
+        "nom": "Gants adaptés",
+        "quand": "Sacs d'outillage, pièces et échelle"
+      },
+      {
+        "epi": "harnais",
+        "nom": "Harnais + système antichute",
+        "quand": "Montée et travail en hauteur, outillage hissé à part"
+      },
+      {
+        "epi": "chaussures",
+        "nom": "Chaussures de sécurité montantes",
+        "quand": "Accès au site et montée à l'échelle"
+      }
     ],
     "offshore": [
-      { "epi": "combinaison", "nom": "Combinaison d'immersion", "quand": "Transfert en mer, selon les consignes du site" },
-      { "epi": "gilet", "nom": "Gilet de sauvetage", "quand": "Navire et accès à la plateforme" },
-      { "epi": "harnais", "nom": "Harnais + système antichute", "quand": "Accès à la tour et travail en hauteur" },
-      { "epi": "casque", "nom": "Casque à jugulaire", "quand": "Plateforme, tour et nacelle" }
+      {
+        "epi": "combinaison",
+        "nom": "Combinaison d'immersion",
+        "quand": "Transfert en mer, selon les consignes du site"
+      },
+      {
+        "epi": "gilet",
+        "nom": "Gilet de sauvetage",
+        "quand": "Navire et passage vers l'échelle d'accès"
+      },
+      {
+        "epi": "gants",
+        "nom": "Gants à bonne préhension",
+        "quand": "Échelle et matériel mouillés"
+      },
+      {
+        "epi": "balise",
+        "nom": "Balise de détresse individuelle",
+        "quand": "Transferts, selon les consignes du site"
+      }
     ],
-    "gwo": "La formation technique de base GWO (Basic Technical Training) comprend un module mécanique. Sur éolienne, le rotor est bloqué selon la procédure du constructeur avant d'intervenir sur la transmission.",
-    "regle": "Avant d'ouvrir un protecteur : j'arrête la machine, je consigne, j'attends l'arrêt complet et je vérifie que rien ne peut se remettre en mouvement.",
-    "reperes": "Repères : INRS (consignation, sécurité des machines), référentiel GWO, notice du fabricant"
+    "gwo": "La formation de base à la sécurité GWO (Basic Safety Training) comprend un module « Manual Handling » : on y apprend à évaluer une charge et à adopter les bons gestes.",
+    "regle": "Avant de soulever : j'évalue la charge, je dégage le trajet, j'utilise une aide mécanique ou je me fais aider.",
+    "reperes": "Repères : INRS (manutention manuelle, prévention des risques liés à l'activité physique), référentiel GWO"
   },
   "maintenance": {
-    "domaine": "Maintenance industrielle",
-    "titre": "Surveiller un roulement par analyse vibratoire",
-    "intro": "Un roulement qui se dégrade modifie les vibrations de la machine. Des mesures régulières permettent de repérer le défaut et de programmer le remplacement avant la casse.",
+    "domaine": "Maintenance éolienne",
+    "titre": "Graisser les roulements d'orientation des pales",
+    "intro": "À la base de chaque pale, un grand roulement permet de régler son angle face au vent. Un graissage suivi limite l'usure et la corrosion des pistes et de la denture.",
     "animation": "roulement",
     "etapes": [
-      "Repérer les points de mesure sur les paliers et garder les mêmes à chaque relevé",
-      "Faire tourner la machine dans des conditions habituelles, protecteurs en place",
-      "Fixer le capteur sur une surface propre et mesurer en radial et en axial",
-      "Comparer aux valeurs de référence et suivre leur évolution dans le temps",
-      "Noter le résultat dans la GMAO et planifier l'intervention si la tendance monte"
+      "Arrêter l'éolienne, bloquer le rotor et consigner selon la procédure du constructeur",
+      "Vérifier la graisse prescrite, la quantité et les points à graisser",
+      "Nettoyer les graisseurs et contrôler l'état des joints",
+      "Injecter la graisse, en faisant pivoter la pale si la procédure le prévoit",
+      "Évacuer la graisse usagée, contrôler les fuites et tracer dans la GMAO"
     ],
-    "astuce": "Une seule mesure dit peu de choses : c'est l'évolution d'un relevé à l'autre qui alerte."
+    "astuce": "Ne pas mélanger deux graisses sans avoir vérifié leur compatibilité."
   },
   "menu": {
     "disponible": false,
@@ -109,13 +151,13 @@
   },
   "repas": {
     "conseils": [
-      "Au moins 5 fruits et légumes par jour",
       "L'eau est la seule boisson indispensable",
       "Des féculents complets plutôt que raffinés",
       "Des légumineuses au moins 2 fois par semaine : lentilles, pois chiches, haricots",
       "Moins de produits sucrés, salés et gras",
       "Bouger au moins 30 minutes par jour",
-      "Manger assis, prendre son temps, à heures régulières"
+      "Manger assis, prendre son temps, à heures régulières",
+      "Au moins 5 fruits et légumes par jour"
     ],
     "source": "Repères mangerbouger.fr (Santé publique France)"
   }
