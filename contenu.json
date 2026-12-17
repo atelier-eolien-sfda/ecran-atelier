@@ -1,105 +1,111 @@
 {
-  "date": "2026-12-16",
-  "maj": "Mis à jour le mercredi 16 décembre 2026",
+  "date": "2026-12-17",
+  "maj": "Mis à jour le jeudi 17 décembre 2026",
   "meteo": {
-    "ciel": "Éclaircies possibles le matin, puis nuageux",
+    "ciel": "Très nuageux le matin, quelques éclaircies l'après-midi",
     "icone": "nuage",
-    "resume": "Temps sec en journée, puis vent en hausse et bruine attendue en soirée.",
-    "matin": "Environ 5 à 7 °C, éclaircies et nuages",
-    "apres": "Environ 9 à 11 °C, ciel de plus en plus couvert",
-    "vent": "Sud-sud-est, environ 15 km/h",
-    "rafales": "Environ 30 km/h en journée, près de 40 km/h en soirée",
-    "vigilance": "Vigilance : à vérifier sur vigilance.meteofrance.fr",
+    "resume": "Douceur ce jeudi, quelques averses possibles sur la côte. Temps agité annoncé dès vendredi, fortes rafales samedi.",
+    "matin": "Environ 8 à 11 °C, ciel très nuageux",
+    "apres": "Environ 12 à 13 °C, quelques belles éclaircies",
+    "vent": "Sud à sud-sud-est, environ 15 km/h",
+    "rafales": "Environ 20 à 30 km/h, près de 40 km/h la nuit prochaine",
+    "vigilance": "Aucune vigilance annoncée en Vendée (carte du 16/12) : vérifier sur vigilance.meteofrance.fr",
     "source": "TV Vendée, Ouest-France"
   },
   "actus": [
     {
       "zone": "Vendée",
-      "titre": "Flying Ohm veut électrifier l'aviation légère",
-      "texte": "La jeune société développe un kit de motorisation électrique pour ULM. Elle vise une production multipliée par cinq d'ici 2031, si les financements suivent.",
-      "source": "L'Informateur Judiciaire"
+      "titre": "Rink hockey : La Vendéenne bat Noia 2-0",
+      "texte": "La Vendéenne remporte 2-0 son 8e de finale aller de WSE Cup face à Noia. Une belle option avant le match retour.",
+      "source": "TV Vendée"
     },
     {
       "zone": "Vendée",
-      "titre": "Noirmoutier : l'éolien en mer aide le port de pêche",
-      "texte": "À L'Herbaudière, la taxe sur l'éolien en mer finance 4,3 M€ pour reconstruire les chais du port de pêche. Travaux prévus en 2027.",
-      "source": "La Gazette vendéenne"
+      "titre": "Football : un nouvel associé pour le Vendée FC La Roche",
+      "texte": "L'institution du Mondial de Montaigu devient associée du Vendée FC La Roche pour accompagner le club phare du département.",
+      "source": "Ouest-France"
+    },
+    {
+      "zone": "Vendée",
+      "titre": "Pêche : les professionnels attentifs aux quotas 2027",
+      "texte": "Les représentants de la pêche en Vendée se disent inquiets pour les quotas de l'an prochain.",
+      "source": "TV Vendée"
     },
     {
       "zone": "Pays de la Loire",
-      "titre": "La Turballe : trois pontons pour l'éolien en mer",
-      "texte": "Inaugurés fin novembre, ils doublent la capacité d'accueil des navires de maintenance. La base dessert notamment les 80 éoliennes de Saint-Nazaire.",
-      "source": "L'Informateur Judiciaire"
+      "titre": "Cars Aléop gratuits jusqu'au 3 janvier",
+      "texte": "La billetterie change : la plupart des lignes régionales sont gratuites, hors transport scolaire et lignes rapides. Tarif unique à partir du 4 janvier 2027.",
+      "source": "Angers Info"
     },
     {
       "zone": "Pays de la Loire",
-      "titre": "Nantes : un pont rouvre aux piétons et aux vélos",
-      "texte": "Le pont des Trois-Continents est ouvert aux piétons et aux cyclistes depuis le 11 décembre.",
-      "source": "Nantes Métropole"
-    },
-    {
-      "zone": "France",
-      "titre": "Handball : France - Croatie cet après-midi",
-      "texte": "À l'Euro féminin, les Bleues retrouvent le terrain ce mercredi à 15 h 30 face à la Croatie.",
+      "titre": "Maine-et-Loire : projet à 173 M€ pour valoriser les déchets",
+      "texte": "À Lasse, l'usine Salamandre, qui tire de l'énergie des déchets, veut ajouter une seconde ligne. La consultation du public a démarré le 11 décembre.",
       "source": "Ouest-France"
     },
     {
       "zone": "France",
-      "titre": "Éolien en mer : 62 mâts au Tréport",
-      "texte": "La dernière éolienne du parc de Dieppe - Le Tréport est installée. Le parc totalise 496 MW et produit de l'électricité depuis juillet.",
-      "source": "Révolution Énergétique"
+      "titre": "Parcoursup 2027 : les formations en ligne aujourd'hui",
+      "texte": "La plateforme ouvre ce 17 décembre pour explorer les formations. Inscriptions et vœux à partir du 18 janvier 2027.",
+      "source": "Médi@terranée"
     },
     {
       "zone": "France",
-      "titre": "Parcoursup : les formations en ligne dès demain",
-      "texte": "La plateforme ouvre le 17 décembre pour découvrir les formations. Les vœux se saisiront à partir du 18 janvier 2027.",
-      "source": "Démarches en France"
+      "titre": "Handball : les Bleues en demi-finale de l'Euro",
+      "texte": "Victorieuses de la Croatie 23-15, les Françaises affrontent la Norvège vendredi à 20 h 30, à Katowice en Pologne.",
+      "source": "Ouest-France, HandNews"
+    },
+    {
+      "zone": "France",
+      "titre": "Nucléaire : huit réacteurs EPR2 supplémentaires annoncés",
+      "texte": "Annoncés le 8 décembre, ils viseraient quatre sites, dont Chinon et Le Blayais, avec une décision d'investissement prévue en 2030.",
+      "source": "info.gouv.fr"
     }
   ],
   "securite": {
-    "theme": "Manutention : protéger son dos et ses mains",
+    "theme": "Projections : protéger ses yeux au meulage et au perçage",
     "atelier": [
       {
-        "epi": "chaussures",
-        "nom": "Chaussures de sécurité",
-        "quand": "Déplacement de pièces, d'outillage ou de palettes"
+        "epi": "lunettes",
+        "nom": "Lunettes ou écran facial",
+        "quand": "Meulage, perçage, tronçonnage, soufflage de copeaux"
       },
       {
-        "epi": "gants",
-        "nom": "Gants de manutention",
-        "quand": "Pièces à arêtes vives, lourdes ou grasses"
+        "epi": "auditif",
+        "nom": "Protection auditive",
+        "quand": "Meuleuse et travaux bruyants"
       },
       {
         "epi": "tenue",
-        "nom": "Tenue de travail ajustée",
-        "quand": "Rien qui s'accroche pendant le port d'une charge"
+        "nom": "Tenue ajustée et couvrante",
+        "quand": "Près des étincelles et des pièces en rotation, sans gants à la perceuse à colonne"
       },
       {
-        "epi": "casque",
-        "nom": "Casque",
-        "quand": "Manutention avec un moyen de levage"
+        "epi": "chaussures",
+        "nom": "Chaussures de sécurité",
+        "quand": "En permanence dans l'atelier"
       }
     ],
     "onshore": [
+      {
+        "epi": "lunettes",
+        "nom": "Lunettes enveloppantes",
+        "quand": "Vent, poussières et travaux avec projections"
+      },
       {
         "epi": "casque",
         "nom": "Casque à jugulaire",
         "quand": "Au pied de la tour, dans la tour et la nacelle"
       },
       {
-        "epi": "gants",
-        "nom": "Gants adaptés",
-        "quand": "Sacs d'outillage, pièces et échelle"
-      },
-      {
         "epi": "harnais",
         "nom": "Harnais + système antichute",
-        "quand": "Montée et travail en hauteur, outillage hissé à part"
+        "quand": "Montée et travail en hauteur"
       },
       {
-        "epi": "chaussures",
-        "nom": "Chaussures de sécurité montantes",
-        "quand": "Accès au site et montée à l'échelle"
+        "epi": "gants",
+        "nom": "Gants adaptés",
+        "quand": "Échelle, outillage et pièces"
       }
     ],
     "offshore": [
@@ -114,33 +120,33 @@
         "quand": "Navire et passage vers l'échelle d'accès"
       },
       {
-        "epi": "gants",
-        "nom": "Gants à bonne préhension",
-        "quand": "Échelle et matériel mouillés"
+        "epi": "lunettes",
+        "nom": "Lunettes de protection",
+        "quand": "Embruns, vent et travaux avec projections"
       },
       {
-        "epi": "balise",
-        "nom": "Balise de détresse individuelle",
-        "quand": "Transferts, selon les consignes du site"
+        "epi": "casque",
+        "nom": "Casque à jugulaire",
+        "quand": "Transfert et interventions sur l'éolienne"
       }
     ],
-    "gwo": "La formation de base à la sécurité GWO (Basic Safety Training) comprend un module « Manual Handling » : on y apprend à évaluer une charge et à adopter les bons gestes.",
-    "regle": "Avant de soulever : j'évalue la charge, je dégage le trajet, j'utilise une aide mécanique ou je me fais aider.",
-    "reperes": "Repères : INRS (manutention manuelle, prévention des risques liés à l'activité physique), référentiel GWO"
+    "gwo": "La formation de base GWO (Basic Safety Training) comprend un module « First Aid » : les premiers secours adaptés à l'environnement éolien.",
+    "regle": "Avant de meuler ou percer : lunettes mises, carters en place, pièce bridée, personne dans l'axe des projections.",
+    "reperes": "Repères : INRS (protection des yeux et du visage, sécurité des machines), référentiel GWO"
   },
   "maintenance": {
-    "domaine": "Maintenance éolienne",
-    "titre": "Graisser les roulements d'orientation des pales",
-    "intro": "À la base de chaque pale, un grand roulement permet de régler son angle face au vent. Un graissage suivi limite l'usure et la corrosion des pistes et de la denture.",
-    "animation": "roulement",
+    "domaine": "Maintenance industrielle",
+    "titre": "Contrôler une armoire électrique par thermographie",
+    "intro": "Une caméra thermique repère les échauffements anormaux (connexion desserrée, surcharge, déséquilibre de phases) avant la panne.",
+    "animation": "cadenas",
     "etapes": [
-      "Arrêter l'éolienne, bloquer le rotor et consigner selon la procédure du constructeur",
-      "Vérifier la graisse prescrite, la quantité et les points à graisser",
-      "Nettoyer les graisseurs et contrôler l'état des joints",
-      "Injecter la graisse, en faisant pivoter la pale si la procédure le prévoit",
-      "Évacuer la graisse usagée, contrôler les fuites et tracer dans la GMAO"
+      "Préparer l'intervention : habilitation adaptée, EPI, analyse du risque électrique",
+      "Contrôler l'installation en charge, sans rien toucher sous tension",
+      "Comparer les phases et les composants similaires, noter la charge",
+      "Consigner avant de resserrer ou remplacer : séparer, condamner, identifier, vérifier l'absence de tension",
+      "Remettre en service, refaire une image et tracer dans la GMAO"
     ],
-    "astuce": "Ne pas mélanger deux graisses sans avoir vérifié leur compatibilité."
+    "astuce": "Un métal brillant fausse la mesure : sa faible émissivité peut faire paraître froid un point chaud."
   },
   "menu": {
     "disponible": false,
@@ -151,13 +157,13 @@
   },
   "repas": {
     "conseils": [
+      "Au moins 5 fruits et légumes par jour",
       "L'eau est la seule boisson indispensable",
       "Des féculents complets plutôt que raffinés",
       "Des légumineuses au moins 2 fois par semaine : lentilles, pois chiches, haricots",
       "Moins de produits sucrés, salés et gras",
       "Bouger au moins 30 minutes par jour",
-      "Manger assis, prendre son temps, à heures régulières",
-      "Au moins 5 fruits et légumes par jour"
+      "Manger assis, prendre son temps, à heures régulières"
     ],
     "source": "Repères mangerbouger.fr (Santé publique France)"
   }
