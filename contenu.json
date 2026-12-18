@@ -1,59 +1,53 @@
 {
-  "date": "2026-12-17",
-  "maj": "Mis à jour le jeudi 17 décembre 2026",
+  "date": "2026-12-18",
+  "maj": "Mis à jour le vendredi 18 décembre 2026",
   "meteo": {
-    "ciel": "Très nuageux le matin, quelques éclaircies l'après-midi",
-    "icone": "nuage",
-    "resume": "Douceur ce jeudi, quelques averses possibles sur la côte. Temps agité annoncé dès vendredi, fortes rafales samedi.",
-    "matin": "Environ 8 à 11 °C, ciel très nuageux",
-    "apres": "Environ 12 à 13 °C, quelques belles éclaircies",
-    "vent": "Sud à sud-sud-est, environ 15 km/h",
-    "rafales": "Environ 20 à 30 km/h, près de 40 km/h la nuit prochaine",
-    "vigilance": "Aucune vigilance annoncée en Vendée (carte du 16/12) : vérifier sur vigilance.meteofrance.fr",
+    "ciel": "Pluie et vent fort au programme",
+    "icone": "pluie",
+    "resume": "Journée pluvieuse et ventée en Vendée, perturbation avant un week-end agité. Des animations de Noël sont déjà reportées à cause de la météo.",
+    "matin": "Valeurs non relevées : voir la météo en direct",
+    "apres": "Valeurs non relevées : voir la météo en direct",
+    "vent": "Vent fort annoncé",
+    "rafales": "Rafales possibles : prudence sur les trajets",
+    "vigilance": "Non vérifiée ce matin : consulter vigilance.meteofrance.fr",
     "source": "TV Vendée, Ouest-France"
   },
   "actus": [
     {
       "zone": "Vendée",
-      "titre": "Rink hockey : La Vendéenne bat Noia 2-0",
-      "texte": "La Vendéenne remporte 2-0 son 8e de finale aller de WSE Cup face à Noia. Une belle option avant le match retour.",
-      "source": "TV Vendée"
-    },
-    {
-      "zone": "Vendée",
-      "titre": "Football : un nouvel associé pour le Vendée FC La Roche",
-      "texte": "L'institution du Mondial de Montaigu devient associée du Vendée FC La Roche pour accompagner le club phare du département.",
+      "titre": "Fontenay-le-Comte : feu d'artifice de Noël reporté",
+      "texte": "À cause des conditions météo, le feu d'artifice et l'arrivée du Père Noël au marché de Noël de Fontenay-le-Comte sont décalés au dimanche.",
       "source": "Ouest-France"
     },
     {
       "zone": "Vendée",
-      "titre": "Pêche : les professionnels attentifs aux quotas 2027",
-      "texte": "Les représentants de la pêche en Vendée se disent inquiets pour les quotas de l'an prochain.",
-      "source": "TV Vendée"
+      "titre": "Cinq marchés de Noël à découvrir en Vendée",
+      "texte": "Château, abbaye ou littoral : une sélection de cinq marchés de Noël pour sortir pendant les fêtes dans le département.",
+      "source": "France 3 Pays de la Loire"
     },
     {
       "zone": "Pays de la Loire",
-      "titre": "Cars Aléop gratuits jusqu'au 3 janvier",
-      "texte": "La billetterie change : la plupart des lignes régionales sont gratuites, hors transport scolaire et lignes rapides. Tarif unique à partir du 4 janvier 2027.",
-      "source": "Angers Info"
-    },
-    {
-      "zone": "Pays de la Loire",
-      "titre": "Maine-et-Loire : projet à 173 M€ pour valoriser les déchets",
-      "texte": "À Lasse, l'usine Salamandre, qui tire de l'énergie des déchets, veut ajouter une seconde ligne. La consultation du public a démarré le 11 décembre.",
+      "titre": "12 000 trajets de train en plus chaque année",
+      "texte": "La Région annonce davantage de TER du quotidien à partir de septembre 2027, surtout au départ de Nantes, pour répondre à une forte demande.",
       "source": "Ouest-France"
     },
     {
-      "zone": "France",
-      "titre": "Parcoursup 2027 : les formations en ligne aujourd'hui",
-      "texte": "La plateforme ouvre ce 17 décembre pour explorer les formations. Inscriptions et vœux à partir du 18 janvier 2027.",
-      "source": "Médi@terranée"
+      "zone": "Pays de la Loire",
+      "titre": "Cars Aléop gratuits en décembre",
+      "texte": "Les trajets en cars régionaux Aléop sont gratuits en décembre, avant une harmonisation des tarifs dans la région.",
+      "source": "Ouest-France"
     },
     {
       "zone": "France",
       "titre": "Handball : les Bleues en demi-finale de l'Euro",
-      "texte": "Victorieuses de la Croatie 23-15, les Françaises affrontent la Norvège vendredi à 20 h 30, à Katowice en Pologne.",
-      "source": "Ouest-France, HandNews"
+      "texte": "Après leur victoire 23-15 contre la Croatie, les Françaises affrontent la Norvège, tenante du titre, ce vendredi à Katowice en Pologne.",
+      "source": "Actu Quotidienne"
+    },
+    {
+      "zone": "France",
+      "titre": "Parcoursup 2027 : explorer les formations",
+      "texte": "La plateforme permet déjà de découvrir les formations. L'inscription et la saisie des vœux commencent le 18 janvier 2027.",
+      "source": "Médi@terranée"
     },
     {
       "zone": "France",
@@ -63,34 +57,34 @@
     }
   ],
   "securite": {
-    "theme": "Projections : protéger ses yeux au meulage et au perçage",
+    "theme": "Travail en hauteur : contrôler son harnais avant de monter",
     "atelier": [
-      {
-        "epi": "lunettes",
-        "nom": "Lunettes ou écran facial",
-        "quand": "Meulage, perçage, tronçonnage, soufflage de copeaux"
-      },
-      {
-        "epi": "auditif",
-        "nom": "Protection auditive",
-        "quand": "Meuleuse et travaux bruyants"
-      },
-      {
-        "epi": "tenue",
-        "nom": "Tenue ajustée et couvrante",
-        "quand": "Près des étincelles et des pièces en rotation, sans gants à la perceuse à colonne"
-      },
       {
         "epi": "chaussures",
         "nom": "Chaussures de sécurité",
-        "quand": "En permanence dans l'atelier"
+        "quand": "En permanence dans l'atelier, notamment pour la manutention de pièces lourdes"
+      },
+      {
+        "epi": "gants",
+        "nom": "Gants adaptés à la tâche",
+        "quand": "Manipulation de pièces coupantes ou rugueuses, jamais près d'une pièce en rotation"
+      },
+      {
+        "epi": "casque",
+        "nom": "Casque de sécurité",
+        "quand": "Levage, pont roulant et travaux en présence de charges suspendues"
+      },
+      {
+        "epi": "tenue",
+        "nom": "Tenue ajustée",
+        "quand": "Près des machines tournantes : pas de manches flottantes ni de bijoux"
       }
     ],
     "onshore": [
       {
-        "epi": "lunettes",
-        "nom": "Lunettes enveloppantes",
-        "quand": "Vent, poussières et travaux avec projections"
+        "epi": "harnais",
+        "nom": "Harnais + antichute à rappel",
+        "quand": "Montée à l'échelle de la tour et travail en hauteur"
       },
       {
         "epi": "casque",
@@ -98,55 +92,55 @@
         "quand": "Au pied de la tour, dans la tour et la nacelle"
       },
       {
-        "epi": "harnais",
-        "nom": "Harnais + système antichute",
-        "quand": "Montée et travail en hauteur"
-      },
-      {
         "epi": "gants",
         "nom": "Gants adaptés",
         "quand": "Échelle, outillage et pièces"
+      },
+      {
+        "epi": "chaussures",
+        "nom": "Chaussures de sécurité",
+        "quand": "Accès au site, tour et nacelle"
       }
     ],
     "offshore": [
-      {
-        "epi": "combinaison",
-        "nom": "Combinaison d'immersion",
-        "quand": "Transfert en mer, selon les consignes du site"
-      },
       {
         "epi": "gilet",
         "nom": "Gilet de sauvetage",
         "quand": "Navire et passage vers l'échelle d'accès"
       },
       {
-        "epi": "lunettes",
-        "nom": "Lunettes de protection",
-        "quand": "Embruns, vent et travaux avec projections"
+        "epi": "combinaison",
+        "nom": "Combinaison d'immersion",
+        "quand": "Transfert en mer, selon les consignes du site"
       },
       {
-        "epi": "casque",
-        "nom": "Casque à jugulaire",
-        "quand": "Transfert et interventions sur l'éolienne"
+        "epi": "harnais",
+        "nom": "Harnais + système antichute",
+        "quand": "Échelle d'accès, tour et nacelle"
+      },
+      {
+        "epi": "balise",
+        "nom": "Balise individuelle de localisation",
+        "quand": "Selon les consignes du site, en cas de chute à l'eau"
       }
     ],
-    "gwo": "La formation de base GWO (Basic Safety Training) comprend un module « First Aid » : les premiers secours adaptés à l'environnement éolien.",
-    "regle": "Avant de meuler ou percer : lunettes mises, carters en place, pièce bridée, personne dans l'axe des projections.",
-    "reperes": "Repères : INRS (protection des yeux et du visage, sécurité des machines), référentiel GWO"
+    "gwo": "Le module GWO « Working at Heights » traite de l'utilisation des équipements antichute, de la descente d'urgence et du sauvetage en hauteur.",
+    "regle": "Avant de monter : harnais inspecté (sangles, coutures, boucles), antichute vérifié, point d'ancrage repéré et moyen de secours connu.",
+    "reperes": "Repères : INRS (équipements de protection individuelle contre les chutes de hauteur), référentiel GWO"
   },
   "maintenance": {
-    "domaine": "Maintenance industrielle",
-    "titre": "Contrôler une armoire électrique par thermographie",
-    "intro": "Une caméra thermique repère les échauffements anormaux (connexion desserrée, surcharge, déséquilibre de phases) avant la panne.",
-    "animation": "cadenas",
+    "domaine": "Maintenance éolienne",
+    "titre": "Contrôler le serrage des boulons de bride d'une tour d'éolienne",
+    "intro": "Les brides qui assemblent les tronçons de la tour sont serrées par de nombreux boulons : un serrage insuffisant ou inégal peut fragiliser l'ensemble.",
+    "animation": "etoile",
     "etapes": [
-      "Préparer l'intervention : habilitation adaptée, EPI, analyse du risque électrique",
-      "Contrôler l'installation en charge, sans rien toucher sous tension",
-      "Comparer les phases et les composants similaires, noter la charge",
-      "Consigner avant de resserrer ou remplacer : séparer, condamner, identifier, vérifier l'absence de tension",
-      "Remettre en service, refaire une image et tracer dans la GMAO"
+      "Préparer l'intervention : procédure du constructeur, clé dynamométrique étalonnée, EPI et antichute",
+      "Repérer les boulons et vérifier l'état visuel : corrosion, jeu, marques de glissement",
+      "Contrôler ou resserrer au couple prescrit, en croix (en étoile), par passes progressives",
+      "Marquer chaque boulon contrôlé avec un repère de couleur",
+      "Tracer les résultats dans la GMAO et signaler toute anomalie"
     ],
-    "astuce": "Un métal brillant fausse la mesure : sa faible émissivité peut faire paraître froid un point chaud."
+    "astuce": "Le serrage en étoile répartit l'effort de façon homogène sur la bride et évite de la déformer."
   },
   "menu": {
     "disponible": false,
@@ -159,11 +153,11 @@
     "conseils": [
       "Au moins 5 fruits et légumes par jour",
       "L'eau est la seule boisson indispensable",
-      "Des féculents complets plutôt que raffinés",
       "Des légumineuses au moins 2 fois par semaine : lentilles, pois chiches, haricots",
+      "Des féculents complets plutôt que raffinés",
       "Moins de produits sucrés, salés et gras",
-      "Bouger au moins 30 minutes par jour",
-      "Manger assis, prendre son temps, à heures régulières"
+      "Manger assis, prendre son temps, à heures régulières",
+      "Bouger au moins 30 minutes par jour"
     ],
     "source": "Repères mangerbouger.fr (Santé publique France)"
   }
