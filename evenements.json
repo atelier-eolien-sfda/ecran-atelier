@@ -1,0 +1,257 @@
+{
+ "evenements": [
+  {
+   "id": "portes-ouvertes-2027-02-06",
+   "date": "2027-02-06",
+   "de": "08:30",
+   "a": "18:00",
+   "nom": "Portes ouvertes",
+   "pal": [
+    "#c2410c",
+    "#1c1647",
+    "#ffd23f"
+   ],
+   "pages": [
+    {
+     "type": "accueil",
+     "kick": "Portes ouvertes · samedi 6 février 2027",
+     "titre": "Bienvenue en maintenance industrielle",
+     "texte": "Maintenir, dépanner, améliorer : venez découvrir comment on garde les machines en marche.",
+     "puces": [
+      "Bac Pro MSPC",
+      "BTS Maintenance des Systèmes · option Production",
+      "BTS Maintenance des Systèmes · option Éolien"
+     ],
+     "pied": "Visitez l'atelier, essayez, posez toutes vos questions aux professeurs et aux élèves."
+    },
+    {
+     "type": "accueil",
+     "kick": "Le métier",
+     "titre": "Technicien de maintenance : le métier qui garde l'industrie en marche",
+     "texte": "Il entretient et répare les équipements de production, en mécanique, électricité, pneumatique et hydraulique.",
+     "puces": [
+      "Prévenir les pannes (maintenance préventive)",
+      "Dépanner et réparer (maintenance corrective)",
+      "Améliorer les installations",
+      "Rendre compte et tracer les interventions (GMAO)"
+     ],
+     "pied": "Un métier concret, varié, qui recrute dans de nombreux secteurs."
+    },
+    {
+     "type": "animation",
+     "anim": "alignement",
+     "kick": "En atelier · mécanique",
+     "titre": "Aligner deux arbres",
+     "texte": "Un moteur et une pompe mal alignés s'usent plus vite : on contrôle l'alignement avant de remettre en service."
+    },
+    {
+     "type": "formation",
+     "kick": "Bac Pro · après la 3e",
+     "titre": "Bac Pro MSPC",
+     "sous": "Maintenance des Systèmes de Production Connectés",
+     "points": [
+      "Entretien et réparation des équipements de production",
+      "Mécanique, électricité, pneumatique et hydraulique",
+      "Analyser un dysfonctionnement, intervenir, rendre compte",
+      "Formation en entreprise : périodes de stage tout au long du cursus"
+     ],
+     "faits": [
+      {
+       "t": "Durée",
+       "v": "3 ans après la 3e · 2 ans après une seconde pro de la famille « pilotage et maintenance d'installations automatisées »"
+      },
+      {
+       "t": "Statut",
+       "v": "Voie scolaire · apprentissage possible à partir de la classe de Première"
+      },
+      {
+       "t": "Après le bac",
+       "v": "Entrée dans la vie active ou BTS Maintenance des Systèmes (option Production ou Éolien)"
+      },
+      {
+       "t": "Métiers",
+       "v": "Électromécanicien, ajusteur-monteur, ascensoriste, technicien de maintenance…"
+      }
+     ]
+    },
+    {
+     "type": "animation",
+     "anim": "cadenas",
+     "kick": "En atelier · sécurité",
+     "titre": "Consigner avant d'intervenir",
+     "texte": "Séparer, condamner, identifier, vérifier l'absence de tension : le réflexe du mainteneur."
+    },
+    {
+     "type": "formation",
+     "kick": "BTS · bac +2",
+     "titre": "BTS MS option Production",
+     "sous": "Maintenance des Systèmes · option A Systèmes de production",
+     "points": [
+      "Mécanique, automatismes et électrotechnique",
+      "Maintenance d'équipements de production industrielle",
+      "Diagnostic, dépannage, amélioration, organisation de la maintenance",
+      "Stage en entreprise (voie scolaire) ou alternance"
+     ],
+     "faits": [
+      {
+       "t": "Durée",
+       "v": "2 ans après le bac · 120 crédits ECTS"
+      },
+      {
+       "t": "Admission",
+       "v": "Bac pro (dont MSPC), bac technologique ou général, sur dossier"
+      },
+      {
+       "t": "Au lycée",
+       "v": "Proposé en apprentissage"
+      },
+      {
+       "t": "Métiers",
+       "v": "Technicien de maintenance industrielle, technicien en automatisme, responsable SAV"
+      },
+      {
+       "t": "Poursuites",
+       "v": "Licence pro, licence, classe prépa ATS ou vie active"
+      }
+     ]
+    },
+    {
+     "type": "animation",
+     "anim": "roulement",
+     "kick": "En atelier · diagnostic",
+     "titre": "Écouter une machine pour la comprendre",
+     "texte": "Roulements, vibrations, graissage : on détecte les défauts avant la panne."
+    },
+    {
+     "type": "formation",
+     "kick": "BTS · bac +2",
+     "titre": "BTS MS option Éolien",
+     "sous": "Maintenance des Systèmes · option C Systèmes éoliens",
+     "points": [
+      "Maintenir les éoliennes pour garantir leur disponibilité",
+      "Même socle technique que l'option Production : mécanique, automatismes, électrotechnique",
+      "Travail en hauteur : la certification GWO est un atout",
+      "Un lycée situé au cœur des parcs éoliens terrestres vendéens"
+     ],
+     "faits": [
+      {
+       "t": "Durée",
+       "v": "2 ans après le bac · voie scolaire ou apprentissage"
+      },
+      {
+       "t": "Admission",
+       "v": "Bac pro (dont MSPC), bac technologique ou général, sur dossier"
+      },
+      {
+       "t": "Poursuites",
+       "v": "Licence pro (dont maintenance éolienne offshore à l'IUT de Saint-Nazaire), prépa ATS, écoles d'ingénieurs"
+      },
+      {
+       "t": "Débouchés",
+       "v": "Maintenance de parcs éoliens terrestres ou en mer, et maintenance industrielle"
+      }
+     ]
+    },
+    {
+     "type": "animation",
+     "anim": "etoile",
+     "kick": "En atelier · éolien",
+     "titre": "Serrer une bride au bon couple",
+     "texte": "Clé dynamométrique, serrage en étoile, plusieurs passes : la méthode des techniciens éoliens."
+    },
+    {
+     "type": "galerie",
+     "kick": "Plateaux techniques",
+     "titre": "Ici, on apprend en manipulant",
+     "images": [
+      {
+       "s": "img/domaines/hydraulique/1.jpg",
+       "l": "Groupe hydraulique de l'atelier",
+       "o": "TP1 La centrale hydraulique"
+      },
+      {
+       "s": "img/domaines/robotique/1.jpg",
+       "l": "Poste robotisé de l'atelier",
+       "o": "TP1 Découvrir le robot Niryo (Blockly)"
+      },
+      {
+       "s": "img/domaines/robotique/8.jpg",
+       "l": "Bras robotisé collaboratif UR5e",
+       "o": "TP1 Découvrir le robot UR5e"
+      }
+     ]
+    },
+    {
+     "type": "animation",
+     "anim": "verin",
+     "kick": "En atelier · pneumatique et hydraulique",
+     "titre": "Piloter un vérin",
+     "texte": "L'air comprimé ou l'huile sous pression : de la distribution à l'actionneur."
+    },
+    {
+     "type": "galerie",
+     "kick": "Banc éolien",
+     "titre": "Une nacelle pour s'entraîner",
+     "images": [
+      {
+       "s": "img/domaines/eolien/9.jpg",
+       "l": "Banc didactique de nacelle éolienne",
+       "o": "TP1 Découverte de la nacelle"
+      },
+      {
+       "s": "img/domaines/eolien/12.jpg",
+       "l": "Contrôle du couple de serrage d'un boulon",
+       "o": "TP2 Contrôle et graissage"
+      },
+      {
+       "s": "img/domaines/eolien/10.jpg",
+       "l": "Graissage d'un palier du banc éolien",
+       "o": "TP2 Contrôle et graissage"
+      }
+     ]
+    },
+    {
+     "type": "animation",
+     "anim": "courroie",
+     "kick": "En atelier · transmission",
+     "titre": "Tendre une courroie",
+     "texte": "Une bonne tension, c'est moins d'usure et plus de rendement."
+    },
+    {
+     "type": "parcours",
+     "kick": "Votre parcours",
+     "titre": "De la 3e à la licence pro",
+     "etapes": [
+      {
+       "t": "3e",
+       "v": "Seconde pro · métiers du pilotage et de la maintenance d'installations automatisées"
+      },
+      {
+       "t": "Bac Pro MSPC",
+       "v": "Maintenance des Systèmes de Production Connectés"
+      },
+      {
+       "t": "BTS MS",
+       "v": "Option Production ou option Éolien · 2 ans"
+      },
+      {
+       "t": "Après le BTS",
+       "v": "Emploi, licence pro, prépa ATS, école d'ingénieurs"
+      }
+     ]
+    },
+    {
+     "type": "accueil",
+     "kick": "Rendez-vous",
+     "titre": "Lycée Saint François d'Assise",
+     "texte": "11 rond-point Charles Sorin · La Roche-sur-Yon",
+     "puces": [
+      "Téléphone : 02 51 37 04 48",
+      "Site : www.stfrancoislaroche.fr"
+     ],
+     "pied": "Merci de votre visite : n'hésitez pas à poser vos questions !"
+    }
+   ]
+  }
+ ]
+}

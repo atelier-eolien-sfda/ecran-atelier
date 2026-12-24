@@ -59,6 +59,12 @@ h1,h2,h3,.cond{font-family:"Barlow Condensed",Barlow,sans-serif;font-weight:800;
 #themeTag{color:var(--acc);font-weight:600}
 #themeTag small{text-transform:uppercase;letter-spacing:.08em;font-size:.8em;margin-inline-end:.6em;opacity:.85}
 #pat{position:absolute;inset:0}
+.facts{display:grid;gap:1.6vh}.facts .card b,.par .card b{display:block;color:var(--acc);font:800 1.15em/1.1 "Barlow Condensed",sans-serif;margin-bottom:.25em}.facts .card span,.par .card span{display:block;font-size:.88em;line-height:1.3}
+.gal{display:grid;grid-template-columns:repeat(3,1fr);gap:2vw}.gal figure{margin:0;border-radius:.8em;overflow:hidden;background:#fff;box-shadow:0 1vw 2.4vw rgba(0,0,0,.4);display:flex;flex-direction:column}.gal img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}.gal figcaption{background:rgba(6,16,30,.85);padding:.6em .9em;font-weight:700;font-size:.85em;flex:1}.gal figcaption em{display:block;font:400 .72em/1.3 Barlow,sans-serif;opacity:.8;font-style:normal}
+body[data-ev="1"] #theme{display:none}
+body[data-ev="1"] .page>.pts li,body[data-ev="1"] .page>.tip{font-size:1.2em}
+.par .card b{font-size:1.5em!important}.par .card span{font-size:1.05em!important}.gal figcaption{font-size:1em!important}
+.par{display:flex;align-items:stretch;gap:1vw}.par .card{flex:1}.par .ar{align-self:center;font-size:3em;color:var(--acc);font-style:normal}
 .pts{margin:2vh 0 0;padding:0;list-style:none;display:grid;gap:1.3vh}
 .pts li{padding-inline-start:1.1em;position:relative;font-size:.92em;line-height:1.3}
 .pts li::before{content:"";position:absolute;left:0;top:.5em;width:.5em;height:.5em;border-radius:50%;background:var(--acc)}
@@ -186,7 +192,13 @@ const PLAGES=[
  {de:16,a:17,id:"fin",     nom:"Bonne fin de journée", pal:["#7b3fa0","#1b1035","#ff9e6b"]}
 ];
 const FERME={id:"ferme",nom:"Atelier fermé",pal:["#24355a","#0b1224","#8fb3ff"]};
+let EV=[];
+function evActif(){const h=location.hash.match(/^#ev(?:=(.+))?$/);
+  if(h){const e=h[1]?EV.find(x=>x.id.includes(h[1])):EV[0];return e||null}
+  const n=new Date(),p=v=>String(v).padStart(2,"0"),d=n.getFullYear()+"-"+p(n.getMonth()+1)+"-"+p(n.getDate()),m=p(n.getHours())+":"+p(n.getMinutes());
+  return EV.find(e=>e.date===d&&m>=e.de&&m<e.a)||null}
 function plage(){
+  {const e=evActif();if(e)return {id:"evenement",nom:e.nom,pal:e.pal||["#c2410c","#1c1647","#ffd23f"],ev:e}}
   const m=location.hash.match(/^#h(\d+)(?:t\d+)?$/);
   if(m){const h=+m[1];return PLAGES.find(p=>h>=p.de&&h<p.a)||FERME}
   if(location.hash==="#ferme")return FERME;
@@ -382,6 +394,17 @@ const R={
  menu(){const m=C.menu||{};const col=(t,l)=>`<div><h2>${t}</h2><ul>${l.map(x=>`<li>${esc(x)}</li>`).join("")}</ul></div>`;
   return [`<section class="page"><div><span class="kick">Ce midi au lycée</span><h1 class="huge">Le menu du jour</h1></div>${m.disponible?`<div class="menu">${col("KFet",m.kfet||[])}${col("Self",m.self||[])}</div>`:`<p class="lead">${esc(m.note)} Rendez-vous au self et à la KFet à partir de 11 h 30.</p>`}<div class="src">${esc(m.source)}</div></section>`]},
  repas(){const r=C.repas||{};return [`<section class="page two"><div><span class="kick">Pause déjeuner</span><h1 class="huge">Bon appétit !</h1><div class="rot" id="rot">${(r.conseils||[]).map(c=>`<span>${esc(c)}</span>`).join("")}</div><div class="src">${esc(r.source)}</div></div><svg class="anim" viewBox="0 0 400 360" aria-hidden="true"><g class="steam" stroke="#fff" stroke-width="6" fill="none" stroke-linecap="round"><path d="M150 150q-15-25 0-50t0-50"/><path d="M200 150q-15-25 0-50t0-50"/><path d="M250 150q-15-25 0-50t0-50"/></g><ellipse cx="200" cy="250" rx="170" ry="60" fill="#fff" opacity=".9"/><ellipse cx="200" cy="240" rx="120" ry="38" fill="#f1f3f6"/><circle cx="160" cy="232" r="22" fill="#2ec27e"/><circle cx="205" cy="228" r="24" fill="#ff9f1c"/><circle cx="246" cy="236" r="18" fill="#e63946"/><rect x="10" y="190" width="10" height="120" rx="5" fill="#fff"/><rect x="380" y="190" width="10" height="120" rx="5" fill="#fff"/></svg></section>`]},
+ evenement(ev){const run=[];
+  const pts=l=>`<ul class="pts">${(l||[]).map(p=>`<li>${esc(p)}</li>`).join("")}</ul>`;
+  const html=ev.pages.map(g=>{
+   if(g.type==="accueil")return `<section class="page" data-d="14000"><span class="kick">${esc(g.kick)}</span><h1 class="huge" style="font-size:clamp(34px,4.4vw,88px)">${esc(g.titre)}</h1><p class="lead">${esc(g.texte)}</p>${pts(g.puces)}<p class="tip">${esc(g.pied||"")}</p></section>`;
+   if(g.type==="formation")return `<section class="page two" data-d="20000"><div><span class="kick">${esc(g.kick)}</span><h2>${esc(g.titre)}</h2><p class="lead">${esc(g.sous)}</p>${pts(g.points)}</div><div class="facts">${(g.faits||[]).map(f=>`<div class="card"><b>${esc(f.t)}</b><span>${esc(f.v)}</span></div>`).join("")}</div></section>`;
+   if(g.type==="animation"){const a=(ANIM[g.anim]||ANIM.etoile)();if(a.run)run.push(a.run);return `<section class="page two mt" data-d="14000"><div><span class="kick">${esc(g.kick)}</span><h2>${esc(g.titre)}</h2><p class="lead">${esc(g.texte)}</p></div><div>${a.html}</div></section>`}
+   if(g.type==="galerie")return `<section class="page" data-d="14000"><div><span class="kick">${esc(g.kick)}</span><h2>${esc(g.titre)}</h2></div><div class="gal">${(g.images||[]).map(i=>`<figure><img src="${esc(i.s)}" alt="${esc(i.l)}" onerror="this.parentNode.remove()"><figcaption>${esc(i.l)}<em>Origine : ${esc(i.o)} (support de cours du lycée)</em></figcaption></figure>`).join("")}</div></section>`;
+   if(g.type==="parcours")return `<section class="page" data-d="14000"><div><span class="kick">${esc(g.kick)}</span><h2>${esc(g.titre)}</h2></div><div class="par">${(g.etapes||[]).map((e,i)=>`<div class="card"><b>${esc(e.t)}</b><span>${esc(e.v)}</span></div>${i<g.etapes.length-1?'<i class="ar">›</i>':""}`).join("")}</div></section>`;
+   return ""});
+  R._run=run.length?()=>{run.forEach(f=>{const t=f();if(t)timers.push(t)});return null}:null;
+  return html},
  ferme:()=>[`<section class="page"><span class="kick">À bientôt</span><h1 class="huge">L'atelier est fermé</h1><p class="lead">Ouverture du lundi au vendredi, de 8 h à 17 h, hors vacances scolaires et jours fériés.</p></section>`]
 };
 
@@ -389,10 +412,10 @@ const R={
 const DUREE=14000;let pages=[],idx=0,t0=0,cur="",timers=[];
 function rendre(){
   const p=plage();cur=p.id+p.nom;
-  const r=document.documentElement.style;r.setProperty("--a",teinte(p.pal[0]));r.setProperty("--b",teinte(p.pal[1]));r.setProperty("--acc",teinte(p.pal[2]));
+  const r=document.documentElement.style;const tn=p.ev?(c=>c):teinte;r.setProperty("--a",tn(p.pal[0]));r.setProperty("--b",tn(p.pal[1]));r.setProperty("--acc",tn(p.pal[2]));$("themeTag").style.display=p.ev?"none":"";document.body.dataset.ev=p.ev?"1":"";
   $("slot").textContent=p.nom;
   timers.forEach(clearInterval);timers=[];R._run=null;
-  const html=C?R[p.id]():[`<section class="page"><h2>Contenu indisponible</h2><p class="lead">Le fichier du jour n'a pas pu être lu.</p></section>`];
+  const html=p.ev?R.evenement(p.ev):C?R[p.id]():[`<section class="page"><h2>Contenu indisponible</h2><p class="lead">Le fichier du jour n'a pas pu être lu.</p></section>`];
   $("stage").innerHTML=html.join("");pages=[...$("stage").children];
   $("dots").innerHTML=pages.length>1?pages.map(()=>"<i></i>").join(""):"";
   aller(0);majMeteo();photos(p.id);
@@ -401,14 +424,16 @@ function rendre(){
   const ro=$("rot");if(ro){let k=0;const f=()=>{[...ro.children].forEach((s,i)=>s.classList.toggle("on",i===k%ro.children.length));k++};f();timers.push(setInterval(f,6000))}
 }
 function aller(i){idx=(i+pages.length)%pages.length;t0=performance.now();pages.forEach((s,n)=>s.classList.toggle("on",n===idx));[...$("dots").children].forEach((d,n)=>d.classList.toggle("on",n===idx))}
-function boucle(now){if(pages.length>1){const q=(now-t0)/DUREE;$("prog").style.width=Math.min(100,q*100)+"%";if(q>=1)aller(idx+1)}else $("prog").style.width="100%";requestAnimationFrame(boucle)}
+function boucle(now){if(pages.length>1){const q=(now-t0)/(+(pages[idx].dataset.d)||DUREE);$("prog").style.width=Math.min(100,q*100)+"%";if(q>=1)aller(idx+1)}else $("prog").style.width="100%";requestAnimationFrame(boucle)}
 function horloge(){const n=new Date();$("h").textContent=n.toLocaleTimeString("fr-FR",{hour:"2-digit",minute:"2-digit"});
   const d=n.toLocaleDateString("fr-FR",{weekday:"long",day:"numeric",month:"long",year:"numeric"});$("date").textContent=d.charAt(0).toUpperCase()+d.slice(1);
   const p=plage();if(p.id+p.nom!==cur)rendre()}
 document.addEventListener("keydown",e=>{if(e.key==="ArrowRight")aller(idx+1);if(e.key==="ArrowLeft")aller(idx-1)});
 addEventListener("hashchange",rendre);
 themeDuJour();addEventListener("hashchange",themeDuJour);
-fetch("contenu.json",{cache:"no-store"}).then(r=>r.json()).then(j=>{C=j;$("maj").textContent=j.maj||""}).catch(()=>{}).finally(()=>{rendre();horloge()});
+const chargeEv=()=>fetch("evenements.json",{cache:"no-store"}).then(r=>r.json()).then(j=>{EV=j.evenements||[]}).catch(()=>{});
+setInterval(()=>{chargeEv().then(()=>{const p=plage();if(p.id+p.nom!==cur)rendre()})},30*60*1000);
+Promise.all([fetch("contenu.json",{cache:"no-store"}).then(r=>r.json()).then(j=>{C=j;$("maj").textContent=j.maj||""}).catch(()=>{}),chargeEv()]).finally(()=>{rendre();horloge()});
 setInterval(sceneSuiv,30000);setInterval(horloge,10000);meteoLive();setInterval(meteoLive,900000);setInterval(()=>location.reload(),3600000*3);requestAnimationFrame(boucle);
 }
 </script>
